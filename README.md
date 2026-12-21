@@ -72,4 +72,11 @@ The **reference sets** are each system's published token file, extracted to `mea
 
 ---
 
-*Built by Mohamed Ali Ghouila (magdesigns) — [github.com/MohamedAliGH](https://github.com/MohamedAliGH).*
+## Author
+
+**Mohamed Ali Ghouila** (magdesigns), Nürnberg. Backend/full-stack developer and design-systems & accessibility designer.
+
+- GitHub: [@MohamedAliGH](https://github.com/MohamedAliGH)
+- LinkedIn: [linkedin.com/in/…](https://www.linkedin.com/in/…)
+
+**Cite this:** Mohamed Ali Ghouila, *Design-System Drift Benchmark* (2026-12-21), github.com/MohamedAliGH/design-system-drift-benchmark
