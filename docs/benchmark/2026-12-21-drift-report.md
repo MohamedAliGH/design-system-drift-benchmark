@@ -1,21 +1,21 @@
-# Design-System Drift — production measurements (2026-12-21)
+# Design-System Drift: production measurements (2026-12-21)
 
 **Instrument:** `scripts/measure.mjs` (offline, deterministic; no browser at measure time; no LLM).
-**Sample:** 10 committed computed-value dumps — 5 pages per system, captured 2026-12-21.
-**Roster:** Carbon (`ibm.com`) · Primer (`github.com`).
+**Sample:** 10 committed computed-value dumps, 5 pages per system, captured 2026-12-21.
+**Roster:** Carbon (`ibm.com`), Primer (`github.com`).
 
 ## Method note
 
-- **Frozen rules** (`docs/frozen-rules.md`, committed before any run): colour matches when **CIEDE2000 (ΔE00) ≤ 1.0**; sizes (spacing/radius/border-width) match when the CSS px value is within **± 0.5 px** (after rem→px at 16 px). Matching is **category-first** — by semantic category, never by token name. Output is value + category, exit 0/1.
-- **Why two systems.** P0-02 asks for **≥ 3 design systems**, *or* **2 with a written decision**. This run publishes **two** — Carbon and Primer — under the recorded decision `D-2026-12-21-TWO-SYSTEM-PUBLISH`. A third system (Porsche Design System) was captured and extracted but is **deferred**: its published palette is overlay-heavy, and our extractor kept only 8 of its 33 colour tokens, so its drift number would measure a **reference-set coverage gap, not drift**. It is held back rather than published as a false number (see the decision for the evidence).
-- **Reference sets** (the published token file per system, extracted to `measure/systems/<system>.tokens.json`): **Carbon 269 tokens** (244 colour · 13 spacing · 7 radius · 5 font-family), **Primer 835 tokens** (797 colour · 25 spacing · 5 radius · 4 border-width · 4 font-family). Each extractor's documented omissions are in the token file's `metadata.gaps`.
+- **Frozen rules** (`docs/frozen-rules.md`, committed before any run): colour matches when **CIEDE2000 (ΔE00) ≤ 1.0**; sizes (spacing/radius/border-width) match when the CSS px value is within **± 0.5 px** (after rem→px at 16 px). Matching is **category-first**, by semantic category, never by token name. Output is value + category, exit 0/1.
+- **Why two systems.** P0-02 asks for **≥ 3 design systems**, *or* **2 with a written decision**. This run publishes **two**, Carbon and Primer, under the recorded decision `D-2026-12-21-TWO-SYSTEM-PUBLISH`. A third system (Porsche Design System) was captured and extracted but is **deferred**: its published palette is overlay-heavy, and our extractor kept only 8 of its 33 colour tokens, so its drift number would measure a **reference-set coverage gap, not drift**. It is held back rather than published as a false number (see the decision for the evidence).
+- **Reference sets** (the published token file per system, extracted to `measure/systems/<system>.tokens.json`): **Carbon 269 tokens** (244 colour, 13 spacing, 7 radius, 5 font-family), **Primer 835 tokens** (797 colour, 25 spacing, 5 radius, 4 border-width, 4 font-family). Each extractor's documented omissions are in the token file's `metadata.gaps`.
 - **Offline & deterministic.** Pages are captured **once** as committed computed-value dumps (`measure/systems/<system>/<page>.dump.json`); measurement runs on those dumps with Node built-ins only. No browser at measure time, no randomness, no LLM in the pipeline.
 - **Sample size.** 5 pages per system = **10 pages**, fixed in advance (within the frozen rules' 5–10 per site). ibm.com → Carbon (`cds--`); github.com → Primer.
-- **Claimed categories.** colour and spacing (the two the frozen rules define), plus radius and typography (font-family) — **kept for this run after the #32 alias fix** (the browser canonicalizes `BlinkMacSystemFont` → `system-ui`; the matcher now folds the alias and de-duplicates). border-width is measured and reported where the token set defines it. elevation is **not claimed** (it is not a CSS property); motion / z-index / opacity are measured and reported, never claimed.
-- **Coverage caveat.** "Drifted" means the computed value matched **no** token in its category — i.e. a **false token / uncovered** value, not necessarily a defect. The reference set is the system's *published* token file as extracted; where that file is a subset of the system's full palette (documented in `metadata.gaps`), unmatched-but-legitimate values are reported here as drift. Every such value is named in the appendix.
-- **Every failure is published** — the appendix below names every drifted value (selector · property · value · category · nearest ΔE).
+- **Claimed categories.** colour and spacing (the two the frozen rules define), plus radius and typography (font-family), **kept for this run after the #32 alias fix** (the browser canonicalizes `BlinkMacSystemFont` → `system-ui`; the matcher now folds the alias and de-duplicates). border-width is measured and reported where the token set defines it. elevation is **not claimed** (it is not a CSS property); motion / z-index / opacity are measured and reported, never claimed.
+- **Coverage caveat.** "Drifted" means the computed value matched **no** token in its category, i.e. a **false token / uncovered** value, not necessarily a defect. The reference set is the system's *published* token file as extracted; where that file is a subset of the system's full palette (documented in `metadata.gaps`), unmatched-but-legitimate values are reported here as drift. Every such value is named in the appendix.
+- **Every failure is published**, the appendix below names every drifted value (selector, property, value, category, nearest ΔE).
 
-## Headline — drift by system
+## Headline: drift by system
 
 | system | site | pages | matched | drifted | drift |
 |---|---|---|---|---|---|
@@ -26,12 +26,12 @@
 
 | system | colour | spacing | radius | border-width | font-family |
 |---|---|---|---|---|---|
-| **carbon** | 417 / 64 | 336 / 230 | 60 / 52 | — | 5 / 27 |
+| **carbon** | 417 / 64 | 336 / 230 | 60 / 52 | - | 5 / 27 |
 | **primer** | 200 / 442 | 476 / 114 | 60 / 76 | 27 / 0 | 5 / 19 |
 
 ## Per page (matched / drifted)
 
-### carbon — ibm.com
+### carbon: ibm.com
 
 | page | url | matched | drifted | drift |
 |---|---|---|---|---|
@@ -41,7 +41,7 @@
 | products | https://www.ibm.com/products | 164 | 74 | 31.1% |
 | think | https://www.ibm.com/think | 163 | 55 | 25.2% |
 
-### primer — github.com
+### primer: github.com
 
 | page | url | matched | drifted | drift |
 |---|---|---|---|---|
@@ -53,15 +53,15 @@
 
 ## Where every extractor fails
 
-- **Baselines are parked** (DECISION-2026-12-16 §4): the Dembrandt and naive-frequency-count comparisons are **not** run in this benchmark. This section therefore describes where the **matcher/extractors** fail on these inputs, not a tool-vs-tool comparison. Running the baselines requires the richer report harness, which is parked — do not resurrect it without a new recorded decision (R1).
-- **font-family alias canonicalization (window #32, fixed).** The browser canonicalizes font aliases (`BlinkMacSystemFont` → `system-ui`) and emits `system-ui` twice; the matcher now folds the alias and de-duplicates. Before the fix, font-family was **0 matched / 100 % drift on both systems** — a false positive by construction. After the fix: carbon 5/27, primer 5/19.
+- **Baselines are parked** (DECISION-2026-12-16 §4): the Dembrandt and naive-frequency-count comparisons are **not** run in this benchmark. This section therefore describes where the **matcher/extractors** fail on these inputs, not a tool-vs-tool comparison. Running the baselines requires the richer report harness, which is parked, do not resurrect it without a new recorded decision (R1).
+- **font-family alias canonicalization (window #32, fixed).** The browser canonicalizes font aliases (`BlinkMacSystemFont` → `system-ui`) and emits `system-ui` twice; the matcher now folds the alias and de-duplicates. Before the fix, font-family was **0 matched / 100 % drift on both systems**, a false positive by construction. After the fix: carbon 5/27, primer 5/19.
 - **Colour is the strongest signal; radius is the weakest.** Colour matches well on carbon (13 % drift) but poorly on primer (69 %). Radius drifts 46–56 % across the two systems.
 - **border-width: carbon defines none** in its token file (a documented gap), so the category is absent for carbon and only measured for primer.
-- **False tokens / coverage.** Every row in the appendix is a computed value that matched **no** token in its category — the false-token / uncovered set for that page. Where the reference file is a documented subset of the system's palette (`metadata.gaps`), an unmatched value is a **coverage gap**, not necessarily a defect; it is reported here rather than hidden.
+- **False tokens / coverage.** Every row in the appendix is a computed value that matched **no** token in its category, the false-token / uncovered set for that page. Where the reference file is a documented subset of the system's palette (`metadata.gaps`), an unmatched value is a **coverage gap**, not necessarily a defect; it is reported here rather than hidden.
 
-## Appendix — every drifted value
+## Appendix: every drifted value
 
-### carbon — ibm.com (373 drifted)
+### carbon: ibm.com (373 drifted)
 
 | page | selector | property | value | category | nearest ΔE |
 |---|---|---|---|---|---|
@@ -439,7 +439,7 @@
 | think | html > body.content-page.page > div > div.tc-track.tc-hide > div.truste-consent-track-class > div.tc-content > div.tc-left > div.tc-verbiage > div.flex-container-ccm > div.col > div.text-content > div.truste-messageColumn > span.truste-banner-description | row-gap | 20px | spacing | 4 |
 | think | #truste-consent-buttons | row-gap | 7px | spacing | 1 |
 
-### primer — github.com (651 drifted)
+### primer: github.com (651 drifted)
 
 | page | selector | property | value | category | nearest ΔE |
 |---|---|---|---|---|---|
