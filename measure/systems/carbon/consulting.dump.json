@@ -1,0 +1,1711 @@
+{
+  "url": "https://www.ibm.com/consulting",
+  "captured": "2026-12-21",
+  "tool": "capture.mjs@1",
+  "values": [
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.masthead.hasNavigation > c4d-masthead-container > c4d-masthead > c4d-masthead-l1",
+      "property": "border-bottom-width",
+      "value": "1px",
+      "category": "border-width"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-bottom-bar > div.playkit-bottom-bar-area > div.playkit-seek-bar > div.playkit-progress-bar > div.playkit-frame-preview > div.timeline-preview__container___b1rJr > div.timeline-preview__image-container___RZz_2",
+      "property": "border-bottom-width",
+      "value": "2px",
+      "category": "border-width"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-bottom-bar > div.playkit-bottom-bar-area > div.playkit-seek-bar > div.playkit-progress-bar",
+      "property": "border-left-width",
+      "value": "1px",
+      "category": "border-width"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-bottom-bar > div.playkit-bottom-bar-area > div.playkit-seek-bar > div.playkit-progress-bar > div.playkit-frame-preview > div.timeline-preview__container___b1rJr > div.timeline-preview__image-container___RZz_2",
+      "property": "border-left-width",
+      "value": "2px",
+      "category": "border-width"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-bottom-bar > div.playkit-bottom-bar-area > div.playkit-seek-bar > div.playkit-progress-bar",
+      "property": "border-right-width",
+      "value": "1px",
+      "category": "border-width"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-bottom-bar > div.playkit-bottom-bar-area > div.playkit-seek-bar > div.playkit-progress-bar > div.playkit-frame-preview > div.timeline-preview__container___b1rJr > div.timeline-preview__image-container___RZz_2",
+      "property": "border-right-width",
+      "value": "2px",
+      "category": "border-width"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-bottom-bar > div.playkit-bottom-bar-area > div.playkit-seek-bar > div.playkit-progress-bar",
+      "property": "border-top-width",
+      "value": "1px",
+      "category": "border-width"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-bottom-bar > div.playkit-bottom-bar-area > div.playkit-seek-bar > div.playkit-progress-bar > div.playkit-frame-preview > div.timeline-preview__container___b1rJr > div.timeline-preview__image-container___RZz_2",
+      "property": "border-top-width",
+      "value": "2px",
+      "category": "border-width"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-bottom-bar > div.playkit-bottom-bar-area > div.playkit-seek-bar > div.playkit-progress-bar > div.playkit-frame-preview > div.timeline-preview__container___b1rJr > div.timeline-preview__image-container___RZz_2",
+      "property": "background-color",
+      "value": "rgb(0, 0, 0)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-bottom-bar > div.playkit-bottom-bar-area > div.playkit-seek-bar > div.playkit-progress-bar > div.playkit-progress",
+      "property": "background-color",
+      "value": "rgb(0, 108, 250)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-bottom-bar > div.playkit-controls-container > div.playkit-right-controls > div.playkit-control-button-container.playkit-control-volume > div.playkit-volume-control-bar",
+      "property": "background-color",
+      "value": "rgb(102, 102, 102)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.tabs-container-fw.container > div.tabs-container-fw > div.cmp-tabs > div.cmp-tabs__scroll-container > div.cmp-tabs__scroll-container__inner > div.cmp-tabs__underline.init",
+      "property": "background-color",
+      "value": "rgb(15, 98, 254)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > div.video-modal-overlay > div.video-modal-overlay__dialog",
+      "property": "background-color",
+      "value": "rgb(21, 21, 21)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.footer > div > c4d-footer-container > c4d-footer",
+      "property": "background-color",
+      "value": "rgb(22, 22, 22)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-top-bar",
+      "property": "background-color",
+      "value": "rgb(23, 23, 23)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.editorial-card-section > div.cmp-editorial-card-section.cmp-editorial-card-section--hide-top-divider > div.cmp-editorial-card-section__results-container > div.cmp-editorial-card-section__results > div.cmp-editorial-card-section__main-item > a.cmp-editorial-card-section__item.cmp-editorial-card-section__item--card",
+      "property": "background-color",
+      "value": "rgb(244, 244, 244)",
+      "category": "color"
+    },
+    {
+      "selector": "#content-page-70493f46f3",
+      "property": "background-color",
+      "value": "rgb(255, 255, 255)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-bottom-bar",
+      "property": "background-color",
+      "value": "rgb(28, 28, 28)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-top-bar > div.playkit-left-controls",
+      "property": "background-color",
+      "value": "rgb(33, 33, 33)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > div.playkit-context-menu.playkit-hidden",
+      "property": "background-color",
+      "value": "rgb(51, 51, 51)",
+      "category": "color"
+    },
+    {
+      "selector": "#currentRegion",
+      "property": "background-color",
+      "value": "rgb(57, 57, 57)",
+      "category": "color"
+    },
+    {
+      "selector": "html",
+      "property": "border-bottom-color",
+      "value": "rgb(0, 0, 0)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div.transcript__root___SEZlz.playkit-transcript > div.transcript__global-container___Sn7v8 > div > div.transcript__skip-transcript-button___fQwQC",
+      "property": "border-bottom-color",
+      "value": "rgb(0, 108, 250)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > div.cmp-leadspace__overlay.cmp-leadspace__overlay--no-gradient > div.cmp-leadspace__content > div.cmp-leadspace__row.cmp-leadspace__content-body > div.cmp-leadspace__action > c4d-button-group > a",
+      "property": "border-bottom-color",
+      "value": "rgb(0, 98, 254)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > div.cmp-leadspace__overlay.cmp-leadspace__overlay--no-gradient > div.cmp-leadspace__content > div.cmp-leadspace__row.cmp-leadspace__content-header > nav.cmp-breadcrumb > ol.cmp-breadcrumb__list > li.cmp-breadcrumb__item > a.cmp-breadcrumb__item-link",
+      "property": "border-bottom-color",
+      "value": "rgb(15, 98, 254)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.tabs-container-fw.container > div.tabs-container-fw > div.cmp-tabs > div.cmp-tabs__scroll-container > button.tabs-container-fw__scroll-button.tabs-container-fw__scroll-button--left",
+      "property": "border-bottom-color",
+      "value": "rgb(17, 17, 17)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div.navigaton__root___CN_tB.playkit-navigation > div.navigaton__global-container___WBHA6 > div.navigaton__body___evx8r > div.EmptyState__empty-state___PS7pG",
+      "property": "border-bottom-color",
+      "value": "rgb(204, 204, 204)",
+      "category": "color"
+    },
+    {
+      "selector": "#content-page-70493f46f3",
+      "property": "border-bottom-color",
+      "value": "rgb(22, 22, 22)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.masthead.hasNavigation > c4d-masthead-container > c4d-masthead > c4d-masthead-l1",
+      "property": "border-bottom-color",
+      "value": "rgb(224, 224, 224)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.footer > div > c4d-footer-container > c4d-footer",
+      "property": "border-bottom-color",
+      "value": "rgb(244, 244, 244)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > div.cmp-leadspace__overlay.cmp-leadspace__overlay--no-gradient > div.cmp-leadspace__content > div.cmp-leadspace__row.cmp-leadspace__content-body > div.cmp-leadspace__action > c4d-button-group > a > c4d-button-group-item > span",
+      "property": "border-bottom-color",
+      "value": "rgb(255, 255, 255)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > div > div.tc-track.tc-hide > div.truste-consent-track-class > div.tc-content > div.tc-left > div.tc-verbiage > div.flex-container-ccm > div.col > div.text-content > div.truste-messageColumn > span.truste-banner-description > span > a",
+      "property": "border-bottom-color",
+      "value": "rgb(29, 78, 216)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-top-bar > div.playkit-right-controls > div.playkit-right-upper-bar-wrapper-container_Vm > div > div.playkit-tooltip > span.playkit-tooltip-label.playkit-tooltip-bottom-left",
+      "property": "border-bottom-color",
+      "value": "rgb(33, 33, 33)",
+      "category": "color"
+    },
+    {
+      "selector": "#truste-consent-text",
+      "property": "border-bottom-color",
+      "value": "rgb(42, 42, 42)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div > div.video-summary-list-container > div.MuiScopedCssBaseline-root.kltr-unisphere-video-summary-kaltura-player-list-1elctn4",
+      "property": "border-bottom-color",
+      "value": "rgb(51, 51, 51)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.masthead.hasNavigation > c4d-masthead-container > c4d-masthead > c4d-masthead-global-bar > div.earth-language-icon",
+      "property": "border-bottom-color",
+      "value": "rgb(82, 82, 82)",
+      "category": "color"
+    },
+    {
+      "selector": "html",
+      "property": "border-left-color",
+      "value": "rgb(0, 0, 0)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div.transcript__root___SEZlz.playkit-transcript > div.transcript__global-container___Sn7v8 > div > div.transcript__skip-transcript-button___fQwQC",
+      "property": "border-left-color",
+      "value": "rgb(0, 108, 250)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > div.cmp-leadspace__overlay.cmp-leadspace__overlay--no-gradient > div.cmp-leadspace__content > div.cmp-leadspace__row.cmp-leadspace__content-body > div.cmp-leadspace__action > c4d-button-group > a",
+      "property": "border-left-color",
+      "value": "rgb(0, 98, 254)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > div.cmp-leadspace__overlay.cmp-leadspace__overlay--no-gradient > div.cmp-leadspace__content > div.cmp-leadspace__row.cmp-leadspace__content-header > nav.cmp-breadcrumb > ol.cmp-breadcrumb__list > li.cmp-breadcrumb__item > a.cmp-breadcrumb__item-link",
+      "property": "border-left-color",
+      "value": "rgb(15, 98, 254)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.tabs-container-fw.container > div.tabs-container-fw > div.cmp-tabs > div.cmp-tabs__scroll-container > button.tabs-container-fw__scroll-button.tabs-container-fw__scroll-button--left",
+      "property": "border-left-color",
+      "value": "rgb(17, 17, 17)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div.navigaton__root___CN_tB.playkit-navigation > div.navigaton__global-container___WBHA6 > div.navigaton__body___evx8r > div.EmptyState__empty-state___PS7pG",
+      "property": "border-left-color",
+      "value": "rgb(204, 204, 204)",
+      "category": "color"
+    },
+    {
+      "selector": "#content-page-70493f46f3",
+      "property": "border-left-color",
+      "value": "rgb(22, 22, 22)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.footer > div > c4d-footer-container > c4d-footer",
+      "property": "border-left-color",
+      "value": "rgb(244, 244, 244)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > div.cmp-leadspace__overlay.cmp-leadspace__overlay--no-gradient > div.cmp-leadspace__content > div.cmp-leadspace__row.cmp-leadspace__content-body > div.cmp-leadspace__action > c4d-button-group > a > c4d-button-group-item > span",
+      "property": "border-left-color",
+      "value": "rgb(255, 255, 255)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > div > div.tc-track.tc-hide > div.truste-consent-track-class > div.tc-content > div.tc-left > div.tc-verbiage > div.flex-container-ccm > div.col > div.text-content > div.truste-messageColumn > span.truste-banner-description > span > a",
+      "property": "border-left-color",
+      "value": "rgb(29, 78, 216)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-top-bar > div.playkit-right-controls > div.playkit-right-upper-bar-wrapper-container_Vm > div > div.playkit-tooltip > span.playkit-tooltip-label.playkit-tooltip-bottom-left",
+      "property": "border-left-color",
+      "value": "rgb(33, 33, 33)",
+      "category": "color"
+    },
+    {
+      "selector": "#truste-consent-text",
+      "property": "border-left-color",
+      "value": "rgb(42, 42, 42)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div > div.video-summary-list-container > div.MuiScopedCssBaseline-root.kltr-unisphere-video-summary-kaltura-player-list-1elctn4",
+      "property": "border-left-color",
+      "value": "rgb(51, 51, 51)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.masthead.hasNavigation > c4d-masthead-container > c4d-masthead > c4d-masthead-global-bar > div.earth-language-icon",
+      "property": "border-left-color",
+      "value": "rgb(82, 82, 82)",
+      "category": "color"
+    },
+    {
+      "selector": "html",
+      "property": "border-right-color",
+      "value": "rgb(0, 0, 0)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div.transcript__root___SEZlz.playkit-transcript > div.transcript__global-container___Sn7v8 > div > div.transcript__skip-transcript-button___fQwQC",
+      "property": "border-right-color",
+      "value": "rgb(0, 108, 250)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > div.cmp-leadspace__overlay.cmp-leadspace__overlay--no-gradient > div.cmp-leadspace__content > div.cmp-leadspace__row.cmp-leadspace__content-body > div.cmp-leadspace__action > c4d-button-group > a",
+      "property": "border-right-color",
+      "value": "rgb(0, 98, 254)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > div.cmp-leadspace__overlay.cmp-leadspace__overlay--no-gradient > div.cmp-leadspace__content > div.cmp-leadspace__row.cmp-leadspace__content-header > nav.cmp-breadcrumb > ol.cmp-breadcrumb__list > li.cmp-breadcrumb__item > a.cmp-breadcrumb__item-link",
+      "property": "border-right-color",
+      "value": "rgb(15, 98, 254)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.tabs-container-fw.container > div.tabs-container-fw > div.cmp-tabs > div.cmp-tabs__scroll-container > button.tabs-container-fw__scroll-button.tabs-container-fw__scroll-button--left",
+      "property": "border-right-color",
+      "value": "rgb(17, 17, 17)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div.navigaton__root___CN_tB.playkit-navigation > div.navigaton__global-container___WBHA6 > div.navigaton__body___evx8r > div.EmptyState__empty-state___PS7pG",
+      "property": "border-right-color",
+      "value": "rgb(204, 204, 204)",
+      "category": "color"
+    },
+    {
+      "selector": "#content-page-70493f46f3",
+      "property": "border-right-color",
+      "value": "rgb(22, 22, 22)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.footer > div > c4d-footer-container > c4d-footer",
+      "property": "border-right-color",
+      "value": "rgb(244, 244, 244)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > div.cmp-leadspace__overlay.cmp-leadspace__overlay--no-gradient > div.cmp-leadspace__content > div.cmp-leadspace__row.cmp-leadspace__content-body > div.cmp-leadspace__action > c4d-button-group > a > c4d-button-group-item > span",
+      "property": "border-right-color",
+      "value": "rgb(255, 255, 255)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > div > div.tc-track.tc-hide > div.truste-consent-track-class > div.tc-content > div.tc-left > div.tc-verbiage > div.flex-container-ccm > div.col > div.text-content > div.truste-messageColumn > span.truste-banner-description > span > a",
+      "property": "border-right-color",
+      "value": "rgb(29, 78, 216)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-top-bar > div.playkit-right-controls > div.playkit-right-upper-bar-wrapper-container_Vm > div > div.playkit-tooltip > span.playkit-tooltip-label.playkit-tooltip-bottom-left",
+      "property": "border-right-color",
+      "value": "rgb(33, 33, 33)",
+      "category": "color"
+    },
+    {
+      "selector": "#truste-consent-text",
+      "property": "border-right-color",
+      "value": "rgb(42, 42, 42)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div > div.video-summary-list-container > div.MuiScopedCssBaseline-root.kltr-unisphere-video-summary-kaltura-player-list-1elctn4",
+      "property": "border-right-color",
+      "value": "rgb(51, 51, 51)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.masthead.hasNavigation > c4d-masthead-container > c4d-masthead > c4d-masthead-global-bar > div.earth-language-icon",
+      "property": "border-right-color",
+      "value": "rgb(82, 82, 82)",
+      "category": "color"
+    },
+    {
+      "selector": "html",
+      "property": "border-top-color",
+      "value": "rgb(0, 0, 0)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div.transcript__root___SEZlz.playkit-transcript > div.transcript__global-container___Sn7v8 > div > div.transcript__skip-transcript-button___fQwQC",
+      "property": "border-top-color",
+      "value": "rgb(0, 108, 250)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > div.cmp-leadspace__overlay.cmp-leadspace__overlay--no-gradient > div.cmp-leadspace__content > div.cmp-leadspace__row.cmp-leadspace__content-body > div.cmp-leadspace__action > c4d-button-group > a",
+      "property": "border-top-color",
+      "value": "rgb(0, 98, 254)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > div.cmp-leadspace__overlay.cmp-leadspace__overlay--no-gradient > div.cmp-leadspace__content > div.cmp-leadspace__row.cmp-leadspace__content-header > nav.cmp-breadcrumb > ol.cmp-breadcrumb__list > li.cmp-breadcrumb__item > a.cmp-breadcrumb__item-link",
+      "property": "border-top-color",
+      "value": "rgb(15, 98, 254)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.tabs-container-fw.container > div.tabs-container-fw > div.cmp-tabs > div.cmp-tabs__scroll-container > button.tabs-container-fw__scroll-button.tabs-container-fw__scroll-button--left",
+      "property": "border-top-color",
+      "value": "rgb(17, 17, 17)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.editorial-card-section > div.cmp-editorial-card-section.cmp-editorial-card-section--hide-top-divider > div.cmp-editorial-card-section__results-container > div.cmp-editorial-card-section__results > div.cmp-editorial-card-section__list-items > a.cmp-editorial-card-section__item.cmp-editorial-card-section__item--tile",
+      "property": "border-top-color",
+      "value": "rgb(198, 198, 198)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div.navigaton__root___CN_tB.playkit-navigation > div.navigaton__global-container___WBHA6 > div.navigaton__body___evx8r > div.EmptyState__empty-state___PS7pG",
+      "property": "border-top-color",
+      "value": "rgb(204, 204, 204)",
+      "category": "color"
+    },
+    {
+      "selector": "#content-page-70493f46f3",
+      "property": "border-top-color",
+      "value": "rgb(22, 22, 22)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.logo-gallery > div.logo-gallery__container.logo-gallery__container--full-width-layout > div.logo-gallery__list-container > div.logo-gallery__paginator-container.hide > cds-pagination",
+      "property": "border-top-color",
+      "value": "rgb(224, 224, 224)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.footer > div > c4d-footer-container > c4d-footer",
+      "property": "border-top-color",
+      "value": "rgb(244, 244, 244)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > div.cmp-leadspace__overlay.cmp-leadspace__overlay--no-gradient > div.cmp-leadspace__content > div.cmp-leadspace__row.cmp-leadspace__content-body > div.cmp-leadspace__action > c4d-button-group > a > c4d-button-group-item > span",
+      "property": "border-top-color",
+      "value": "rgb(255, 255, 255)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > div > div.tc-track.tc-hide > div.truste-consent-track-class > div.tc-content > div.tc-left > div.tc-verbiage > div.flex-container-ccm > div.col > div.text-content > div.truste-messageColumn > span.truste-banner-description > span > a",
+      "property": "border-top-color",
+      "value": "rgb(29, 78, 216)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-top-bar > div.playkit-right-controls > div.playkit-right-upper-bar-wrapper-container_Vm > div > div.playkit-tooltip > span.playkit-tooltip-label.playkit-tooltip-bottom-left",
+      "property": "border-top-color",
+      "value": "rgb(33, 33, 33)",
+      "category": "color"
+    },
+    {
+      "selector": "#truste-consent-text",
+      "property": "border-top-color",
+      "value": "rgb(42, 42, 42)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div > div.video-summary-list-container > div.MuiScopedCssBaseline-root.kltr-unisphere-video-summary-kaltura-player-list-1elctn4",
+      "property": "border-top-color",
+      "value": "rgb(51, 51, 51)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.masthead.hasNavigation > c4d-masthead-container > c4d-masthead > c4d-masthead-global-bar > div.earth-language-icon",
+      "property": "border-top-color",
+      "value": "rgb(82, 82, 82)",
+      "category": "color"
+    },
+    {
+      "selector": "html",
+      "property": "color",
+      "value": "rgb(0, 0, 0)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > div.cmp-leadspace__overlay.cmp-leadspace__overlay--no-gradient > div.cmp-leadspace__content > div.cmp-leadspace__row.cmp-leadspace__content-body > div.cmp-leadspace__action > c4d-button-group > a",
+      "property": "color",
+      "value": "rgb(0, 98, 254)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > div.cmp-leadspace__overlay.cmp-leadspace__overlay--no-gradient > div.cmp-leadspace__content > div.cmp-leadspace__row.cmp-leadspace__content-header > nav.cmp-breadcrumb > ol.cmp-breadcrumb__list > li.cmp-breadcrumb__item > a.cmp-breadcrumb__item-link",
+      "property": "color",
+      "value": "rgb(15, 98, 254)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.tabs-container-fw.container > div.tabs-container-fw > div.cmp-tabs > div.cmp-tabs__scroll-container > button.tabs-container-fw__scroll-button.tabs-container-fw__scroll-button--left",
+      "property": "color",
+      "value": "rgb(17, 17, 17)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div.navigaton__root___CN_tB.playkit-navigation > div.navigaton__global-container___WBHA6 > div.navigaton__body___evx8r > div.EmptyState__empty-state___PS7pG",
+      "property": "color",
+      "value": "rgb(204, 204, 204)",
+      "category": "color"
+    },
+    {
+      "selector": "#content-page-70493f46f3",
+      "property": "color",
+      "value": "rgb(22, 22, 22)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.footer > div > c4d-footer-container > c4d-footer",
+      "property": "color",
+      "value": "rgb(244, 244, 244)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > div.cmp-leadspace__overlay.cmp-leadspace__overlay--no-gradient > div.cmp-leadspace__content > div.cmp-leadspace__row.cmp-leadspace__content-body > div.cmp-leadspace__action > c4d-button-group > a > c4d-button-group-item > span",
+      "property": "color",
+      "value": "rgb(255, 255, 255)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > div > div.tc-track.tc-hide > div.truste-consent-track-class > div.tc-content > div.tc-left > div.tc-verbiage > div.flex-container-ccm > div.col > div.text-content > div.truste-messageColumn > span.truste-banner-description > span > a",
+      "property": "color",
+      "value": "rgb(29, 78, 216)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-top-bar > div.playkit-right-controls > div.playkit-right-upper-bar-wrapper-container_Vm > div > div.playkit-tooltip > span.playkit-tooltip-label.playkit-tooltip-bottom-left",
+      "property": "color",
+      "value": "rgb(33, 33, 33)",
+      "category": "color"
+    },
+    {
+      "selector": "#truste-consent-text",
+      "property": "color",
+      "value": "rgb(42, 42, 42)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div > div.video-summary-list-container > div.MuiScopedCssBaseline-root.kltr-unisphere-video-summary-kaltura-player-list-1elctn4",
+      "property": "color",
+      "value": "rgb(51, 51, 51)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.masthead.hasNavigation > c4d-masthead-container > c4d-masthead > c4d-masthead-global-bar > div.earth-language-icon",
+      "property": "color",
+      "value": "rgb(82, 82, 82)",
+      "category": "color"
+    },
+    {
+      "selector": "html",
+      "property": "fill",
+      "value": "rgb(0, 0, 0)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.tabs-container-fw.container > div.tabs-container-fw > div.cmp-tabs > div.cmp-tabs__scroll-container > button.tabs-container-fw__scroll-button.tabs-container-fw__scroll-button--left > svg > path",
+      "property": "fill",
+      "value": "rgb(15, 98, 254)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div.navigaton__root___CN_tB.playkit-navigation > div.navigaton__global-container___WBHA6 > div.navigaton__body___evx8r > div.EmptyState__empty-state___PS7pG > div.EmptyState__arrow___DFMvQ > svg > path",
+      "property": "fill",
+      "value": "rgb(204, 204, 204)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > div.video-modal-overlay > div.video-modal-overlay__dialog > div.video-modal-overlay__dialog--body > div.video-modal-overlay__dialog--body__close-btn > svg > path",
+      "property": "fill",
+      "value": "rgb(22, 22, 22)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div.transcript__root___SEZlz.playkit-transcript > div.transcript__global-container___Sn7v8 > div.transcript__header___AgZkl > div.popover-menu__popover-container___jooX_ > div.playkit-tooltip > div.popover-menu__popover-anchor-container___WFlS9 > div.popover-menu__popover-anchor___sJyqi > div.icon__iconWrapper___O5uqn.icon__medium___llFxB > svg > path",
+      "property": "fill",
+      "value": "rgb(255, 255, 255)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.masthead.hasNavigation > c4d-masthead-container > c4d-masthead > c4d-masthead-global-bar > div.earth-language-icon > svg",
+      "property": "fill",
+      "value": "rgb(82, 82, 82)",
+      "category": "color"
+    },
+    {
+      "selector": "html",
+      "property": "outline-color",
+      "value": "rgb(0, 0, 0)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > div.cmp-leadspace__overlay.cmp-leadspace__overlay--no-gradient > div.cmp-leadspace__content > div.cmp-leadspace__row.cmp-leadspace__content-body > div.cmp-leadspace__action > c4d-button-group > a",
+      "property": "outline-color",
+      "value": "rgb(0, 98, 254)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > div.cmp-leadspace__overlay.cmp-leadspace__overlay--no-gradient > div.cmp-leadspace__content > div.cmp-leadspace__row.cmp-leadspace__content-header > nav.cmp-breadcrumb > ol.cmp-breadcrumb__list > li.cmp-breadcrumb__item > a.cmp-breadcrumb__item-link",
+      "property": "outline-color",
+      "value": "rgb(15, 98, 254)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.tabs-container-fw.container > div.tabs-container-fw > div.cmp-tabs > div.cmp-tabs__scroll-container > button.tabs-container-fw__scroll-button.tabs-container-fw__scroll-button--left",
+      "property": "outline-color",
+      "value": "rgb(17, 17, 17)",
+      "category": "color"
+    },
+    {
+      "selector": "#tabs-fw-267629d047-item-0597a57b39-tab",
+      "property": "outline-color",
+      "value": "rgb(198, 198, 198)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div.navigaton__root___CN_tB.playkit-navigation > div.navigaton__global-container___WBHA6 > div.navigaton__body___evx8r > div.EmptyState__empty-state___PS7pG",
+      "property": "outline-color",
+      "value": "rgb(204, 204, 204)",
+      "category": "color"
+    },
+    {
+      "selector": "#content-page-70493f46f3",
+      "property": "outline-color",
+      "value": "rgb(22, 22, 22)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.logo-gallery > div.logo-gallery__container.logo-gallery__container--full-width-layout > div.logo-gallery__list-container > div.logo-gallery__results-list.logo-gallery__results-list--full-width-layout > div.logo-gallery__item.logo-gallery__item--linked",
+      "property": "outline-color",
+      "value": "rgb(224, 224, 224)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.footer > div > c4d-footer-container > c4d-footer",
+      "property": "outline-color",
+      "value": "rgb(244, 244, 244)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > div.cmp-leadspace__overlay.cmp-leadspace__overlay--no-gradient > div.cmp-leadspace__content > div.cmp-leadspace__row.cmp-leadspace__content-body > div.cmp-leadspace__action > c4d-button-group > a > c4d-button-group-item > span",
+      "property": "outline-color",
+      "value": "rgb(255, 255, 255)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > div > div.tc-track.tc-hide > div.truste-consent-track-class > div.tc-content > div.tc-left > div.tc-verbiage > div.flex-container-ccm > div.col > div.text-content > div.truste-messageColumn > span.truste-banner-description > span > a",
+      "property": "outline-color",
+      "value": "rgb(29, 78, 216)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-top-bar > div.playkit-right-controls > div.playkit-right-upper-bar-wrapper-container_Vm > div > div.playkit-tooltip > span.playkit-tooltip-label.playkit-tooltip-bottom-left",
+      "property": "outline-color",
+      "value": "rgb(33, 33, 33)",
+      "category": "color"
+    },
+    {
+      "selector": "#truste-consent-text",
+      "property": "outline-color",
+      "value": "rgb(42, 42, 42)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div > div.video-summary-list-container > div.MuiScopedCssBaseline-root.kltr-unisphere-video-summary-kaltura-player-list-1elctn4",
+      "property": "outline-color",
+      "value": "rgb(51, 51, 51)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.masthead.hasNavigation > c4d-masthead-container > c4d-masthead > c4d-masthead-global-bar > div.earth-language-icon",
+      "property": "outline-color",
+      "value": "rgb(82, 82, 82)",
+      "category": "color"
+    },
+    {
+      "selector": "#content-page-70493f46f3",
+      "property": "font-family",
+      "value": "\"IBM Plex Sans\", \"Helvetica Neue\", Arial, sans-serif",
+      "category": "font-family"
+    },
+    {
+      "selector": "html > body.content-page.page > div > div > div.trustarc-domain-list-container",
+      "property": "font-family",
+      "value": "\"IBM Plex Sans\", ibm-plex-sans, sans-serif",
+      "category": "font-family"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.masthead.hasNavigation > c4d-masthead-container > c4d-masthead",
+      "property": "font-family",
+      "value": "\"IBM Plex Sans\", system-ui, -apple-system, \"system-ui\", \".SFNSText-Regular\", sans-serif",
+      "category": "font-family"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-bottom-bar > div.playkit-controls-container > div.playkit-right-controls > div.playkit-control-button-container.playkit-control-settings > div.playkit-tooltip > button.playkit-control-button.playkit-button-badge > span.playkit-quality-control-badge",
+      "property": "font-family",
+      "value": "Arial, sans-serif",
+      "category": "font-family"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS",
+      "property": "font-family",
+      "value": "Lato, \"Helvetica Neue\", \"Segoe UI\", sans-serif",
+      "category": "font-family"
+    },
+    {
+      "selector": "html",
+      "property": "font-family",
+      "value": "Times",
+      "category": "font-family"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div.navigaton__root___CN_tB.playkit-navigation > div.navigaton__global-container___WBHA6",
+      "property": "font-family",
+      "value": "sans-serif",
+      "category": "font-family"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div.transcript__root___SEZlz.playkit-transcript > div.transcript__global-container___Sn7v8 > div > div.transcript__skip-transcript-button___fQwQC",
+      "property": "border-bottom-left-radius",
+      "value": "16px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-bottom-bar > div.playkit-controls-container > div.playkit-right-controls > div.playkit-control-button-container.playkit-control-settings > div.playkit-tooltip > button.playkit-control-button.playkit-button-badge > span.playkit-quality-control-badge",
+      "property": "border-bottom-left-radius",
+      "value": "1px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-bottom-bar > div.playkit-bottom-bar-area > div.playkit-seek-bar > div.playkit-progress-bar",
+      "property": "border-bottom-left-radius",
+      "value": "2px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-bottom-bar > div.playkit-bottom-bar-area > div.playkit-seek-bar > div.playkit-progress-bar > div.playkit-time-preview",
+      "property": "border-bottom-left-radius",
+      "value": "3px",
+      "category": "radius"
+    },
+    {
+      "selector": "#countryDropdown",
+      "property": "border-bottom-left-radius",
+      "value": "4px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.tabs-container-fw.container > div.tabs-container-fw > div.cmp-tabs > div.cmp-tabs__scroll-container > div.cmp-tabs__scroll-container__inner > div.cmp-tabs__underline.init",
+      "property": "border-bottom-left-radius",
+      "value": "5px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-top-bar > div.playkit-left-controls",
+      "property": "border-bottom-left-radius",
+      "value": "64px",
+      "category": "radius"
+    },
+    {
+      "selector": "#scrubber",
+      "property": "border-bottom-left-radius",
+      "value": "8px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div.transcript__root___SEZlz.playkit-transcript > div.transcript__global-container___Sn7v8 > div > div.transcript__skip-transcript-button___fQwQC",
+      "property": "border-bottom-right-radius",
+      "value": "16px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-bottom-bar > div.playkit-controls-container > div.playkit-right-controls > div.playkit-control-button-container.playkit-control-settings > div.playkit-tooltip > button.playkit-control-button.playkit-button-badge > span.playkit-quality-control-badge",
+      "property": "border-bottom-right-radius",
+      "value": "1px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-bottom-bar > div.playkit-bottom-bar-area > div.playkit-seek-bar > div.playkit-progress-bar",
+      "property": "border-bottom-right-radius",
+      "value": "2px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-bottom-bar > div.playkit-bottom-bar-area > div.playkit-seek-bar > div.playkit-progress-bar > div.playkit-time-preview",
+      "property": "border-bottom-right-radius",
+      "value": "3px",
+      "category": "radius"
+    },
+    {
+      "selector": "#countryDropdown",
+      "property": "border-bottom-right-radius",
+      "value": "4px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.tabs-container-fw.container > div.tabs-container-fw > div.cmp-tabs > div.cmp-tabs__scroll-container > div.cmp-tabs__scroll-container__inner > div.cmp-tabs__underline.init",
+      "property": "border-bottom-right-radius",
+      "value": "5px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-top-bar > div.playkit-left-controls",
+      "property": "border-bottom-right-radius",
+      "value": "64px",
+      "category": "radius"
+    },
+    {
+      "selector": "#scrubber",
+      "property": "border-bottom-right-radius",
+      "value": "8px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div.transcript__root___SEZlz.playkit-transcript > div.transcript__global-container___Sn7v8 > div > div.transcript__skip-transcript-button___fQwQC",
+      "property": "border-top-left-radius",
+      "value": "16px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-bottom-bar > div.playkit-controls-container > div.playkit-right-controls > div.playkit-control-button-container.playkit-control-settings > div.playkit-tooltip > button.playkit-control-button.playkit-button-badge > span.playkit-quality-control-badge",
+      "property": "border-top-left-radius",
+      "value": "1px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-bottom-bar > div.playkit-bottom-bar-area > div.playkit-seek-bar > div.playkit-progress-bar",
+      "property": "border-top-left-radius",
+      "value": "2px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-bottom-bar > div.playkit-bottom-bar-area > div.playkit-seek-bar > div.playkit-progress-bar > div.playkit-time-preview",
+      "property": "border-top-left-radius",
+      "value": "3px",
+      "category": "radius"
+    },
+    {
+      "selector": "#countryDropdown",
+      "property": "border-top-left-radius",
+      "value": "4px",
+      "category": "radius"
+    },
+    {
+      "selector": "#sec-container",
+      "property": "border-top-left-radius",
+      "value": "5px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-top-bar > div.playkit-left-controls",
+      "property": "border-top-left-radius",
+      "value": "64px",
+      "category": "radius"
+    },
+    {
+      "selector": "#scrubber",
+      "property": "border-top-left-radius",
+      "value": "8px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div.transcript__root___SEZlz.playkit-transcript > div.transcript__global-container___Sn7v8 > div > div.transcript__skip-transcript-button___fQwQC",
+      "property": "border-top-right-radius",
+      "value": "16px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-bottom-bar > div.playkit-controls-container > div.playkit-right-controls > div.playkit-control-button-container.playkit-control-settings > div.playkit-tooltip > button.playkit-control-button.playkit-button-badge > span.playkit-quality-control-badge",
+      "property": "border-top-right-radius",
+      "value": "1px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-bottom-bar > div.playkit-bottom-bar-area > div.playkit-seek-bar > div.playkit-progress-bar",
+      "property": "border-top-right-radius",
+      "value": "2px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-bottom-bar > div.playkit-bottom-bar-area > div.playkit-seek-bar > div.playkit-progress-bar > div.playkit-time-preview",
+      "property": "border-top-right-radius",
+      "value": "3px",
+      "category": "radius"
+    },
+    {
+      "selector": "#countryDropdown",
+      "property": "border-top-right-radius",
+      "value": "4px",
+      "category": "radius"
+    },
+    {
+      "selector": "#sec-container",
+      "property": "border-top-right-radius",
+      "value": "5px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-top-bar > div.playkit-left-controls",
+      "property": "border-top-right-radius",
+      "value": "64px",
+      "category": "radius"
+    },
+    {
+      "selector": "#scrubber",
+      "property": "border-top-right-radius",
+      "value": "8px",
+      "category": "radius"
+    },
+    {
+      "selector": "#mbox-leadspace_cta",
+      "property": "column-gap",
+      "value": "16px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > div > div.geo-modal-dialog > div.geo-modal-footer",
+      "property": "column-gap",
+      "value": "2.4px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > div > div.tc-track.tc-hide > div.truste-consent-track-class > div.tc-content > div.tc-left > div.tc-verbiage > div.flex-container-ccm > div.col > div.text-content > div.truste-messageColumn > span.truste-banner-description",
+      "property": "column-gap",
+      "value": "20px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.editorial-card-section > div.cmp-editorial-card-section.cmp-editorial-card-section--hide-top-divider",
+      "property": "column-gap",
+      "value": "32px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.content-section-50-50-container.nested-container > div.content-section-50-50-container-wrapper > div.content-section-50-50-container__items-container.content-section-50-50-container__items-container--no-horizontal-rule",
+      "property": "column-gap",
+      "value": "48px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div > div.video-summary-list-container > div.MuiScopedCssBaseline-root.kltr-unisphere-video-summary-kaltura-player-list-1elctn4 > div._list-content_1jseh_1 > div._list-header_bx02l_1",
+      "property": "column-gap",
+      "value": "4px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.next-steps-container > div.ibmcom-next-steps > div.ibmcom-next-steps__section.ibmcom-next-steps__section--g10 > div.ibmcom-next-steps__secondary > div.ibmcom-next-steps__items-wrapper",
+      "property": "column-gap",
+      "value": "64px",
+      "category": "spacing"
+    },
+    {
+      "selector": "#truste-consent-buttons",
+      "property": "column-gap",
+      "value": "7px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-bottom-bar > div.playkit-controls-container",
+      "property": "column-gap",
+      "value": "8px",
+      "category": "spacing"
+    },
+    {
+      "selector": "#skip-transcript-description",
+      "property": "margin-bottom",
+      "value": "-1px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-video-player > div.playkit-container > div.playkit-subtitles > div",
+      "property": "margin-bottom",
+      "value": "1.5%",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > div > div > div.trustarc-domain-list-container > p.bpopmodal-head",
+      "property": "margin-bottom",
+      "value": "10px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > div.cmp-leadspace__overlay.cmp-leadspace__overlay--no-gradient > div.cmp-leadspace__content > div.cmp-leadspace__row.cmp-leadspace__content-header > nav.cmp-breadcrumb",
+      "property": "margin-bottom",
+      "value": "16px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > div.video-modal-overlay > div.video-modal-overlay__dialog > div.video-modal-overlay__dialog--body > div.video-modal-overlay__dialog--body-content > div.video-modal-overlay__loading-container > cds-loading",
+      "property": "margin-bottom",
+      "value": "239.5px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.editorial-card-section > div.cmp-editorial-card-section.cmp-editorial-card-section--hide-top-divider > div.cmp-editorial-card-section__results-container > div.cmp-editorial-card-section__results > div.cmp-editorial-card-section__main-item > a.cmp-editorial-card-section__item.cmp-editorial-card-section__item--card > div.cmp-editorial-card-section__item-content > div.cmp-editorial-card-section__item-title",
+      "property": "margin-bottom",
+      "value": "24px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-bottom-bar > div.playkit-bottom-bar-area > div.playkit-seek-bar > div.playkit-progress-bar > div.playkit-frame-preview > div.timeline-preview__container___b1rJr > div.timeline-preview__header___FnZkA.timeline-preview__header-thumbnail___KKUq7",
+      "property": "margin-bottom",
+      "value": "2px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.next-steps-container > div.ibmcom-next-steps > div.ibmcom-next-steps__section.ibmcom-next-steps__section--g10 > div.ibmcom-next-steps__primary > div.ibmcom-next-steps__cta > ol.ibmcom--buttongroup > li.ibmcom--buttongroup-item > a.cds--btn.cds--btn--primary > svg",
+      "property": "margin-bottom",
+      "value": "3.8125px",
+      "category": "spacing"
+    },
+    {
+      "selector": "#mbox-next-steps1__heading",
+      "property": "margin-bottom",
+      "value": "32px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.content-section-50-50-container.nested-container > div.content-section-50-50-container-wrapper > h2.expressive-heading-05",
+      "property": "margin-bottom",
+      "value": "48px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > div > div.geo-modal-dialog > div.geo-modal-header > div.geo-region-label",
+      "property": "margin-bottom",
+      "value": "4px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-video-player > div.playkit-container > div.playkit-subtitles",
+      "property": "margin-bottom",
+      "value": "5px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.logo-gallery > div.logo-gallery__container.logo-gallery__container--full-width-layout > div.logo-gallery__list-container > div.logo-gallery__results-list.logo-gallery__results-list--full-width-layout > div.logo-gallery__item.logo-gallery__item--linked > a > h2.productive-heading-03.logo-gallery-card-heading",
+      "property": "margin-bottom",
+      "value": "64px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div.navigaton__root___CN_tB.playkit-navigation > div.navigaton__global-container___WBHA6 > div.navigaton__header___PqbY7",
+      "property": "margin-bottom",
+      "value": "6px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-interactive-area",
+      "property": "margin-bottom",
+      "value": "8px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > div.cmp-leadspace__overlay.cmp-leadspace__overlay--no-gradient > div.cmp-leadspace__content > div.cmp-leadspace__row.cmp-leadspace__content-header > h1.cmp-leadspace__heading",
+      "property": "margin-bottom",
+      "value": "96px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div.transcript__root___SEZlz.playkit-transcript > div.transcript__global-container___Sn7v8 > div.transcript__body___jTlBG > div.captionList__transcript-wrapper___Omf8T > div.caption__caption___v5MZY",
+      "property": "margin-bottom",
+      "value": "9px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > div.cmp-leadspace__overlay.cmp-leadspace__overlay--no-gradient > div.cmp-leadspace__content > div.cmp-leadspace__row.cmp-leadspace__content-header",
+      "property": "margin-left",
+      "value": "-16px",
+      "category": "spacing"
+    },
+    {
+      "selector": "#skip-transcript-description",
+      "property": "margin-left",
+      "value": "-1px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper",
+      "property": "margin-left",
+      "value": "-720px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.logo-gallery > div.logo-gallery__container.logo-gallery__container--full-width-layout > div.logo-gallery__list-container > div.logo-gallery__results-list.logo-gallery__results-list--full-width-layout > div.logo-gallery__item.logo-gallery__item--linked > a > c4d-cta",
+      "property": "margin-left",
+      "value": "-8px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-video-player > div.playkit-container > div.playkit-subtitles > div",
+      "property": "margin-left",
+      "value": "1.5%",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div.navigaton__root___CN_tB.playkit-navigation > div.navigaton__global-container___WBHA6 > div.navigaton__body___evx8r > div.EmptyState__empty-state___PS7pG > div.EmptyState__arrow___DFMvQ",
+      "property": "margin-left",
+      "value": "15%",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-top-bar > div.playkit-right-controls > div.playkit-right-upper-bar-wrapper-container_Vm > div > div.playkit-tooltip > span.playkit-tooltip-label.playkit-tooltip-bottom-left",
+      "property": "margin-left",
+      "value": "16px",
+      "category": "spacing"
+    },
+    {
+      "selector": "#truste-consent-buttons",
+      "property": "margin-left",
+      "value": "28px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > div > div > div.trustarc-domain-list-container",
+      "property": "margin-left",
+      "value": "420px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > div.video-modal-overlay > div.video-modal-overlay__dialog > div.video-modal-overlay__dialog--body > div.video-modal-overlay__dialog--body-content > div.video-modal-overlay__loading-container > cds-loading",
+      "property": "margin-left",
+      "value": "460px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.masthead.hasNavigation > c4d-masthead-container > c4d-masthead > c4d-search-with-typeahead",
+      "property": "margin-left",
+      "value": "48px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-top-bar > div.playkit-right-controls > div.playkit-right-upper-bar-wrapper-container_Vm > div > div.playkit-tooltip > button.playkit-upper-bar-icon.plugin-button__pluginButton___XT1OU",
+      "property": "margin-left",
+      "value": "4px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-interactive-area",
+      "property": "margin-left",
+      "value": "8px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > div.cmp-leadspace__overlay.cmp-leadspace__overlay--no-gradient > div.cmp-leadspace__content > div.cmp-leadspace__row.cmp-leadspace__content-header",
+      "property": "margin-right",
+      "value": "-16px",
+      "category": "spacing"
+    },
+    {
+      "selector": "#skip-transcript-description",
+      "property": "margin-right",
+      "value": "-1px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper",
+      "property": "margin-right",
+      "value": "-720px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-video-player > div.playkit-container > div.playkit-subtitles > div",
+      "property": "margin-right",
+      "value": "1.5%",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.container.responsivegrid > div.cmp-container > div.short-banner > div.short-banner.banner-expiration > c4d-promo-banner.short-banner__promo-banner.theme-white > div.short-banner__text-container > span.productive-heading-03.text-color-gradient",
+      "property": "margin-right",
+      "value": "16px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.footer > div > c4d-footer-container > c4d-footer > c4d-legal-nav > c4d-legal-nav-item",
+      "property": "margin-right",
+      "value": "32px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > div > div > div.trustarc-domain-list-container",
+      "property": "margin-right",
+      "value": "420px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > div.video-modal-overlay > div.video-modal-overlay__dialog > div.video-modal-overlay__dialog--body > div.video-modal-overlay__dialog--body-content > div.video-modal-overlay__loading-container > cds-loading",
+      "property": "margin-right",
+      "value": "460px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-top-bar > div.playkit-right-controls > div.playkit-right-upper-bar-wrapper-container_Vm > div > div.playkit-tooltip > button.playkit-upper-bar-icon.plugin-button__pluginButton___XT1OU",
+      "property": "margin-right",
+      "value": "4px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.container.responsivegrid > div.cmp-container > div.short-banner > div.short-banner.banner-expiration > c4d-promo-banner.short-banner__promo-banner.theme-white > div.short-banner__text-container",
+      "property": "margin-right",
+      "value": "6px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > div.cmp-leadspace__overlay.cmp-leadspace__overlay--no-gradient > div.cmp-leadspace__content > div.cmp-leadspace__row.cmp-leadspace__content-header > nav.cmp-breadcrumb > ol.cmp-breadcrumb__list > li.cmp-breadcrumb__item",
+      "property": "margin-right",
+      "value": "8px",
+      "category": "spacing"
+    },
+    {
+      "selector": "#skip-transcript-description",
+      "property": "margin-top",
+      "value": "-1px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.masthead.hasNavigation > c4d-masthead-container > c4d-masthead > c4d-masthead-global-bar > div.earth-language-icon > svg",
+      "property": "margin-top",
+      "value": "-2px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-top-bar",
+      "property": "margin-top",
+      "value": "-75px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-video-player > div.playkit-container > div.playkit-subtitles > div",
+      "property": "margin-top",
+      "value": "1.5%",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div.navigaton__root___CN_tB.playkit-navigation > div.navigaton__global-container___WBHA6 > div.navigaton__body___evx8r > div.EmptyState__empty-state___PS7pG",
+      "property": "margin-top",
+      "value": "11px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.next-steps-container > div.ibmcom-next-steps > div.ibmcom-next-steps__section.ibmcom-next-steps__section--g10 > div.ibmcom-next-steps__secondary > div.ibmcom-next-steps__items-wrapper > div.ibmcom--cta-block-item > div.ibmcom--cta-block-item__footer",
+      "property": "margin-top",
+      "value": "12px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > div > div.geo-modal-dialog > div.geo-modal-body",
+      "property": "margin-top",
+      "value": "15px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.tabs-container-fw.container > div.tabs-container-fw > div.cmp-tabs > div.cmp-tabs__panels-container > div.cmp-tabs__tabpanel.cmp-tabs__tabpanel--active > div.tabs-content-fw > div.tabs-container-fw__container > div > div.block-card-container.container > c4d-content-block-cards.media > div.mobile-cta",
+      "property": "margin-top",
+      "value": "16px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > div > div > div.trustarc-domain-list-container",
+      "property": "margin-top",
+      "value": "20px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > div.video-modal-overlay > div.video-modal-overlay__dialog > div.video-modal-overlay__dialog--body > div.video-modal-overlay__dialog--body-content > div.video-modal-overlay__loading-container > cds-loading",
+      "property": "margin-top",
+      "value": "239.5px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.content-section-50-50-container.nested-container > div.content-section-50-50-container-wrapper > div.content-section-50-50-container__items-container.content-section-50-50-container__items-container--no-horizontal-rule > div.content-section-50-50-container__first-row-container > div > c4d-video-player-container-v7.overlaywatermark",
+      "property": "margin-top",
+      "value": "24px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.next-steps-container > div.ibmcom-next-steps > div.ibmcom-next-steps__section.ibmcom-next-steps__section--g10 > div.ibmcom-next-steps__primary > div.ibmcom-next-steps__cta > ol.ibmcom--buttongroup > li.ibmcom--buttongroup-item > a.cds--btn.cds--btn--primary > svg",
+      "property": "margin-top",
+      "value": "3.79688px",
+      "category": "spacing"
+    },
+    {
+      "selector": "#mbox-next-steps1__secondary",
+      "property": "margin-top",
+      "value": "32px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.simple-narrative > c4d-content-block-simple.simple-narrative-container.simple-narrative--full-width-template",
+      "property": "margin-top",
+      "value": "48px",
+      "category": "spacing"
+    },
+    {
+      "selector": "#countryDropdown",
+      "property": "margin-top",
+      "value": "49px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div.navigaton__root___CN_tB.playkit-navigation > div.navigaton__global-container___WBHA6 > div.navigaton__body___evx8r > div.EmptyState__empty-state___PS7pG > p.EmptyState__title___rMVUN",
+      "property": "margin-top",
+      "value": "4px",
+      "category": "spacing"
+    },
+    {
+      "selector": "#table-of-contents-c2dd7674a7",
+      "property": "margin-top",
+      "value": "64px",
+      "category": "spacing"
+    },
+    {
+      "selector": "#popoverContent",
+      "property": "margin-top",
+      "value": "6px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-interactive-area",
+      "property": "margin-top",
+      "value": "8px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.next-steps-container > div.ibmcom-next-steps > div.ibmcom-next-steps__section.ibmcom-next-steps__section--g10 > div.ibmcom-next-steps__primary > div.ibmcom-next-steps__cta > ol.ibmcom--buttongroup > li.ibmcom--buttongroup-item > a.cds--btn.cds--btn--primary",
+      "property": "padding-bottom",
+      "value": "14px",
+      "category": "spacing"
+    },
+    {
+      "selector": "#truste-consent-button",
+      "property": "padding-bottom",
+      "value": "15px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.masthead.hasNavigation > c4d-masthead-container > c4d-masthead > c4d-masthead-global-bar > div.earth-language-icon",
+      "property": "padding-bottom",
+      "value": "16px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div.navigaton__root___CN_tB.playkit-navigation > div.navigaton__global-container___WBHA6 > div.navigaton__header___PqbY7 > div.navigaton__search-wrapper___JDfpT.navigaton__small-width___P1Tfj > div.InputField__input-field-wrapper___K1QeS > input.InputField__input-element___BAphE",
+      "property": "padding-bottom",
+      "value": "1px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.editorial-card-section > div.cmp-editorial-card-section.cmp-editorial-card-section--hide-top-divider > div.cmp-editorial-card-section__results-container > div.cmp-editorial-card-section__results > div.cmp-editorial-card-section__main-item > a.cmp-editorial-card-section__item.cmp-editorial-card-section__item--card > div.cmp-editorial-card-section__item-content",
+      "property": "padding-bottom",
+      "value": "24px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > div.cmp-leadspace__overlay.cmp-leadspace__overlay--no-gradient",
+      "property": "padding-bottom",
+      "value": "32px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > div.video-modal-overlay > div.video-modal-overlay__dialog",
+      "property": "padding-bottom",
+      "value": "450px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.cta-section.thick-stat > div.cta-section-wrapper > div.cds--full-width-intro-container > div.intro-section--flex.fullwidth-intro-section",
+      "property": "padding-bottom",
+      "value": "48px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-top-bar > div.playkit-right-controls > div.playkit-right-upper-bar-wrapper-container_Vm",
+      "property": "padding-bottom",
+      "value": "4px",
+      "category": "spacing"
+    },
+    {
+      "selector": "#mbox-next-steps1__section",
+      "property": "padding-bottom",
+      "value": "64px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div > div.video-summary-list-container > div.MuiScopedCssBaseline-root.kltr-unisphere-video-summary-kaltura-player-list-1elctn4 > div._list-content_1jseh_1 > div._list-header_bx02l_1 > div._buttons-container_bx02l_13 > div > button.MuiButtonBase-root.kaltura-ds-Button",
+      "property": "padding-bottom",
+      "value": "7.5px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > div.playkit-context-menu.playkit-hidden",
+      "property": "padding-bottom",
+      "value": "8px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.next-steps-container > div.ibmcom-next-steps > div.ibmcom-next-steps__section.ibmcom-next-steps__section--g10 > div.ibmcom-next-steps__primary > div.ibmcom-next-steps__cta > ol.ibmcom--buttongroup > li.ibmcom--buttongroup-item > a.cds--btn.cds--btn--primary",
+      "property": "padding-left",
+      "value": "15px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.masthead.hasNavigation > c4d-masthead-container > c4d-masthead > c4d-masthead-global-bar > div.earth-language-icon",
+      "property": "padding-left",
+      "value": "16px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.tabs-container-fw.container > div.tabs-container-fw > div.cmp-tabs > div.cmp-tabs__scroll-container > div.cmp-tabs__scroll-container__inner > ol.cmp-tabs__tablist",
+      "property": "padding-left",
+      "value": "1px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > div.video-modal-overlay > div.video-modal-overlay__dialog",
+      "property": "padding-left",
+      "value": "216px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div.transcript__root___SEZlz.playkit-transcript > div.transcript__global-container___Sn7v8 > div.transcript__body___jTlBG > div.captionList__transcript-wrapper___Omf8T > div.caption__caption___v5MZY > div.caption__caption-content___F1WTh.caption__highlighted___ikaKW > span.caption__caption-span___cTewu.no-copy",
+      "property": "padding-left",
+      "value": "2px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > div.cmp-leadspace__overlay.cmp-leadspace__overlay--no-gradient",
+      "property": "padding-left",
+      "value": "32px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-bottom-bar > div.playkit-bottom-bar-area > div.playkit-seek-bar > div.playkit-progress-bar > div.playkit-time-preview",
+      "property": "padding-left",
+      "value": "3px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-bottom-bar > div.playkit-bottom-bar-area > div.playkit-seek-bar > div.playkit-progress-bar > div.playkit-frame-preview > div.timeline-preview__container___b1rJr > div.timeline-preview__header___FnZkA.timeline-preview__header-thumbnail___KKUq7",
+      "property": "padding-left",
+      "value": "4px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-top-bar > div.playkit-right-controls > div.playkit-right-upper-bar-wrapper-container_Vm > div > div.playkit-tooltip > span.playkit-tooltip-label.playkit-tooltip-bottom-left",
+      "property": "padding-left",
+      "value": "6px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-top-bar",
+      "property": "padding-left",
+      "value": "8px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div.navigaton__root___CN_tB.playkit-navigation > div.navigaton__global-container___WBHA6 > div.navigaton__header___PqbY7 > div.navigation-filter__filter-root___jKcwy",
+      "property": "padding-right",
+      "value": "10px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > div > div > div.trustarc-domain-list-container",
+      "property": "padding-right",
+      "value": "115.188px",
+      "category": "spacing"
+    },
+    {
+      "selector": "#truste-consent-button",
+      "property": "padding-right",
+      "value": "15px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.masthead.hasNavigation > c4d-masthead-container > c4d-masthead > c4d-masthead-global-bar > div.earth-language-icon",
+      "property": "padding-right",
+      "value": "16px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.tabs-container-fw.container > div.tabs-container-fw > div.cmp-tabs > div.cmp-tabs__scroll-container > div.cmp-tabs__scroll-container__inner > ol.cmp-tabs__tablist",
+      "property": "padding-right",
+      "value": "1px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > div > div.tc-track.tc-hide > div.truste-consent-track-class > div.tc-content > div.tc-left > div.tc-verbiage > div.flex-container-ccm > div.col > div.text-content > div.truste-messageColumn > span.truste-banner-description > span.truste-description-p2",
+      "property": "padding-right",
+      "value": "20px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > div.video-modal-overlay > div.video-modal-overlay__dialog",
+      "property": "padding-right",
+      "value": "216px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-bottom-bar > div.playkit-controls-container > div.playkit-left-controls > div.playkit-time-display",
+      "property": "padding-right",
+      "value": "23px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div.transcript__root___SEZlz.playkit-transcript > div.transcript__global-container___Sn7v8 > div.transcript__body___jTlBG > div.captionList__transcript-wrapper___Omf8T > div.caption__caption___v5MZY > div.caption__caption-content___F1WTh.caption__highlighted___ikaKW > span.caption__caption-span___cTewu.no-copy",
+      "property": "padding-right",
+      "value": "2px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > div.cmp-leadspace__overlay.cmp-leadspace__overlay--no-gradient",
+      "property": "padding-right",
+      "value": "32px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-bottom-bar > div.playkit-bottom-bar-area > div.playkit-seek-bar > div.playkit-progress-bar > div.playkit-time-preview",
+      "property": "padding-right",
+      "value": "3px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div.navigaton__root___CN_tB.playkit-navigation > div.navigaton__global-container___WBHA6 > div.navigaton__header___PqbY7 > div.navigaton__search-wrapper___JDfpT.navigaton__small-width___P1Tfj",
+      "property": "padding-right",
+      "value": "44px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.content-section-50-50-container.nested-container > div.content-section-50-50-container-wrapper > div.content-section-50-50-container__items-container.content-section-50-50-container__items-container--no-horizontal-rule > div.content-section-50-50-container__first-row-container > div > div.text-group-section > div.text-group-section__content",
+      "property": "padding-right",
+      "value": "48px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-bottom-bar > div.playkit-bottom-bar-area > div.playkit-seek-bar > div.playkit-progress-bar > div.playkit-frame-preview > div.timeline-preview__container___b1rJr > div.timeline-preview__header___FnZkA.timeline-preview__header-thumbnail___KKUq7",
+      "property": "padding-right",
+      "value": "4px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.next-steps-container > div.ibmcom-next-steps > div.ibmcom-next-steps__section.ibmcom-next-steps__section--g10 > div.ibmcom-next-steps__primary > div.ibmcom-next-steps__cta > ol.ibmcom--buttongroup > li.ibmcom--buttongroup-item > a.cds--btn.cds--btn--primary",
+      "property": "padding-right",
+      "value": "63px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-top-bar > div.playkit-right-controls > div.playkit-right-upper-bar-wrapper-container_Vm > div > div.playkit-tooltip > span.playkit-tooltip-label.playkit-tooltip-bottom-left",
+      "property": "padding-right",
+      "value": "6px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-top-bar",
+      "property": "padding-right",
+      "value": "8px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div.transcript__root___SEZlz.playkit-transcript > div.transcript__global-container___Sn7v8 > div.transcript__body___jTlBG > div.captionList__transcript-wrapper___Omf8T",
+      "property": "padding-right",
+      "value": "9px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.next-steps-container > div.ibmcom-next-steps > div.ibmcom-next-steps__section.ibmcom-next-steps__section--g10 > div.ibmcom-next-steps__primary > div.ibmcom-next-steps__cta > ol.ibmcom--buttongroup > li.ibmcom--buttongroup-item > a.cds--btn.cds--btn--primary",
+      "property": "padding-top",
+      "value": "14px",
+      "category": "spacing"
+    },
+    {
+      "selector": "#truste-consent-button",
+      "property": "padding-top",
+      "value": "15px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.masthead.hasNavigation > c4d-masthead-container > c4d-masthead > c4d-masthead-global-bar > div.earth-language-icon",
+      "property": "padding-top",
+      "value": "16px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div.transcript__root___SEZlz.playkit-transcript > div.transcript__global-container___Sn7v8 > div.transcript__body___jTlBG",
+      "property": "padding-top",
+      "value": "1px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.content-section-50-50-container.nested-container > div.content-section-50-50-container-wrapper > div.content-section-50-50-container__items-container.content-section-50-50-container__items-container--no-horizontal-rule > div.content-section-50-50-container__first-row-container > div > div.text-group-section > div.text-group-section__content",
+      "property": "padding-top",
+      "value": "24px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div.transcript__root___SEZlz.playkit-transcript > div.transcript__global-container___Sn7v8 > div.transcript__body___jTlBG > div.captionList__transcript-wrapper___Omf8T > div.caption__caption___v5MZY > div.caption__caption-time___N5cw5",
+      "property": "padding-top",
+      "value": "2px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > div.cmp-leadspace__overlay.cmp-leadspace__overlay--no-gradient",
+      "property": "padding-top",
+      "value": "32px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-bottom-bar > div.playkit-bottom-bar-area > div.playkit-seek-bar > div.playkit-progress-bar > div.playkit-frame-preview > div.timeline-preview__container___b1rJr",
+      "property": "padding-top",
+      "value": "40px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > div.video-modal-overlay > div.video-modal-overlay__dialog",
+      "property": "padding-top",
+      "value": "450px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.footer > div > c4d-footer-container > c4d-footer",
+      "property": "padding-top",
+      "value": "48px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-top-bar > div.playkit-right-controls > div.playkit-right-upper-bar-wrapper-container_Vm",
+      "property": "padding-top",
+      "value": "4px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div > div.video-summary-list-container > div.MuiScopedCssBaseline-root.kltr-unisphere-video-summary-kaltura-player-list-1elctn4 > div._list-content_1jseh_1 > div._list-header_bx02l_1 > div._buttons-container_bx02l_13 > div > button.MuiButtonBase-root.kaltura-ds-Button",
+      "property": "padding-top",
+      "value": "7.5px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.footer > div > c4d-footer-container > c4d-footer > c4d-legal-nav > c4d-legal-nav-item",
+      "property": "padding-top",
+      "value": "8px",
+      "category": "spacing"
+    },
+    {
+      "selector": "#mbox-leadspace_cta",
+      "property": "row-gap",
+      "value": "16px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > div > div.geo-modal-dialog > div.geo-modal-footer",
+      "property": "row-gap",
+      "value": "2.4px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > div > div.tc-track.tc-hide > div.truste-consent-track-class > div.tc-content > div.tc-left > div.tc-verbiage > div.flex-container-ccm > div.col > div.text-content > div.truste-messageColumn > span.truste-banner-description",
+      "property": "row-gap",
+      "value": "20px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.editorial-card-section > div.cmp-editorial-card-section.cmp-editorial-card-section--hide-top-divider",
+      "property": "row-gap",
+      "value": "32px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.content-section-50-50-container.nested-container > div.content-section-50-50-container-wrapper > div.content-section-50-50-container__items-container.content-section-50-50-container__items-container--no-horizontal-rule",
+      "property": "row-gap",
+      "value": "48px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div.playkit-side-panel.playkit-vertical-side-panel > div.playkit-side-panel-content > div.playkit-side-panel-wrapper_Wr > div > div.video-summary-list-container > div.MuiScopedCssBaseline-root.kltr-unisphere-video-summary-kaltura-player-list-1elctn4 > div._list-content_1jseh_1 > div._list-header_bx02l_1",
+      "property": "row-gap",
+      "value": "4px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.table-of-contents.container > c4d-table-of-contents.cmp-table-of-contents > div.cmp-table-of-contents.vertical-spacing-default > div.next-steps-container > div.ibmcom-next-steps > div.ibmcom-next-steps__section.ibmcom-next-steps__section--g10 > div.ibmcom-next-steps__secondary > div.ibmcom-next-steps__items-wrapper",
+      "property": "row-gap",
+      "value": "64px",
+      "category": "spacing"
+    },
+    {
+      "selector": "#truste-consent-buttons",
+      "property": "row-gap",
+      "value": "7px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.content-page.page > c4d-video-cta-container > div.root.container > div.cmp-container > div.leadspace-container.container > div.cmp-container > div.leadspace > div.cmp-leadspace.cds--grid > div.cmp-leadspace__wrapper > section.cmp-leadspace__section > div.cmp-leadspace__container > c4d-background-media.cmp-leadspace__background-image > c4d-video-player-container-v7.overlaywatermark > c4d-video-player-v7 > div.c4d--video-player__video > div.kaltura-player-container.ibm-player__media-type__video > div.playkit-player.playkit-Mac-OS > div > div.playkit-player-gui > div.playkit-gui-area > div.playkit-bottom-bar > div.playkit-controls-container",
+      "property": "row-gap",
+      "value": "8px",
+      "category": "spacing"
+    }
+  ]
+}

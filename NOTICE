@@ -1,0 +1,34 @@
+# NOTICE — attributions and licensing
+
+This repository publishes a **deterministic design-system drift benchmark**. It is an independent
+measurement; it is **not** affiliated with, endorsed by, or sponsored by IBM, GitHub, or the
+maintainers of the Carbon Design System or Primer Primitives.
+
+## Reference token files
+
+- `measure/systems/carbon.tokens.json` derives from the **Carbon Design System**
+  (`@carbon/colors`, `@carbon/layout`, `@carbon/type`, `@carbon/themes`), licensed **Apache-2.0**, © IBM.
+  Redistributed here in machine-readable form with its upstream licence and NOTICE obligations.
+- `measure/systems/primer.tokens.json` derives from **Primer Primitives** (`@primer/primitives`),
+  licensed **MIT**, © GitHub.
+
+These files retain their upstream licences; the MIT licence of this repository applies to the
+benchmark's own code (the instrument, the report generator) and documentation.
+
+## Site captures
+
+The `*.dump.json` files are **computed CSS values captured from public production pages**
+(`ibm.com`, `github.com`). They are facts about how those pages render. **No** site assets, fonts,
+icons, images, or proprietary code are redistributed. The pages are listed with their public URLs.
+
+## Not included
+
+- **Porsche Design System** is referenced in the method note but **not included** in this run.
+  Porsche PDS code/tokens are Apache-2.0, but Porsche fonts, icons, and marque are under a separate
+  Assets License Agreement and are **never redistributed**.
+- **Atlassian Design System** is **not included**: its tokens are governed by the Atlassian Design
+  System License Agreement, which forbids redistribution.
+
+## Licence
+
+Benchmark code and documentation: **MIT** (see [`LICENSE`](LICENSE)).

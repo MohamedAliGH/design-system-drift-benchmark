@@ -1,0 +1,15 @@
+{
+  "name": "design-system-drift-benchmark",
+  "version": "1.0.0",
+  "private": false,
+  "description": "Deterministic, reproducible measurement of design-system drift between live production sites and their published design tokens.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "report": "node scripts/report.mjs",
+    "measure": "node scripts/measure.mjs"
+  }
+}
