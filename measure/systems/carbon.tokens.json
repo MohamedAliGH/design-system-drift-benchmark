@@ -1,0 +1,1092 @@
+{
+  "tokens": {
+    "color-black": {
+      "value": "#000000",
+      "type": "color"
+    },
+    "color-black-hover": {
+      "value": "#212121",
+      "type": "color"
+    },
+    "color-white": {
+      "value": "#FFFFFF",
+      "type": "color"
+    },
+    "color-white-hover": {
+      "value": "#E8E8E8",
+      "type": "color"
+    },
+    "color-yellow-10": {
+      "value": "#FCF4D6",
+      "type": "color"
+    },
+    "color-yellow-20": {
+      "value": "#FDDC69",
+      "type": "color"
+    },
+    "color-yellow-30": {
+      "value": "#F1C21B",
+      "type": "color"
+    },
+    "color-yellow-40": {
+      "value": "#D2A106",
+      "type": "color"
+    },
+    "color-yellow-50": {
+      "value": "#B28600",
+      "type": "color"
+    },
+    "color-yellow-60": {
+      "value": "#8E6A00",
+      "type": "color"
+    },
+    "color-yellow-70": {
+      "value": "#684E00",
+      "type": "color"
+    },
+    "color-yellow-80": {
+      "value": "#483700",
+      "type": "color"
+    },
+    "color-yellow-90": {
+      "value": "#302400",
+      "type": "color"
+    },
+    "color-yellow-100": {
+      "value": "#1C1500",
+      "type": "color"
+    },
+    "color-yellow-10-hover": {
+      "value": "#F8E6A0",
+      "type": "color"
+    },
+    "color-yellow-20-hover": {
+      "value": "#FCCD27",
+      "type": "color"
+    },
+    "color-yellow-30-hover": {
+      "value": "#DDB00E",
+      "type": "color"
+    },
+    "color-yellow-40-hover": {
+      "value": "#BC9005",
+      "type": "color"
+    },
+    "color-yellow-50-hover": {
+      "value": "#9E7700",
+      "type": "color"
+    },
+    "color-yellow-60-hover": {
+      "value": "#755800",
+      "type": "color"
+    },
+    "color-yellow-70-hover": {
+      "value": "#806000",
+      "type": "color"
+    },
+    "color-yellow-80-hover": {
+      "value": "#5C4600",
+      "type": "color"
+    },
+    "color-yellow-90-hover": {
+      "value": "#3D2E00",
+      "type": "color"
+    },
+    "color-yellow-100-hover": {
+      "value": "#332600",
+      "type": "color"
+    },
+    "color-orange-10": {
+      "value": "#FFF2E8",
+      "type": "color"
+    },
+    "color-orange-20": {
+      "value": "#FFD9BE",
+      "type": "color"
+    },
+    "color-orange-30": {
+      "value": "#FFB784",
+      "type": "color"
+    },
+    "color-orange-40": {
+      "value": "#FF832B",
+      "type": "color"
+    },
+    "color-orange-50": {
+      "value": "#EB6200",
+      "type": "color"
+    },
+    "color-orange-60": {
+      "value": "#BA4E00",
+      "type": "color"
+    },
+    "color-orange-70": {
+      "value": "#8A3800",
+      "type": "color"
+    },
+    "color-orange-80": {
+      "value": "#5E2900",
+      "type": "color"
+    },
+    "color-orange-90": {
+      "value": "#3E1A00",
+      "type": "color"
+    },
+    "color-orange-100": {
+      "value": "#231000",
+      "type": "color"
+    },
+    "color-orange-10-hover": {
+      "value": "#FFE2CC",
+      "type": "color"
+    },
+    "color-orange-20-hover": {
+      "value": "#FFC69E",
+      "type": "color"
+    },
+    "color-orange-30-hover": {
+      "value": "#FF9D57",
+      "type": "color"
+    },
+    "color-orange-40-hover": {
+      "value": "#FA6800",
+      "type": "color"
+    },
+    "color-orange-50-hover": {
+      "value": "#CC5500",
+      "type": "color"
+    },
+    "color-orange-60-hover": {
+      "value": "#9E4200",
+      "type": "color"
+    },
+    "color-orange-70-hover": {
+      "value": "#A84400",
+      "type": "color"
+    },
+    "color-orange-80-hover": {
+      "value": "#753300",
+      "type": "color"
+    },
+    "color-orange-90-hover": {
+      "value": "#522200",
+      "type": "color"
+    },
+    "color-orange-100-hover": {
+      "value": "#421E00",
+      "type": "color"
+    },
+    "color-red-10": {
+      "value": "#FFF1F1",
+      "type": "color"
+    },
+    "color-red-20": {
+      "value": "#FFD7D9",
+      "type": "color"
+    },
+    "color-red-30": {
+      "value": "#FFB3B8",
+      "type": "color"
+    },
+    "color-red-40": {
+      "value": "#FF8389",
+      "type": "color"
+    },
+    "color-red-50": {
+      "value": "#FA4D56",
+      "type": "color"
+    },
+    "color-red-60": {
+      "value": "#DA1E28",
+      "type": "color"
+    },
+    "color-red-70": {
+      "value": "#A2191F",
+      "type": "color"
+    },
+    "color-red-80": {
+      "value": "#750E13",
+      "type": "color"
+    },
+    "color-red-90": {
+      "value": "#520408",
+      "type": "color"
+    },
+    "color-red-100": {
+      "value": "#2D0709",
+      "type": "color"
+    },
+    "color-red-10-hover": {
+      "value": "#FFE0E0",
+      "type": "color"
+    },
+    "color-red-20-hover": {
+      "value": "#FFC2C5",
+      "type": "color"
+    },
+    "color-red-30-hover": {
+      "value": "#FF99A0",
+      "type": "color"
+    },
+    "color-red-40-hover": {
+      "value": "#FF6168",
+      "type": "color"
+    },
+    "color-red-50-hover": {
+      "value": "#EE0713",
+      "type": "color"
+    },
+    "color-red-60-hover": {
+      "value": "#B81922",
+      "type": "color"
+    },
+    "color-red-70-hover": {
+      "value": "#C21E25",
+      "type": "color"
+    },
+    "color-red-80-hover": {
+      "value": "#921118",
+      "type": "color"
+    },
+    "color-red-90-hover": {
+      "value": "#66050A",
+      "type": "color"
+    },
+    "color-red-100-hover": {
+      "value": "#540D11",
+      "type": "color"
+    },
+    "color-magenta-10": {
+      "value": "#FFF0F7",
+      "type": "color"
+    },
+    "color-magenta-20": {
+      "value": "#FFD6E8",
+      "type": "color"
+    },
+    "color-magenta-30": {
+      "value": "#FFAFD2",
+      "type": "color"
+    },
+    "color-magenta-40": {
+      "value": "#FF7EB6",
+      "type": "color"
+    },
+    "color-magenta-50": {
+      "value": "#EE5396",
+      "type": "color"
+    },
+    "color-magenta-60": {
+      "value": "#D02670",
+      "type": "color"
+    },
+    "color-magenta-70": {
+      "value": "#9F1853",
+      "type": "color"
+    },
+    "color-magenta-80": {
+      "value": "#740937",
+      "type": "color"
+    },
+    "color-magenta-90": {
+      "value": "#510224",
+      "type": "color"
+    },
+    "color-magenta-100": {
+      "value": "#2A0A18",
+      "type": "color"
+    },
+    "color-magenta-10-hover": {
+      "value": "#FFE0EF",
+      "type": "color"
+    },
+    "color-magenta-20-hover": {
+      "value": "#FFBDDA",
+      "type": "color"
+    },
+    "color-magenta-30-hover": {
+      "value": "#FF94C3",
+      "type": "color"
+    },
+    "color-magenta-40-hover": {
+      "value": "#FF57A0",
+      "type": "color"
+    },
+    "color-magenta-50-hover": {
+      "value": "#E3176F",
+      "type": "color"
+    },
+    "color-magenta-60-hover": {
+      "value": "#B0215F",
+      "type": "color"
+    },
+    "color-magenta-70-hover": {
+      "value": "#BF1D63",
+      "type": "color"
+    },
+    "color-magenta-80-hover": {
+      "value": "#8E0B43",
+      "type": "color"
+    },
+    "color-magenta-90-hover": {
+      "value": "#68032E",
+      "type": "color"
+    },
+    "color-magenta-100-hover": {
+      "value": "#53142F",
+      "type": "color"
+    },
+    "color-purple-10": {
+      "value": "#F6F2FF",
+      "type": "color"
+    },
+    "color-purple-20": {
+      "value": "#E8DAFF",
+      "type": "color"
+    },
+    "color-purple-30": {
+      "value": "#D4BBFF",
+      "type": "color"
+    },
+    "color-purple-40": {
+      "value": "#BE95FF",
+      "type": "color"
+    },
+    "color-purple-50": {
+      "value": "#A56EFF",
+      "type": "color"
+    },
+    "color-purple-60": {
+      "value": "#8A3FFC",
+      "type": "color"
+    },
+    "color-purple-70": {
+      "value": "#6929C4",
+      "type": "color"
+    },
+    "color-purple-80": {
+      "value": "#491D8B",
+      "type": "color"
+    },
+    "color-purple-90": {
+      "value": "#31135E",
+      "type": "color"
+    },
+    "color-purple-100": {
+      "value": "#1C0F30",
+      "type": "color"
+    },
+    "color-purple-10-hover": {
+      "value": "#EDE5FF",
+      "type": "color"
+    },
+    "color-purple-20-hover": {
+      "value": "#DCC7FF",
+      "type": "color"
+    },
+    "color-purple-30-hover": {
+      "value": "#C5A3FF",
+      "type": "color"
+    },
+    "color-purple-40-hover": {
+      "value": "#AE7AFF",
+      "type": "color"
+    },
+    "color-purple-50-hover": {
+      "value": "#9352FF",
+      "type": "color"
+    },
+    "color-purple-60-hover": {
+      "value": "#7822FB",
+      "type": "color"
+    },
+    "color-purple-70-hover": {
+      "value": "#7C3DD6",
+      "type": "color"
+    },
+    "color-purple-80-hover": {
+      "value": "#5B24AD",
+      "type": "color"
+    },
+    "color-purple-90-hover": {
+      "value": "#40197B",
+      "type": "color"
+    },
+    "color-purple-100-hover": {
+      "value": "#341C59",
+      "type": "color"
+    },
+    "color-blue-10": {
+      "value": "#EDF5FF",
+      "type": "color"
+    },
+    "color-blue-20": {
+      "value": "#D0E2FF",
+      "type": "color"
+    },
+    "color-blue-30": {
+      "value": "#A6C8FF",
+      "type": "color"
+    },
+    "color-blue-40": {
+      "value": "#78A9FF",
+      "type": "color"
+    },
+    "color-blue-50": {
+      "value": "#4589FF",
+      "type": "color"
+    },
+    "color-blue-60": {
+      "value": "#0F62FE",
+      "type": "color"
+    },
+    "color-blue-70": {
+      "value": "#0043CE",
+      "type": "color"
+    },
+    "color-blue-80": {
+      "value": "#002D9C",
+      "type": "color"
+    },
+    "color-blue-90": {
+      "value": "#001D6C",
+      "type": "color"
+    },
+    "color-blue-100": {
+      "value": "#001141",
+      "type": "color"
+    },
+    "color-blue-10-hover": {
+      "value": "#DBEBFF",
+      "type": "color"
+    },
+    "color-blue-20-hover": {
+      "value": "#B8D3FF",
+      "type": "color"
+    },
+    "color-blue-30-hover": {
+      "value": "#8AB6FF",
+      "type": "color"
+    },
+    "color-blue-40-hover": {
+      "value": "#5C97FF",
+      "type": "color"
+    },
+    "color-blue-50-hover": {
+      "value": "#1F70FF",
+      "type": "color"
+    },
+    "color-blue-60-hover": {
+      "value": "#0050E6",
+      "type": "color"
+    },
+    "color-blue-70-hover": {
+      "value": "#0053FF",
+      "type": "color"
+    },
+    "color-blue-80-hover": {
+      "value": "#0039C7",
+      "type": "color"
+    },
+    "color-blue-90-hover": {
+      "value": "#00258A",
+      "type": "color"
+    },
+    "color-blue-100-hover": {
+      "value": "#001F75",
+      "type": "color"
+    },
+    "color-cyan-10": {
+      "value": "#E5F6FF",
+      "type": "color"
+    },
+    "color-cyan-20": {
+      "value": "#BAE6FF",
+      "type": "color"
+    },
+    "color-cyan-30": {
+      "value": "#82CFFF",
+      "type": "color"
+    },
+    "color-cyan-40": {
+      "value": "#33B1FF",
+      "type": "color"
+    },
+    "color-cyan-50": {
+      "value": "#1192E8",
+      "type": "color"
+    },
+    "color-cyan-60": {
+      "value": "#0072C3",
+      "type": "color"
+    },
+    "color-cyan-70": {
+      "value": "#00539A",
+      "type": "color"
+    },
+    "color-cyan-80": {
+      "value": "#003A6D",
+      "type": "color"
+    },
+    "color-cyan-90": {
+      "value": "#012749",
+      "type": "color"
+    },
+    "color-cyan-100": {
+      "value": "#061727",
+      "type": "color"
+    },
+    "color-cyan-10-hover": {
+      "value": "#CCEEFF",
+      "type": "color"
+    },
+    "color-cyan-20-hover": {
+      "value": "#99DAFF",
+      "type": "color"
+    },
+    "color-cyan-30-hover": {
+      "value": "#57BEFF",
+      "type": "color"
+    },
+    "color-cyan-40-hover": {
+      "value": "#059FFF",
+      "type": "color"
+    },
+    "color-cyan-50-hover": {
+      "value": "#0F7EC8",
+      "type": "color"
+    },
+    "color-cyan-60-hover": {
+      "value": "#005FA3",
+      "type": "color"
+    },
+    "color-cyan-70-hover": {
+      "value": "#0066BD",
+      "type": "color"
+    },
+    "color-cyan-80-hover": {
+      "value": "#00498A",
+      "type": "color"
+    },
+    "color-cyan-90-hover": {
+      "value": "#013360",
+      "type": "color"
+    },
+    "color-cyan-100-hover": {
+      "value": "#0B2947",
+      "type": "color"
+    },
+    "color-teal-10": {
+      "value": "#D9FBFB",
+      "type": "color"
+    },
+    "color-teal-20": {
+      "value": "#9EF0F0",
+      "type": "color"
+    },
+    "color-teal-30": {
+      "value": "#3DDBD9",
+      "type": "color"
+    },
+    "color-teal-40": {
+      "value": "#08BDBA",
+      "type": "color"
+    },
+    "color-teal-50": {
+      "value": "#009D9A",
+      "type": "color"
+    },
+    "color-teal-60": {
+      "value": "#007D79",
+      "type": "color"
+    },
+    "color-teal-70": {
+      "value": "#005D5D",
+      "type": "color"
+    },
+    "color-teal-80": {
+      "value": "#004144",
+      "type": "color"
+    },
+    "color-teal-90": {
+      "value": "#022B30",
+      "type": "color"
+    },
+    "color-teal-100": {
+      "value": "#081A1C",
+      "type": "color"
+    },
+    "color-teal-10-hover": {
+      "value": "#ACF6F6",
+      "type": "color"
+    },
+    "color-teal-20-hover": {
+      "value": "#57E5E5",
+      "type": "color"
+    },
+    "color-teal-30-hover": {
+      "value": "#25CAC8",
+      "type": "color"
+    },
+    "color-teal-40-hover": {
+      "value": "#07ABA9",
+      "type": "color"
+    },
+    "color-teal-50-hover": {
+      "value": "#008A87",
+      "type": "color"
+    },
+    "color-teal-60-hover": {
+      "value": "#006B68",
+      "type": "color"
+    },
+    "color-teal-70-hover": {
+      "value": "#007070",
+      "type": "color"
+    },
+    "color-teal-80-hover": {
+      "value": "#005357",
+      "type": "color"
+    },
+    "color-teal-90-hover": {
+      "value": "#033940",
+      "type": "color"
+    },
+    "color-teal-100-hover": {
+      "value": "#0F3034",
+      "type": "color"
+    },
+    "color-green-10": {
+      "value": "#DEFBE6",
+      "type": "color"
+    },
+    "color-green-20": {
+      "value": "#A7F0BA",
+      "type": "color"
+    },
+    "color-green-30": {
+      "value": "#6FDC8C",
+      "type": "color"
+    },
+    "color-green-40": {
+      "value": "#42BE65",
+      "type": "color"
+    },
+    "color-green-50": {
+      "value": "#24A148",
+      "type": "color"
+    },
+    "color-green-60": {
+      "value": "#198038",
+      "type": "color"
+    },
+    "color-green-70": {
+      "value": "#0E6027",
+      "type": "color"
+    },
+    "color-green-80": {
+      "value": "#044317",
+      "type": "color"
+    },
+    "color-green-90": {
+      "value": "#022D0D",
+      "type": "color"
+    },
+    "color-green-100": {
+      "value": "#071908",
+      "type": "color"
+    },
+    "color-green-10-hover": {
+      "value": "#B6F6C8",
+      "type": "color"
+    },
+    "color-green-20-hover": {
+      "value": "#74E792",
+      "type": "color"
+    },
+    "color-green-30-hover": {
+      "value": "#36CE5E",
+      "type": "color"
+    },
+    "color-green-40-hover": {
+      "value": "#3BAB5A",
+      "type": "color"
+    },
+    "color-green-50-hover": {
+      "value": "#208E3F",
+      "type": "color"
+    },
+    "color-green-60-hover": {
+      "value": "#166F31",
+      "type": "color"
+    },
+    "color-green-70-hover": {
+      "value": "#11742F",
+      "type": "color"
+    },
+    "color-green-80-hover": {
+      "value": "#05521C",
+      "type": "color"
+    },
+    "color-green-90-hover": {
+      "value": "#033B11",
+      "type": "color"
+    },
+    "color-green-100-hover": {
+      "value": "#0D300F",
+      "type": "color"
+    },
+    "color-cool-gray-10": {
+      "value": "#F2F4F8",
+      "type": "color"
+    },
+    "color-cool-gray-20": {
+      "value": "#DDE1E6",
+      "type": "color"
+    },
+    "color-cool-gray-30": {
+      "value": "#C1C7CD",
+      "type": "color"
+    },
+    "color-cool-gray-40": {
+      "value": "#A2A9B0",
+      "type": "color"
+    },
+    "color-cool-gray-50": {
+      "value": "#878D96",
+      "type": "color"
+    },
+    "color-cool-gray-60": {
+      "value": "#697077",
+      "type": "color"
+    },
+    "color-cool-gray-70": {
+      "value": "#4D5358",
+      "type": "color"
+    },
+    "color-cool-gray-80": {
+      "value": "#343A3F",
+      "type": "color"
+    },
+    "color-cool-gray-90": {
+      "value": "#21272A",
+      "type": "color"
+    },
+    "color-cool-gray-100": {
+      "value": "#121619",
+      "type": "color"
+    },
+    "color-cool-gray-10-hover": {
+      "value": "#E4E9F1",
+      "type": "color"
+    },
+    "color-cool-gray-20-hover": {
+      "value": "#CDD3DA",
+      "type": "color"
+    },
+    "color-cool-gray-30-hover": {
+      "value": "#ADB5BD",
+      "type": "color"
+    },
+    "color-cool-gray-40-hover": {
+      "value": "#9199A1",
+      "type": "color"
+    },
+    "color-cool-gray-50-hover": {
+      "value": "#757B85",
+      "type": "color"
+    },
+    "color-cool-gray-60-hover": {
+      "value": "#585E64",
+      "type": "color"
+    },
+    "color-cool-gray-70-hover": {
+      "value": "#5D646A",
+      "type": "color"
+    },
+    "color-cool-gray-80-hover": {
+      "value": "#434A51",
+      "type": "color"
+    },
+    "color-cool-gray-90-hover": {
+      "value": "#2B3236",
+      "type": "color"
+    },
+    "color-cool-gray-100-hover": {
+      "value": "#222A2F",
+      "type": "color"
+    },
+    "color-gray-10": {
+      "value": "#F4F4F4",
+      "type": "color"
+    },
+    "color-gray-20": {
+      "value": "#E0E0E0",
+      "type": "color"
+    },
+    "color-gray-30": {
+      "value": "#C6C6C6",
+      "type": "color"
+    },
+    "color-gray-40": {
+      "value": "#A8A8A8",
+      "type": "color"
+    },
+    "color-gray-50": {
+      "value": "#8D8D8D",
+      "type": "color"
+    },
+    "color-gray-60": {
+      "value": "#6F6F6F",
+      "type": "color"
+    },
+    "color-gray-70": {
+      "value": "#525252",
+      "type": "color"
+    },
+    "color-gray-80": {
+      "value": "#393939",
+      "type": "color"
+    },
+    "color-gray-90": {
+      "value": "#262626",
+      "type": "color"
+    },
+    "color-gray-100": {
+      "value": "#161616",
+      "type": "color"
+    },
+    "color-gray-10-hover": {
+      "value": "#E8E8E8",
+      "type": "color"
+    },
+    "color-gray-20-hover": {
+      "value": "#D1D1D1",
+      "type": "color"
+    },
+    "color-gray-30-hover": {
+      "value": "#B5B5B5",
+      "type": "color"
+    },
+    "color-gray-40-hover": {
+      "value": "#999999",
+      "type": "color"
+    },
+    "color-gray-50-hover": {
+      "value": "#7A7A7A",
+      "type": "color"
+    },
+    "color-gray-60-hover": {
+      "value": "#5E5E5E",
+      "type": "color"
+    },
+    "color-gray-70-hover": {
+      "value": "#636363",
+      "type": "color"
+    },
+    "color-gray-80-hover": {
+      "value": "#474747",
+      "type": "color"
+    },
+    "color-gray-90-hover": {
+      "value": "#333333",
+      "type": "color"
+    },
+    "color-gray-100-hover": {
+      "value": "#292929",
+      "type": "color"
+    },
+    "color-warm-gray-10": {
+      "value": "#F7F3F2",
+      "type": "color"
+    },
+    "color-warm-gray-20": {
+      "value": "#E5E0DF",
+      "type": "color"
+    },
+    "color-warm-gray-30": {
+      "value": "#CAC5C4",
+      "type": "color"
+    },
+    "color-warm-gray-40": {
+      "value": "#ADA8A8",
+      "type": "color"
+    },
+    "color-warm-gray-50": {
+      "value": "#8F8B8B",
+      "type": "color"
+    },
+    "color-warm-gray-60": {
+      "value": "#726E6E",
+      "type": "color"
+    },
+    "color-warm-gray-70": {
+      "value": "#565151",
+      "type": "color"
+    },
+    "color-warm-gray-80": {
+      "value": "#3C3838",
+      "type": "color"
+    },
+    "color-warm-gray-90": {
+      "value": "#272525",
+      "type": "color"
+    },
+    "color-warm-gray-100": {
+      "value": "#171414",
+      "type": "color"
+    },
+    "color-warm-gray-10-hover": {
+      "value": "#F0E8E6",
+      "type": "color"
+    },
+    "color-warm-gray-20-hover": {
+      "value": "#D8D0CF",
+      "type": "color"
+    },
+    "color-warm-gray-30-hover": {
+      "value": "#B9B3B1",
+      "type": "color"
+    },
+    "color-warm-gray-40-hover": {
+      "value": "#9C9696",
+      "type": "color"
+    },
+    "color-warm-gray-50-hover": {
+      "value": "#7F7B7B",
+      "type": "color"
+    },
+    "color-warm-gray-60-hover": {
+      "value": "#605D5D",
+      "type": "color"
+    },
+    "color-warm-gray-70-hover": {
+      "value": "#696363",
+      "type": "color"
+    },
+    "color-warm-gray-80-hover": {
+      "value": "#4C4848",
+      "type": "color"
+    },
+    "color-warm-gray-90-hover": {
+      "value": "#343232",
+      "type": "color"
+    },
+    "color-warm-gray-100-hover": {
+      "value": "#2C2626",
+      "type": "color"
+    },
+    "spacing-01": {
+      "value": "2px",
+      "type": "spacing"
+    },
+    "spacing-02": {
+      "value": "4px",
+      "type": "spacing"
+    },
+    "spacing-03": {
+      "value": "8px",
+      "type": "spacing"
+    },
+    "spacing-04": {
+      "value": "12px",
+      "type": "spacing"
+    },
+    "spacing-05": {
+      "value": "16px",
+      "type": "spacing"
+    },
+    "spacing-06": {
+      "value": "24px",
+      "type": "spacing"
+    },
+    "spacing-07": {
+      "value": "32px",
+      "type": "spacing"
+    },
+    "spacing-08": {
+      "value": "40px",
+      "type": "spacing"
+    },
+    "spacing-09": {
+      "value": "48px",
+      "type": "spacing"
+    },
+    "spacing-10": {
+      "value": "64px",
+      "type": "spacing"
+    },
+    "spacing-11": {
+      "value": "80px",
+      "type": "spacing"
+    },
+    "spacing-12": {
+      "value": "96px",
+      "type": "spacing"
+    },
+    "spacing-13": {
+      "value": "160px",
+      "type": "spacing"
+    },
+    "radius-00": {
+      "value": "0px",
+      "type": "radius"
+    },
+    "radius-02": {
+      "value": "2px",
+      "type": "radius"
+    },
+    "radius-04": {
+      "value": "4px",
+      "type": "radius"
+    },
+    "radius-08": {
+      "value": "8px",
+      "type": "radius"
+    },
+    "radius-16": {
+      "value": "16px",
+      "type": "radius"
+    },
+    "radius-24": {
+      "value": "24px",
+      "type": "radius"
+    },
+    "radius-max": {
+      "value": "999999px",
+      "type": "radius"
+    },
+    "font-family-mono": {
+      "value": "'IBM Plex Mono', 'Menlo', 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', Courier, monospace",
+      "type": "font-family"
+    },
+    "font-family-sans": {
+      "value": "'IBM Plex Sans', system-ui, -apple-system, BlinkMacSystemFont, '.SFNSText-Regular', sans-serif",
+      "type": "font-family"
+    },
+    "font-family-sans-condensed": {
+      "value": "'IBM Plex Sans Condensed', 'Helvetica Neue', Arial, sans-serif",
+      "type": "font-family"
+    },
+    "font-family-sans-hebrew": {
+      "value": "'IBM Plex Sans Hebrew', 'Helvetica Hebrew', 'Arial Hebrew', sans-serif",
+      "type": "font-family"
+    },
+    "font-family-serif": {
+      "value": "'IBM Plex Serif', 'Georgia', Times, serif",
+      "type": "font-family"
+    }
+  },
+  "metadata": {
+    "system": "carbon",
+    "source": "https://github.com/carbon-design-system/carbon",
+    "version": "@carbon/colors@11.64.0, @carbon/layout@11.65.0, @carbon/type@11.73.0, @carbon/themes@11.88.0",
+    "date": "2026-12-18",
+    "gaps": [
+      "border-width: not published by @carbon/layout, @carbon/type or @carbon/themes; category omitted",
+      "@carbon/layout deprecated layout-* group (16px, marked deprecated) excluded",
+      "@carbon/layout container, size and icon-size groups are not spacing; excluded",
+      "@carbon/themes colour tokens not emitted; palette-only colour set from @carbon/colors"
+    ]
+  }
+}

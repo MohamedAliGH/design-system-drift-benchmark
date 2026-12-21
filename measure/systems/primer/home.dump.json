@@ -1,0 +1,1981 @@
+{
+  "url": "https://github.com/",
+  "captured": "2026-12-21",
+  "tool": "capture.mjs@1",
+  "values": [
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.topRow__-dqkhM > div.MobileAuthAction__GzTYIn > a.Primer_Brand__Button-module__Button___scH9Z.Primer_Brand__Button-module__Button--subtle___F7pEE",
+      "property": "border-bottom-width",
+      "value": "1px",
+      "category": "border-width"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.TestimonialsSection__07eeeS > div.TestimonialsSection__testimonials__AC8HPy > div.TestimonialsSection__gridContent__-iEXoX > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Testimonials__aI2Mbi > div.Testimonials__quotes__44PLu4 > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup___WSHAX > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__content____OwRq > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slides___bujxD > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slide___BQN5P.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slide--active___Po_Ui > figure.Primer_Brand__Testimonial-module__Testimonial___kxB6R.Primer_Brand__Testimonial-module__Testimonial--variant-minimal___TFtAO > div.Primer_Brand__Testimonial-module__Testimonial__media___rvn7k.Primer_Brand__TestimonialGroup-module__TestimonialGroup__media____4w1m > span.Primer_Brand__Avatar-module__Avatar___VP3QQ.Primer_Brand__Avatar-module__Avatar--size-48___ZrSSm",
+      "property": "border-bottom-width",
+      "value": "2px",
+      "category": "border-width"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.topRow__-dqkhM > div.toggleSlot__-ODxSX",
+      "property": "border-left-width",
+      "value": "1px",
+      "category": "border-width"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.TestimonialsSection__07eeeS > div.TestimonialsSection__testimonials__AC8HPy > div.TestimonialsSection__gridContent__-iEXoX > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Testimonials__aI2Mbi > div.Testimonials__quotes__44PLu4 > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup___WSHAX > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__content____OwRq > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slides___bujxD > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slide___BQN5P.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slide--active___Po_Ui > figure.Primer_Brand__Testimonial-module__Testimonial___kxB6R.Primer_Brand__Testimonial-module__Testimonial--variant-minimal___TFtAO > div.Primer_Brand__Testimonial-module__Testimonial__media___rvn7k.Primer_Brand__TestimonialGroup-module__TestimonialGroup__media____4w1m > span.Primer_Brand__Avatar-module__Avatar___VP3QQ.Primer_Brand__Avatar-module__Avatar--size-48___ZrSSm",
+      "property": "border-left-width",
+      "value": "2px",
+      "category": "border-width"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.topRow__-dqkhM > div.toggleSlot__-ODxSX",
+      "property": "border-right-width",
+      "value": "1px",
+      "category": "border-width"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.TestimonialsSection__07eeeS > div.TestimonialsSection__testimonials__AC8HPy > div.TestimonialsSection__gridContent__-iEXoX > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Testimonials__aI2Mbi > div.Testimonials__quotes__44PLu4 > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup___WSHAX > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__content____OwRq > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slides___bujxD > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slide___BQN5P.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slide--active___Po_Ui > figure.Primer_Brand__Testimonial-module__Testimonial___kxB6R.Primer_Brand__Testimonial-module__Testimonial--variant-minimal___TFtAO > div.Primer_Brand__Testimonial-module__Testimonial__media___rvn7k.Primer_Brand__TestimonialGroup-module__TestimonialGroup__media____4w1m > span.Primer_Brand__Avatar-module__Avatar___VP3QQ.Primer_Brand__Avatar-module__Avatar--size-48___ZrSSm",
+      "property": "border-right-width",
+      "value": "2px",
+      "category": "border-width"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.topRow__-dqkhM > div.MobileAuthAction__GzTYIn > a.Primer_Brand__Button-module__Button___scH9Z.Primer_Brand__Button-module__Button--subtle___F7pEE",
+      "property": "border-top-width",
+      "value": "1px",
+      "category": "border-width"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.TestimonialsSection__07eeeS > div.TestimonialsSection__testimonials__AC8HPy > div.TestimonialsSection__gridContent__-iEXoX > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Testimonials__aI2Mbi > div.Testimonials__quotes__44PLu4 > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup___WSHAX > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__content____OwRq > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slides___bujxD > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slide___BQN5P.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slide--active___Po_Ui > figure.Primer_Brand__Testimonial-module__Testimonial___kxB6R.Primer_Brand__Testimonial-module__Testimonial--variant-minimal___TFtAO > div.Primer_Brand__Testimonial-module__Testimonial__media___rvn7k.Primer_Brand__TestimonialGroup-module__TestimonialGroup__media____4w1m > span.Primer_Brand__Avatar-module__Avatar___VP3QQ.Primer_Brand__Avatar-module__Avatar--size-48___ZrSSm",
+      "property": "border-top-width",
+      "value": "2px",
+      "category": "border-width"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > div.ctaContainer__XiXTge > div.AuthActions__J52IGi > a.Primer_Brand__Button-module__Button___scH9Z.Primer_Brand__Button-module__Button--primary___MSbnU",
+      "property": "background-color",
+      "value": "rgb(0, 0, 0)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.HeroSection__R4eqX9 > div.Hero__ZQ19CN > div.HeroPagination__H5tR7v > div.HeroPagination__controls__Eots1d > div.HeroPagination__controls_pagination__VA084m > div.Primer_Brand__CarouselPagination-module__CarouselPagination___PH90q > div.Primer_Brand__CarouselPagination-module__CarouselPagination__indicators___ReV_f > button.Primer_Brand__CarouselPagination-module__CarouselPagination__indicator___cq9Tv",
+      "property": "background-color",
+      "value": "rgb(119, 130, 122)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.FeaturesSection__gpcI2- > section.FeatureGrid__CZMOR2.FeatureGrid--platform__dlC_Pp > div.ColorDivider__5haUfi > div.ColorDivider__strip__zmBbsK > div.ColorDivider__block__keRe99.ColorDivider__block--greenDark__F0DFv9",
+      "property": "background-color",
+      "value": "rgb(13, 103, 49)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.FooterSection__In9sgb > div.FooterSection__gridFrame__5iXxeq > div.FooterSection__gridContent__8snL8f > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.MonaFooter__AUd-X5 > div.MonaFooter__X3jCS8 > div.Grid__L5tWpK > div.MonaFooterGrid__XrQDOm > div.Rect__J0r5se > a.RepositoryPanel__aloCEP",
+      "property": "background-color",
+      "value": "rgb(133, 52, 243)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.CustomerStoriesSection__D4VG4O > div.CustomerStories__xWvvf5 > div.CustomerStories__gridContent__ilCiSm > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.CustomerStories__divider__L-xWwU > div.ColorDivider__5haUfi.ColorDivider--thick__g31wX5 > div.ColorDivider__strip__zmBbsK > div.ColorDivider__block__keRe99.ColorDivider__block--blueLighter__u1eB9g",
+      "property": "background-color",
+      "value": "rgb(141, 214, 255)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.IntroSection__LRa3Yv > div.ColorDivider__5haUfi > div.ColorDivider__strip__zmBbsK > div.ColorDivider__block__keRe99.ColorDivider__block--greenLight__VWSnyc",
+      "property": "background-color",
+      "value": "rgb(15, 191, 62)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.CustomerStoriesSection__D4VG4O > div.CustomerStories__xWvvf5 > div.CustomerStories__gridContent__ilCiSm > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.CustomerStories__divider__L-xWwU > div.ColorDivider__5haUfi.ColorDivider--thick__g31wX5 > div.ColorDivider__strip__zmBbsK > div.ColorDivider__block__keRe99.ColorDivider__block--borderDefault__iDgBR5",
+      "property": "background-color",
+      "value": "rgb(182, 191, 184)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.IntroSection__LRa3Yv > div.ColorDivider__5haUfi > div.ColorDivider__strip__zmBbsK > div.ColorDivider__block__keRe99.ColorDivider__block--purple__rqS01r",
+      "property": "background-color",
+      "value": "rgb(200, 152, 253)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.CustomerStoriesSection__D4VG4O > div.CustomerStories__xWvvf5 > div.CustomerStories__gridContent__ilCiSm > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.CustomerStories__divider__L-xWwU > div.ColorDivider__5haUfi.ColorDivider--thick__g31wX5 > div.ColorDivider__strip__zmBbsK > div.ColorDivider__block__keRe99.ColorDivider__block--borderSubtle__39L54m",
+      "property": "background-color",
+      "value": "rgb(210, 217, 212)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.DataMarqueeSection__dogvyq > div.DataMarquee__z4aEos > div.DataMarquee__viewport__YNeuHH > ul.DataMarquee__track__zxp-zo > li.DataMarquee__block__3A2TYk > a.DataMarquee__event__kLHQ9M > span.Primer_Brand__Text-module__Text___XeGJJ.Primer_Brand__Text-module__Text-font--mona-sans___a8XJD > span.DataMarquee__event_icon__GVbthv",
+      "property": "background-color",
+      "value": "rgb(214, 232, 219)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.HeroSection__R4eqX9 > div.Hero__ZQ19CN > div.HeroPagination__H5tR7v > div.HeroPagination__chapters__bLRWC8 > div.HeroPagination__chapters_viewport__vAeGXk > ul.HeroPagination__chapters_list__msp0XY > li.HeroPagination__chapters_item__8uFAeF > button.HeroPagination__chapters_button__tFR1-t > span.HeroPagination__chapters_progress__dmt86Y",
+      "property": "background-color",
+      "value": "rgb(228, 235, 230)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.TestimonialsSection__07eeeS > div.TestimonialsSection__testimonials__AC8HPy > div.TestimonialsSection__gridContent__-iEXoX > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Testimonials__aI2Mbi > div.Testimonials__quotes__44PLu4 > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup___WSHAX > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__content____OwRq > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slides___bujxD > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slide___BQN5P.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slide--active___Po_Ui > figure.Primer_Brand__Testimonial-module__Testimonial___kxB6R.Primer_Brand__Testimonial-module__Testimonial--variant-minimal___TFtAO > div.Primer_Brand__Testimonial-module__Testimonial__quoteWrapper___vcgUf > div.Primer_Brand__Testimonial-module__Testimonial__quoteMark___sC3I2.Primer_Brand__Testimonial-module__Testimonial__quoteMark--green___zmlvZ",
+      "property": "background-color",
+      "value": "rgb(235, 249, 244)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.HeroSection__R4eqX9 > div.Hero__ZQ19CN > div.HeroPagination__H5tR7v > div.HeroPagination__chapters__bLRWC8 > div.HeroPagination__chapters_viewport__vAeGXk > ul.HeroPagination__chapters_list__msp0XY > li.HeroPagination__chapters_item__8uFAeF > button.HeroPagination__chapters_button__tFR1-t",
+      "property": "background-color",
+      "value": "rgb(242, 245, 243)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.HeroSection__R4eqX9 > div.Hero__ZQ19CN > div.HeroPagination__H5tR7v > div.HeroPagination__chapters__bLRWC8 > div.HeroPagination__chapters_viewport__vAeGXk > ul.HeroPagination__chapters_list__msp0XY > li.HeroPagination__chapters_item__8uFAeF > button.HeroPagination__chapters_button__tFR1-t",
+      "property": "background-color",
+      "value": "rgb(249, 251, 249)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.IntroSection__LRa3Yv > div.ColorDivider__5haUfi > div.ColorDivider__strip__zmBbsK > div.ColorDivider__block__keRe99.ColorDivider__block--pink__RdlGhZ",
+      "property": "background-color",
+      "value": "rgb(255, 128, 210)",
+      "category": "color"
+    },
+    {
+      "selector": "html",
+      "property": "background-color",
+      "value": "rgb(255, 255, 255)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.IntroSection__LRa3Yv > div.ColorDivider__5haUfi > div.ColorDivider__strip__zmBbsK > div.ColorDivider__block__keRe99.ColorDivider__block--blue__uAeiJ7",
+      "property": "background-color",
+      "value": "rgb(3, 119, 255)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.FooterSection__In9sgb > div.FooterSection__gridFrame__5iXxeq > div.FooterSection__gridContent__8snL8f > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.MonaFooter__AUd-X5 > div.MonaFooter__X3jCS8 > div.Grid__L5tWpK > div.MonaFooterGrid__XrQDOm > div.Rect__J0r5se > a.RepositoryPanel__aloCEP",
+      "property": "background-color",
+      "value": "rgb(35, 234, 87)",
+      "category": "color"
+    },
+    {
+      "selector": "#wcpConsentBannerCtrl",
+      "property": "background-color",
+      "value": "rgb(36, 41, 47)",
+      "category": "color"
+    },
+    {
+      "selector": "#tooltip-ab52158e-d6cb-45e7-89b8-71aec79d2052",
+      "property": "background-color",
+      "value": "rgb(37, 41, 46)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > ghcc-consent.position-fixed.bottom-0 > div._23tra1HsiiP6cT-Cka-ycB > div._2j0fmugLb1FgYz6KPuB91w > button._1XuCi2WhiqeWRUVp3pnFG3.erL690_8JwUW-R4bJRcfl",
+      "property": "background-color",
+      "value": "rgb(50, 56, 63)",
+      "category": "color"
+    },
+    {
+      "selector": "#_r_0_",
+      "property": "background-color",
+      "value": "rgb(53, 61, 55)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.IntroSection__LRa3Yv > div.Intro__2ZItyX > div.Intro__grid_content__RVEK3j > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Intro__content__klpGdB > div.Intro__ctas__baxrPv.Intro__ctas--signUp__1SqWhk > form.SignUpForm__VDbyAG.Intro__ctas_signUpForm__wZeXhA > button.Primer_Brand__Button-module__Button___scH9Z.Primer_Brand__Button-module__Button--primary___MSbnU",
+      "property": "background-color",
+      "value": "rgb(8, 135, 43)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.HeroSection__R4eqX9 > div.Hero__ZQ19CN > div.HeroPagination__H5tR7v > div.HeroPagination__controls__Eots1d > div.HeroPagination__controls_pagination__VA084m > div.Primer_Brand__CarouselPagination-module__CarouselPagination___PH90q > div.Primer_Brand__CarouselPagination-module__CarouselPagination__indicators___ReV_f > button.Primer_Brand__CarouselPagination-module__CarouselPagination__indicator___cq9Tv.Primer_Brand__CarouselPagination-module__CarouselPagination__indicator--active___vC6GZ",
+      "property": "background-color",
+      "value": "rgb(88, 99, 91)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > a.px-2.tmp-py-4",
+      "property": "background-color",
+      "value": "rgb(9, 105, 218)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.FeaturesSection__gpcI2- > section.FeatureGrid__CZMOR2.FeatureGrid--platform__dlC_Pp > div.ColorDivider__5haUfi > div.ColorDivider__strip__zmBbsK > div.ColorDivider__block__keRe99.ColorDivider__block--blueLight__qdZROG",
+      "property": "background-color",
+      "value": "rgb(95, 185, 255)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg",
+      "property": "border-bottom-color",
+      "value": "rgb(0, 0, 0)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.CustomerStoriesSection__D4VG4O > div.CustomerStories__xWvvf5 > div.CustomerStories__gridContent__ilCiSm > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--xsmall-span-12___nUoVM > div.Primer_Brand__Card-module__Card__outer___FFzJY.Primer_Brand__Card-module__Card--fullWidth___nh9Zq > div.Primer_Brand__Card-module__Card___txAQX.Primer_Brand__Card-module__Card--hasLeadingVisual___M8XW4 > div.Primer_Brand__Card-module__Card__action___NKFQ0.Primer_Brand__Card-module__Card__action--arrowOnly___19e3M > span.Primer_Brand__Card-module__Card__actionLabelClip___kEth0",
+      "property": "border-bottom-color",
+      "value": "rgb(0, 85, 213)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > div.js-stale-session-flash.stale-session-flash > svg",
+      "property": "border-bottom-color",
+      "value": "rgb(154, 103, 0)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > div.ctaContainer__XiXTge > div.searchSlot__PLyIP2 > button.Primer_Brand__Button-module__Button___scH9Z.Primer_Brand__Button-module__Button--subtle___F7pEE",
+      "property": "border-bottom-color",
+      "value": "rgb(182, 191, 184)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.Popover.js-hovercard-content > div.Popover-message.Popover-message--bottom-left",
+      "property": "border-bottom-color",
+      "value": "rgb(209, 217, 224)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.ajax-error-message.flash > svg",
+      "property": "border-bottom-color",
+      "value": "rgb(209, 36, 47)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > ul.Groups__weN4wF > li.GroupCell__3rf5gs.featured__8zdr8E > div.Group__brYvQ7 > ul.LinkList__vQ9yLT.IconList__WlH-sM > li > a.Link__Q0qcrF.Card__w-iBF7 > span.Thumbnail__vqvSAN > img.LightImage__i9mM_d",
+      "property": "border-bottom-color",
+      "value": "rgb(210, 217, 212)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > div.js-stale-session-flash.stale-session-flash",
+      "property": "border-bottom-color",
+      "value": "rgb(212, 168, 45)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > ghcc-consent.position-fixed.bottom-0 > div._23tra1HsiiP6cT-Cka-ycB > div._1Upc2NjY8AlDn177YoVj0y > p.f6QKJD7fhSbnJLarTL-W-.ydkKdaztSS0AeHWIeIHsQ > a",
+      "property": "border-bottom-color",
+      "value": "rgb(216, 185, 255)",
+      "category": "color"
+    },
+    {
+      "selector": "#_R_nd_",
+      "property": "border-bottom-color",
+      "value": "rgb(228, 235, 230)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > ghcc-consent.position-fixed.bottom-0 > div._23tra1HsiiP6cT-Cka-ycB > div._2j0fmugLb1FgYz6KPuB91w > button._1XuCi2WhiqeWRUVp3pnFG3.erL690_8JwUW-R4bJRcfl",
+      "property": "border-bottom-color",
+      "value": "rgb(234, 238, 242)",
+      "category": "color"
+    },
+    {
+      "selector": "#ajax-error-message",
+      "property": "border-bottom-color",
+      "value": "rgb(255, 130, 130)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > a.px-2.tmp-py-4",
+      "property": "border-bottom-color",
+      "value": "rgb(255, 255, 255)",
+      "category": "color"
+    },
+    {
+      "selector": "html",
+      "property": "border-bottom-color",
+      "value": "rgb(31, 35, 40)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > div.Footer__yLWpl0 > a.Link__Q0qcrF > span.Copy__CMyHbK > span.LinkTitle__B7iBkM > svg",
+      "property": "border-bottom-color",
+      "value": "rgb(8, 135, 43)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > button.Button__wfsCbG > svg",
+      "property": "border-bottom-color",
+      "value": "rgb(88, 99, 91)",
+      "category": "color"
+    },
+    {
+      "selector": "#icon-button-837c03bb-c1fd-4d28-a48b-4ba4850454a7",
+      "property": "border-bottom-color",
+      "value": "rgb(89, 99, 110)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > div.js-stale-session-flash.stale-session-flash > span.js-stale-session-flash-signed-in > a.Link--inTextBlock",
+      "property": "border-bottom-color",
+      "value": "rgb(9, 105, 218)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg",
+      "property": "border-left-color",
+      "value": "rgb(0, 0, 0)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.CustomerStoriesSection__D4VG4O > div.CustomerStories__xWvvf5 > div.CustomerStories__gridContent__ilCiSm > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--xsmall-span-12___nUoVM > div.Primer_Brand__Card-module__Card__outer___FFzJY.Primer_Brand__Card-module__Card--fullWidth___nh9Zq > div.Primer_Brand__Card-module__Card___txAQX.Primer_Brand__Card-module__Card--hasLeadingVisual___M8XW4 > div.Primer_Brand__Card-module__Card__action___NKFQ0.Primer_Brand__Card-module__Card__action--arrowOnly___19e3M > span.Primer_Brand__Card-module__Card__actionLabelClip___kEth0",
+      "property": "border-left-color",
+      "value": "rgb(0, 85, 213)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > div.js-stale-session-flash.stale-session-flash > svg",
+      "property": "border-left-color",
+      "value": "rgb(154, 103, 0)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > div.ctaContainer__XiXTge > div.searchSlot__PLyIP2 > button.Primer_Brand__Button-module__Button___scH9Z.Primer_Brand__Button-module__Button--subtle___F7pEE",
+      "property": "border-left-color",
+      "value": "rgb(182, 191, 184)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.Popover.js-hovercard-content > div.Popover-message.Popover-message--bottom-left",
+      "property": "border-left-color",
+      "value": "rgb(209, 217, 224)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.ajax-error-message.flash > svg",
+      "property": "border-left-color",
+      "value": "rgb(209, 36, 47)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > ul.Groups__weN4wF > li.GroupCell__3rf5gs.featured__8zdr8E > div.Group__brYvQ7 > ul.LinkList__vQ9yLT.IconList__WlH-sM > li > a.Link__Q0qcrF.Card__w-iBF7 > span.Thumbnail__vqvSAN > img.LightImage__i9mM_d",
+      "property": "border-left-color",
+      "value": "rgb(210, 217, 212)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > div.js-stale-session-flash.stale-session-flash",
+      "property": "border-left-color",
+      "value": "rgb(212, 168, 45)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > ghcc-consent.position-fixed.bottom-0 > div._23tra1HsiiP6cT-Cka-ycB > div._1Upc2NjY8AlDn177YoVj0y > p.f6QKJD7fhSbnJLarTL-W-.ydkKdaztSS0AeHWIeIHsQ > a",
+      "property": "border-left-color",
+      "value": "rgb(216, 185, 255)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.topRow__-dqkhM > div.toggleSlot__-ODxSX",
+      "property": "border-left-color",
+      "value": "rgb(228, 235, 230)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > ghcc-consent.position-fixed.bottom-0 > div._23tra1HsiiP6cT-Cka-ycB > div._2j0fmugLb1FgYz6KPuB91w > button._1XuCi2WhiqeWRUVp3pnFG3.erL690_8JwUW-R4bJRcfl",
+      "property": "border-left-color",
+      "value": "rgb(234, 238, 242)",
+      "category": "color"
+    },
+    {
+      "selector": "#ajax-error-message",
+      "property": "border-left-color",
+      "value": "rgb(255, 130, 130)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > a.px-2.tmp-py-4",
+      "property": "border-left-color",
+      "value": "rgb(255, 255, 255)",
+      "category": "color"
+    },
+    {
+      "selector": "html",
+      "property": "border-left-color",
+      "value": "rgb(31, 35, 40)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > div.Footer__yLWpl0 > a.Link__Q0qcrF > span.Copy__CMyHbK > span.LinkTitle__B7iBkM > svg",
+      "property": "border-left-color",
+      "value": "rgb(8, 135, 43)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > button.Button__wfsCbG > svg",
+      "property": "border-left-color",
+      "value": "rgb(88, 99, 91)",
+      "category": "color"
+    },
+    {
+      "selector": "#icon-button-837c03bb-c1fd-4d28-a48b-4ba4850454a7",
+      "property": "border-left-color",
+      "value": "rgb(89, 99, 110)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > div.js-stale-session-flash.stale-session-flash > span.js-stale-session-flash-signed-in > a.Link--inTextBlock",
+      "property": "border-left-color",
+      "value": "rgb(9, 105, 218)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg",
+      "property": "border-right-color",
+      "value": "rgb(0, 0, 0)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.CustomerStoriesSection__D4VG4O > div.CustomerStories__xWvvf5 > div.CustomerStories__gridContent__ilCiSm > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--xsmall-span-12___nUoVM > div.Primer_Brand__Card-module__Card__outer___FFzJY.Primer_Brand__Card-module__Card--fullWidth___nh9Zq > div.Primer_Brand__Card-module__Card___txAQX.Primer_Brand__Card-module__Card--hasLeadingVisual___M8XW4 > div.Primer_Brand__Card-module__Card__action___NKFQ0.Primer_Brand__Card-module__Card__action--arrowOnly___19e3M > span.Primer_Brand__Card-module__Card__actionLabelClip___kEth0",
+      "property": "border-right-color",
+      "value": "rgb(0, 85, 213)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > div.js-stale-session-flash.stale-session-flash > svg",
+      "property": "border-right-color",
+      "value": "rgb(154, 103, 0)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > div.ctaContainer__XiXTge > div.searchSlot__PLyIP2 > button.Primer_Brand__Button-module__Button___scH9Z.Primer_Brand__Button-module__Button--subtle___F7pEE",
+      "property": "border-right-color",
+      "value": "rgb(182, 191, 184)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.Popover.js-hovercard-content > div.Popover-message.Popover-message--bottom-left",
+      "property": "border-right-color",
+      "value": "rgb(209, 217, 224)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.ajax-error-message.flash > svg",
+      "property": "border-right-color",
+      "value": "rgb(209, 36, 47)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > ul.Groups__weN4wF > li.GroupCell__3rf5gs.featured__8zdr8E > div.Group__brYvQ7 > ul.LinkList__vQ9yLT.IconList__WlH-sM > li > a.Link__Q0qcrF.Card__w-iBF7 > span.Thumbnail__vqvSAN > img.LightImage__i9mM_d",
+      "property": "border-right-color",
+      "value": "rgb(210, 217, 212)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > div.js-stale-session-flash.stale-session-flash",
+      "property": "border-right-color",
+      "value": "rgb(212, 168, 45)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > ghcc-consent.position-fixed.bottom-0 > div._23tra1HsiiP6cT-Cka-ycB > div._1Upc2NjY8AlDn177YoVj0y > p.f6QKJD7fhSbnJLarTL-W-.ydkKdaztSS0AeHWIeIHsQ > a",
+      "property": "border-right-color",
+      "value": "rgb(216, 185, 255)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.topRow__-dqkhM > div.toggleSlot__-ODxSX",
+      "property": "border-right-color",
+      "value": "rgb(228, 235, 230)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > ghcc-consent.position-fixed.bottom-0 > div._23tra1HsiiP6cT-Cka-ycB > div._2j0fmugLb1FgYz6KPuB91w > button._1XuCi2WhiqeWRUVp3pnFG3.erL690_8JwUW-R4bJRcfl",
+      "property": "border-right-color",
+      "value": "rgb(234, 238, 242)",
+      "category": "color"
+    },
+    {
+      "selector": "#ajax-error-message",
+      "property": "border-right-color",
+      "value": "rgb(255, 130, 130)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > a.px-2.tmp-py-4",
+      "property": "border-right-color",
+      "value": "rgb(255, 255, 255)",
+      "category": "color"
+    },
+    {
+      "selector": "html",
+      "property": "border-right-color",
+      "value": "rgb(31, 35, 40)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > div.Footer__yLWpl0 > a.Link__Q0qcrF > span.Copy__CMyHbK > span.LinkTitle__B7iBkM > svg",
+      "property": "border-right-color",
+      "value": "rgb(8, 135, 43)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > button.Button__wfsCbG > svg",
+      "property": "border-right-color",
+      "value": "rgb(88, 99, 91)",
+      "category": "color"
+    },
+    {
+      "selector": "#icon-button-837c03bb-c1fd-4d28-a48b-4ba4850454a7",
+      "property": "border-right-color",
+      "value": "rgb(89, 99, 110)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > div.js-stale-session-flash.stale-session-flash > span.js-stale-session-flash-signed-in > a.Link--inTextBlock",
+      "property": "border-right-color",
+      "value": "rgb(9, 105, 218)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg",
+      "property": "border-top-color",
+      "value": "rgb(0, 0, 0)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.CustomerStoriesSection__D4VG4O > div.CustomerStories__xWvvf5 > div.CustomerStories__gridContent__ilCiSm > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--xsmall-span-12___nUoVM > div.Primer_Brand__Card-module__Card__outer___FFzJY.Primer_Brand__Card-module__Card--fullWidth___nh9Zq > div.Primer_Brand__Card-module__Card___txAQX.Primer_Brand__Card-module__Card--hasLeadingVisual___M8XW4 > div.Primer_Brand__Card-module__Card__action___NKFQ0.Primer_Brand__Card-module__Card__action--arrowOnly___19e3M > span.Primer_Brand__Card-module__Card__actionLabelClip___kEth0",
+      "property": "border-top-color",
+      "value": "rgb(0, 85, 213)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div > react-partial.loaded > div > div > footer.footer__8A4fhA",
+      "property": "border-top-color",
+      "value": "rgb(13, 103, 49)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > div.js-stale-session-flash.stale-session-flash > svg",
+      "property": "border-top-color",
+      "value": "rgb(154, 103, 0)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > div.ctaContainer__XiXTge > div.searchSlot__PLyIP2 > button.Primer_Brand__Button-module__Button___scH9Z.Primer_Brand__Button-module__Button--subtle___F7pEE",
+      "property": "border-top-color",
+      "value": "rgb(182, 191, 184)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.Popover.js-hovercard-content > div.Popover-message.Popover-message--bottom-left",
+      "property": "border-top-color",
+      "value": "rgb(209, 217, 224)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.ajax-error-message.flash > svg",
+      "property": "border-top-color",
+      "value": "rgb(209, 36, 47)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > ul.Groups__weN4wF > li.GroupCell__3rf5gs.featured__8zdr8E > div.Group__brYvQ7 > ul.LinkList__vQ9yLT.IconList__WlH-sM > li > a.Link__Q0qcrF.Card__w-iBF7 > span.Thumbnail__vqvSAN > img.LightImage__i9mM_d",
+      "property": "border-top-color",
+      "value": "rgb(210, 217, 212)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > div.js-stale-session-flash.stale-session-flash",
+      "property": "border-top-color",
+      "value": "rgb(212, 168, 45)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > ghcc-consent.position-fixed.bottom-0 > div._23tra1HsiiP6cT-Cka-ycB > div._1Upc2NjY8AlDn177YoVj0y > p.f6QKJD7fhSbnJLarTL-W-.ydkKdaztSS0AeHWIeIHsQ > a",
+      "property": "border-top-color",
+      "value": "rgb(216, 185, 255)",
+      "category": "color"
+    },
+    {
+      "selector": "#_R_nd_",
+      "property": "border-top-color",
+      "value": "rgb(228, 235, 230)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > ghcc-consent.position-fixed.bottom-0 > div._23tra1HsiiP6cT-Cka-ycB > div._2j0fmugLb1FgYz6KPuB91w > button._1XuCi2WhiqeWRUVp3pnFG3.erL690_8JwUW-R4bJRcfl",
+      "property": "border-top-color",
+      "value": "rgb(234, 238, 242)",
+      "category": "color"
+    },
+    {
+      "selector": "#ajax-error-message",
+      "property": "border-top-color",
+      "value": "rgb(255, 130, 130)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > a.px-2.tmp-py-4",
+      "property": "border-top-color",
+      "value": "rgb(255, 255, 255)",
+      "category": "color"
+    },
+    {
+      "selector": "html",
+      "property": "border-top-color",
+      "value": "rgb(31, 35, 40)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > div.Footer__yLWpl0 > a.Link__Q0qcrF > span.Copy__CMyHbK > span.LinkTitle__B7iBkM > svg",
+      "property": "border-top-color",
+      "value": "rgb(8, 135, 43)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > button.Button__wfsCbG > svg",
+      "property": "border-top-color",
+      "value": "rgb(88, 99, 91)",
+      "category": "color"
+    },
+    {
+      "selector": "#icon-button-837c03bb-c1fd-4d28-a48b-4ba4850454a7",
+      "property": "border-top-color",
+      "value": "rgb(89, 99, 110)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > div.js-stale-session-flash.stale-session-flash > span.js-stale-session-flash-signed-in > a.Link--inTextBlock",
+      "property": "border-top-color",
+      "value": "rgb(9, 105, 218)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg",
+      "property": "color",
+      "value": "rgb(0, 0, 0)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.CustomerStoriesSection__D4VG4O > div.CustomerStories__xWvvf5 > div.CustomerStories__gridContent__ilCiSm > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--xsmall-span-12___nUoVM > div.Primer_Brand__Card-module__Card__outer___FFzJY.Primer_Brand__Card-module__Card--fullWidth___nh9Zq > div.Primer_Brand__Card-module__Card___txAQX.Primer_Brand__Card-module__Card--hasLeadingVisual___M8XW4 > div.Primer_Brand__Card-module__Card__action___NKFQ0.Primer_Brand__Card-module__Card__action--arrowOnly___19e3M",
+      "property": "color",
+      "value": "rgb(0, 85, 213)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > div.js-stale-session-flash.stale-session-flash > svg",
+      "property": "color",
+      "value": "rgb(154, 103, 0)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.ajax-error-message.flash > svg",
+      "property": "color",
+      "value": "rgb(209, 36, 47)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > ghcc-consent.position-fixed.bottom-0 > div._23tra1HsiiP6cT-Cka-ycB > div._1Upc2NjY8AlDn177YoVj0y > p.f6QKJD7fhSbnJLarTL-W-.ydkKdaztSS0AeHWIeIHsQ > a",
+      "property": "color",
+      "value": "rgb(216, 185, 255)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > a.px-2.tmp-py-4",
+      "property": "color",
+      "value": "rgb(255, 255, 255)",
+      "category": "color"
+    },
+    {
+      "selector": "html",
+      "property": "color",
+      "value": "rgb(31, 35, 40)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > div.Footer__yLWpl0 > a.Link__Q0qcrF > span.Copy__CMyHbK > span.LinkTitle__B7iBkM > svg",
+      "property": "color",
+      "value": "rgb(8, 135, 43)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > button.Button__wfsCbG > svg",
+      "property": "color",
+      "value": "rgb(88, 99, 91)",
+      "category": "color"
+    },
+    {
+      "selector": "#icon-button-837c03bb-c1fd-4d28-a48b-4ba4850454a7",
+      "property": "color",
+      "value": "rgb(89, 99, 110)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > div.js-stale-session-flash.stale-session-flash > span.js-stale-session-flash-signed-in > a.Link--inTextBlock",
+      "property": "color",
+      "value": "rgb(9, 105, 218)",
+      "category": "color"
+    },
+    {
+      "selector": "html",
+      "property": "fill",
+      "value": "rgb(0, 0, 0)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.CustomerStoriesSection__D4VG4O > div.CustomerStories__xWvvf5 > div.CustomerStories__gridContent__ilCiSm > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--xsmall-span-12___nUoVM > div.Primer_Brand__Card-module__Card__outer___FFzJY.Primer_Brand__Card-module__Card--fullWidth___nh9Zq > div.Primer_Brand__Card-module__Card___txAQX.Primer_Brand__Card-module__Card--hasLeadingVisual___M8XW4 > div.Primer_Brand__Card-module__Card__action___NKFQ0.Primer_Brand__Card-module__Card__action--arrowOnly___19e3M > span.Primer_Brand__Card-module__Card__actionIcon___KF4ar.Primer_Brand__Card-module__Card__actionIcon--arrowOnly___vCck1 > svg > path",
+      "property": "fill",
+      "value": "rgb(0, 85, 213)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > div.js-stale-session-flash.stale-session-flash > svg",
+      "property": "fill",
+      "value": "rgb(154, 103, 0)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.HeroSection__R4eqX9 > div.Hero__ZQ19CN > div.HeroSequence__ewvN7g > div.Product__njOtv1 > div.Product__JCupxb > div.Wrapper__H1gdC8.Background__x8lac6 > svg > g > rect",
+      "property": "fill",
+      "value": "rgb(159, 81, 250)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.IntroSection__LRa3Yv > div.Intro__2ZItyX > div.Intro__grid_content__RVEK3j > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Intro__mona__Wywr6D > div.MonaHead__cARNFC > svg > path",
+      "property": "fill",
+      "value": "rgb(184, 112, 255)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.ajax-error-message.flash > svg",
+      "property": "fill",
+      "value": "rgb(209, 36, 47)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.IntroSection__LRa3Yv > div.Intro__2ZItyX > div.Intro__grid_content__RVEK3j > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Intro__mona__Wywr6D > div.MonaHead__cARNFC > svg > path",
+      "property": "fill",
+      "value": "rgb(218, 114, 16)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.HeroSection__R4eqX9 > div.Hero__ZQ19CN > div.HeroSequence__ewvN7g > div.Product__njOtv1 > div.Product__JCupxb > div.Wrapper__H1gdC8.Background__x8lac6 > svg > g > rect",
+      "property": "fill",
+      "value": "rgb(219, 157, 0)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.HeroSection__R4eqX9 > div.Hero__ZQ19CN > div.HeroSequence__ewvN7g > div.Product__njOtv1 > div.Product__JCupxb > div.Wrapper__H1gdC8.Background__x8lac6 > svg > rect",
+      "property": "fill",
+      "value": "rgb(242, 245, 243)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.IntroSection__LRa3Yv > div.Intro__2ZItyX > div.Intro__grid_content__RVEK3j > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Intro__mona__Wywr6D > div.MonaHead__cARNFC > svg > path",
+      "property": "fill",
+      "value": "rgb(255, 128, 210)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.TestimonialsSection__07eeeS > div.TestimonialsSection__logoMarquee__LLa-Zn > div.TestimonialsSection__gridContent__-iEXoX.TestimonialsSection__gridContent--mobileFullWidth__f8LZIq > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Primer_Brand__LogoSuite-module__LogoSuite___bHvbJ.Primer_Brand__LogoSuite-module__LogoSuite--center___j119b > div.Primer_Brand__LogoSuite-module__LogoSuite__logobar--has-marquee___tyW6K.Primer_Brand__LogoSuite-module__LogoSuite__logobar___3IogC > div.Primer_Brand__LogoSuite-module__LogoSuite__logobar-marquee____s6pK > div.Primer_Brand__LogoSuite-module__LogoSuite__logobar-marqueeGroup___bUhyS.Primer_Brand__LogoSuite-module__LogoSuite__logobar-marqueeGroup--speed-slow___NZHrb > svg > defs > clippath > rect",
+      "property": "fill",
+      "value": "rgb(255, 255, 255)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.IntroSection__LRa3Yv > div.Intro__2ZItyX > div.Intro__grid_content__RVEK3j > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Intro__mona__Wywr6D > div.MonaHead__cARNFC > svg > path",
+      "property": "fill",
+      "value": "rgb(3, 119, 255)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.HeroSection__R4eqX9 > div.Hero__ZQ19CN > div.HeroSequence__ewvN7g > div.Product__njOtv1 > div.Product__JCupxb > div.Wrapper__H1gdC8.Background__x8lac6 > svg > g > rect",
+      "property": "fill",
+      "value": "rgb(35, 234, 87)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.HeroSection__R4eqX9 > div.Hero__ZQ19CN > div.HeroSequence__ewvN7g > div.Product__njOtv1 > div.Product__JCupxb > div.Wrapper__H1gdC8.Background__x8lac6 > svg > g > rect",
+      "property": "fill",
+      "value": "rgb(48, 148, 255)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.TestimonialsSection__07eeeS > div.TestimonialsSection__logoMarquee__LLa-Zn > div.TestimonialsSection__gridContent__-iEXoX.TestimonialsSection__gridContent--mobileFullWidth__f8LZIq > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Primer_Brand__LogoSuite-module__LogoSuite___bHvbJ.Primer_Brand__LogoSuite-module__LogoSuite--center___j119b > div.Primer_Brand__LogoSuite-module__LogoSuite__logobar--has-marquee___tyW6K.Primer_Brand__LogoSuite-module__LogoSuite__logobar___3IogC > div.Primer_Brand__LogoSuite-module__LogoSuite__logobar-marquee____s6pK > div.Primer_Brand__LogoSuite-module__LogoSuite__logobar-marqueeGroup___bUhyS.Primer_Brand__LogoSuite-module__LogoSuite__logobar-marqueeGroup--speed-slow___NZHrb > svg",
+      "property": "fill",
+      "value": "rgb(53, 61, 55)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > div.Footer__yLWpl0 > a.Link__Q0qcrF > span.Copy__CMyHbK > span.LinkTitle__B7iBkM > svg",
+      "property": "fill",
+      "value": "rgb(8, 135, 43)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > button.Button__wfsCbG > svg",
+      "property": "fill",
+      "value": "rgb(88, 99, 91)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg",
+      "property": "outline-color",
+      "value": "rgb(0, 0, 0)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.CustomerStoriesSection__D4VG4O > div.CustomerStories__xWvvf5 > div.CustomerStories__gridContent__ilCiSm > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--xsmall-span-12___nUoVM > div.Primer_Brand__Card-module__Card__outer___FFzJY.Primer_Brand__Card-module__Card--fullWidth___nh9Zq > div.Primer_Brand__Card-module__Card___txAQX.Primer_Brand__Card-module__Card--hasLeadingVisual___M8XW4 > div.Primer_Brand__Card-module__Card__action___NKFQ0.Primer_Brand__Card-module__Card__action--arrowOnly___19e3M",
+      "property": "outline-color",
+      "value": "rgb(0, 85, 213)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > div.js-stale-session-flash.stale-session-flash > svg",
+      "property": "outline-color",
+      "value": "rgb(154, 103, 0)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.ajax-error-message.flash > svg",
+      "property": "outline-color",
+      "value": "rgb(209, 36, 47)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > ghcc-consent.position-fixed.bottom-0 > div._23tra1HsiiP6cT-Cka-ycB > div._1Upc2NjY8AlDn177YoVj0y > p.f6QKJD7fhSbnJLarTL-W-.ydkKdaztSS0AeHWIeIHsQ > a",
+      "property": "outline-color",
+      "value": "rgb(216, 185, 255)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > a.px-2.tmp-py-4",
+      "property": "outline-color",
+      "value": "rgb(255, 255, 255)",
+      "category": "color"
+    },
+    {
+      "selector": "html",
+      "property": "outline-color",
+      "value": "rgb(31, 35, 40)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > div.Footer__yLWpl0 > a.Link__Q0qcrF > span.Copy__CMyHbK > span.LinkTitle__B7iBkM > svg",
+      "property": "outline-color",
+      "value": "rgb(8, 135, 43)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > button.Button__wfsCbG > svg",
+      "property": "outline-color",
+      "value": "rgb(88, 99, 91)",
+      "category": "color"
+    },
+    {
+      "selector": "#icon-button-837c03bb-c1fd-4d28-a48b-4ba4850454a7",
+      "property": "outline-color",
+      "value": "rgb(89, 99, 110)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > div.js-stale-session-flash.stale-session-flash > span.js-stale-session-flash-signed-in > a.Link--inTextBlock",
+      "property": "outline-color",
+      "value": "rgb(9, 105, 218)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.CustomerStoriesSection__D4VG4O > div.CustomerStories__xWvvf5 > div.CustomerStories__gridContent__ilCiSm > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--xsmall-span-12___nUoVM > div.Primer_Brand__Card-module__Card__outer___FFzJY.Primer_Brand__Card-module__Card--fullWidth___nh9Zq > div.Primer_Brand__Card-module__Card___txAQX.Primer_Brand__Card-module__Card--hasLeadingVisual___M8XW4 > div.Primer_Brand__Card-module__Card__action___NKFQ0.Primer_Brand__Card-module__Card__action--arrowOnly___19e3M > span.Primer_Brand__Card-module__Card__actionIcon___KF4ar.Primer_Brand__Card-module__Card__actionIcon--arrowOnly___vCck1 > svg > path",
+      "property": "stroke",
+      "value": "rgb(0, 85, 213)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.HeroSection__R4eqX9 > div.Hero__ZQ19CN > div.HeroSequence__ewvN7g > div.Product__njOtv1 > div.Product__JCupxb > div.Wrapper__H1gdC8.Background__x8lac6 > svg > path",
+      "property": "stroke",
+      "value": "rgb(210, 217, 212)",
+      "category": "color"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > ghcc-consent.position-fixed.bottom-0 > div._23tra1HsiiP6cT-Cka-ycB > div._1Upc2NjY8AlDn177YoVj0y > span._1V_hlU-7jdtPiooHMu89BB.w8hcgFksdo30C8w-bygqu > svg",
+      "property": "stroke",
+      "value": "rgb(255, 255, 255)",
+      "category": "color"
+    },
+    {
+      "selector": "#_R_5knd_",
+      "property": "font-family",
+      "value": "\"Mona Sans Mono\", monospace",
+      "category": "font-family"
+    },
+    {
+      "selector": "html > body.logged-out.env-production",
+      "property": "font-family",
+      "value": "\"Mona Sans VF\", -apple-system, \"system-ui\", \"Segoe UI\", \"Noto Sans Backtick Fix\", \"Noto Sans\", Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\"",
+      "category": "font-family"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.topRow__-dqkhM > div.MobileAuthAction__GzTYIn > a.Primer_Brand__Button-module__Button___scH9Z.Primer_Brand__Button-module__Button--subtle___F7pEE > span.Primer_Brand__Button-module__Button__text___ED0bX > span.Primer_Brand__Text-module__Text___XeGJJ.Primer_Brand__Text-module__Text-font--mona-sans___a8XJD",
+      "property": "font-family",
+      "value": "\"Mona Sans\", MonaSansFallback, -apple-system, \"system-ui\", \"Segoe UI\", Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\"",
+      "category": "font-family"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > ghcc-consent.position-fixed.bottom-0 > div._23tra1HsiiP6cT-Cka-ycB > div._1Upc2NjY8AlDn177YoVj0y > span._1V_hlU-7jdtPiooHMu89BB.w8hcgFksdo30C8w-bygqu",
+      "property": "font-family",
+      "value": "\"Segoe UI\", SegoeUI, Arial, sans-serif",
+      "category": "font-family"
+    },
+    {
+      "selector": "html",
+      "property": "font-family",
+      "value": "sans-serif",
+      "category": "font-family"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.TestimonialsSection__07eeeS > div.TestimonialsSection__testimonials__AC8HPy > div.TestimonialsSection__gridContent__-iEXoX > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Testimonials__aI2Mbi > div.Testimonials__quotes__44PLu4 > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup___WSHAX > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__content____OwRq > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slides___bujxD > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slide___BQN5P.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slide--active___Po_Ui > figure.Primer_Brand__Testimonial-module__Testimonial___kxB6R.Primer_Brand__Testimonial-module__Testimonial--variant-minimal___TFtAO > div.Primer_Brand__Testimonial-module__Testimonial__quoteWrapper___vcgUf > div.Primer_Brand__Testimonial-module__Testimonial__quoteMark___sC3I2.Primer_Brand__Testimonial-module__Testimonial__quoteMark--green___zmlvZ",
+      "property": "border-bottom-left-radius",
+      "value": "12px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > button.Button__wfsCbG",
+      "property": "border-bottom-left-radius",
+      "value": "24px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.TestimonialsSection__07eeeS > div.TestimonialsSection__logoMarquee__LLa-Zn > div.TestimonialsSection__gridContent__-iEXoX.TestimonialsSection__gridContent--mobileFullWidth__f8LZIq > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Primer_Brand__LogoSuite-module__LogoSuite___bHvbJ.Primer_Brand__LogoSuite-module__LogoSuite--center___j119b > div.Primer_Brand__LogoSuite-module__LogoSuite__logobar--has-marquee___tyW6K.Primer_Brand__LogoSuite-module__LogoSuite__logobar___3IogC > button.Primer_Brand__LogoSuite-module__LogoSuite__logobar-playPauseButton___KDfie",
+      "property": "border-bottom-left-radius",
+      "value": "48px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > ul.Groups__weN4wF > li.GroupCell__3rf5gs.featured__8zdr8E > div.Group__brYvQ7 > ul.LinkList__vQ9yLT.IconList__WlH-sM > li > a.Link__Q0qcrF.Card__w-iBF7 > span.Icon__xpGsPX",
+      "property": "border-bottom-left-radius",
+      "value": "4px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.HeroSection__R4eqX9 > div.Hero__ZQ19CN > div.HeroPagination__H5tR7v > div.HeroPagination__controls__Eots1d > button.PlayButton__8g3Kj4.HeroPagination__playback__I6F7TB",
+      "property": "border-bottom-left-radius",
+      "value": "50%",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > span.progress-pjax-loader.Progress",
+      "property": "border-bottom-left-radius",
+      "value": "6px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.IntroSection__LRa3Yv > div.Intro__2ZItyX > div.Intro__grid_content__RVEK3j > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Intro__content__klpGdB > div.Intro__ctas__baxrPv.Intro__ctas--signUp__1SqWhk > form.SignUpForm__VDbyAG.Intro__ctas_signUpForm__wZeXhA",
+      "property": "border-bottom-left-radius",
+      "value": "8px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.HeroSection__R4eqX9 > div.Hero__ZQ19CN > div.HeroPagination__H5tR7v > div.HeroPagination__chapters__bLRWC8 > div.HeroPagination__chapters_viewport__vAeGXk > ul.HeroPagination__chapters_list__msp0XY > li.HeroPagination__chapters_item__8uFAeF > button.HeroPagination__chapters_button__tFR1-t",
+      "property": "border-bottom-left-radius",
+      "value": "9999.01px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.TestimonialsSection__07eeeS > div.TestimonialsSection__testimonials__AC8HPy > div.TestimonialsSection__gridContent__-iEXoX > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Testimonials__aI2Mbi > div.Testimonials__quotes__44PLu4 > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup___WSHAX > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__content____OwRq > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slides___bujxD > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slide___BQN5P.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slide--active___Po_Ui > figure.Primer_Brand__Testimonial-module__Testimonial___kxB6R.Primer_Brand__Testimonial-module__Testimonial--variant-minimal___TFtAO > div.Primer_Brand__Testimonial-module__Testimonial__quoteWrapper___vcgUf > div.Primer_Brand__Testimonial-module__Testimonial__quoteMark___sC3I2.Primer_Brand__Testimonial-module__Testimonial__quoteMark--green___zmlvZ",
+      "property": "border-bottom-right-radius",
+      "value": "12px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > button.Button__wfsCbG",
+      "property": "border-bottom-right-radius",
+      "value": "24px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.TestimonialsSection__07eeeS > div.TestimonialsSection__logoMarquee__LLa-Zn > div.TestimonialsSection__gridContent__-iEXoX.TestimonialsSection__gridContent--mobileFullWidth__f8LZIq > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Primer_Brand__LogoSuite-module__LogoSuite___bHvbJ.Primer_Brand__LogoSuite-module__LogoSuite--center___j119b > div.Primer_Brand__LogoSuite-module__LogoSuite__logobar--has-marquee___tyW6K.Primer_Brand__LogoSuite-module__LogoSuite__logobar___3IogC > button.Primer_Brand__LogoSuite-module__LogoSuite__logobar-playPauseButton___KDfie",
+      "property": "border-bottom-right-radius",
+      "value": "48px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > ul.Groups__weN4wF > li.GroupCell__3rf5gs.featured__8zdr8E > div.Group__brYvQ7 > ul.LinkList__vQ9yLT.IconList__WlH-sM > li > a.Link__Q0qcrF.Card__w-iBF7 > span.Icon__xpGsPX",
+      "property": "border-bottom-right-radius",
+      "value": "4px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.HeroSection__R4eqX9 > div.Hero__ZQ19CN > div.HeroPagination__H5tR7v > div.HeroPagination__controls__Eots1d > button.PlayButton__8g3Kj4.HeroPagination__playback__I6F7TB",
+      "property": "border-bottom-right-radius",
+      "value": "50%",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > span.progress-pjax-loader.Progress",
+      "property": "border-bottom-right-radius",
+      "value": "6px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.IntroSection__LRa3Yv > div.Intro__2ZItyX > div.Intro__grid_content__RVEK3j > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Intro__content__klpGdB > div.Intro__ctas__baxrPv.Intro__ctas--signUp__1SqWhk > form.SignUpForm__VDbyAG.Intro__ctas_signUpForm__wZeXhA",
+      "property": "border-bottom-right-radius",
+      "value": "8px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.HeroSection__R4eqX9 > div.Hero__ZQ19CN > div.HeroPagination__H5tR7v > div.HeroPagination__chapters__bLRWC8 > div.HeroPagination__chapters_viewport__vAeGXk > ul.HeroPagination__chapters_list__msp0XY > li.HeroPagination__chapters_item__8uFAeF > button.HeroPagination__chapters_button__tFR1-t",
+      "property": "border-bottom-right-radius",
+      "value": "9999.01px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.TestimonialsSection__07eeeS > div.TestimonialsSection__testimonials__AC8HPy > div.TestimonialsSection__gridContent__-iEXoX > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Testimonials__aI2Mbi > div.Testimonials__quotes__44PLu4 > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup___WSHAX > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__content____OwRq > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slides___bujxD > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slide___BQN5P.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slide--active___Po_Ui > figure.Primer_Brand__Testimonial-module__Testimonial___kxB6R.Primer_Brand__Testimonial-module__Testimonial--variant-minimal___TFtAO > div.Primer_Brand__Testimonial-module__Testimonial__quoteWrapper___vcgUf > div.Primer_Brand__Testimonial-module__Testimonial__quoteMark___sC3I2.Primer_Brand__Testimonial-module__Testimonial__quoteMark--green___zmlvZ",
+      "property": "border-top-left-radius",
+      "value": "12px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > button.Button__wfsCbG",
+      "property": "border-top-left-radius",
+      "value": "24px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.TestimonialsSection__07eeeS > div.TestimonialsSection__logoMarquee__LLa-Zn > div.TestimonialsSection__gridContent__-iEXoX.TestimonialsSection__gridContent--mobileFullWidth__f8LZIq > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Primer_Brand__LogoSuite-module__LogoSuite___bHvbJ.Primer_Brand__LogoSuite-module__LogoSuite--center___j119b > div.Primer_Brand__LogoSuite-module__LogoSuite__logobar--has-marquee___tyW6K.Primer_Brand__LogoSuite-module__LogoSuite__logobar___3IogC > button.Primer_Brand__LogoSuite-module__LogoSuite__logobar-playPauseButton___KDfie",
+      "property": "border-top-left-radius",
+      "value": "48px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > ul.Groups__weN4wF > li.GroupCell__3rf5gs.featured__8zdr8E > div.Group__brYvQ7 > ul.LinkList__vQ9yLT.IconList__WlH-sM > li > a.Link__Q0qcrF.Card__w-iBF7 > span.Icon__xpGsPX",
+      "property": "border-top-left-radius",
+      "value": "4px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.HeroSection__R4eqX9 > div.Hero__ZQ19CN > div.HeroPagination__H5tR7v > div.HeroPagination__controls__Eots1d > button.PlayButton__8g3Kj4.HeroPagination__playback__I6F7TB",
+      "property": "border-top-left-radius",
+      "value": "50%",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > span.progress-pjax-loader.Progress",
+      "property": "border-top-left-radius",
+      "value": "6px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.IntroSection__LRa3Yv > div.Intro__2ZItyX > div.Intro__grid_content__RVEK3j > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Intro__content__klpGdB > div.Intro__ctas__baxrPv.Intro__ctas--signUp__1SqWhk > form.SignUpForm__VDbyAG.Intro__ctas_signUpForm__wZeXhA",
+      "property": "border-top-left-radius",
+      "value": "8px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.HeroSection__R4eqX9 > div.Hero__ZQ19CN > div.HeroPagination__H5tR7v > div.HeroPagination__chapters__bLRWC8 > div.HeroPagination__chapters_viewport__vAeGXk > ul.HeroPagination__chapters_list__msp0XY > li.HeroPagination__chapters_item__8uFAeF > button.HeroPagination__chapters_button__tFR1-t",
+      "property": "border-top-left-radius",
+      "value": "9999.01px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.TestimonialsSection__07eeeS > div.TestimonialsSection__testimonials__AC8HPy > div.TestimonialsSection__gridContent__-iEXoX > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Testimonials__aI2Mbi > div.Testimonials__quotes__44PLu4 > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup___WSHAX > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__content____OwRq > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slides___bujxD > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slide___BQN5P.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slide--active___Po_Ui > figure.Primer_Brand__Testimonial-module__Testimonial___kxB6R.Primer_Brand__Testimonial-module__Testimonial--variant-minimal___TFtAO > div.Primer_Brand__Testimonial-module__Testimonial__quoteWrapper___vcgUf > div.Primer_Brand__Testimonial-module__Testimonial__quoteMark___sC3I2.Primer_Brand__Testimonial-module__Testimonial__quoteMark--green___zmlvZ",
+      "property": "border-top-right-radius",
+      "value": "12px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > button.Button__wfsCbG",
+      "property": "border-top-right-radius",
+      "value": "24px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.TestimonialsSection__07eeeS > div.TestimonialsSection__logoMarquee__LLa-Zn > div.TestimonialsSection__gridContent__-iEXoX.TestimonialsSection__gridContent--mobileFullWidth__f8LZIq > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Primer_Brand__LogoSuite-module__LogoSuite___bHvbJ.Primer_Brand__LogoSuite-module__LogoSuite--center___j119b > div.Primer_Brand__LogoSuite-module__LogoSuite__logobar--has-marquee___tyW6K.Primer_Brand__LogoSuite-module__LogoSuite__logobar___3IogC > button.Primer_Brand__LogoSuite-module__LogoSuite__logobar-playPauseButton___KDfie",
+      "property": "border-top-right-radius",
+      "value": "48px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > ul.Groups__weN4wF > li.GroupCell__3rf5gs.featured__8zdr8E > div.Group__brYvQ7 > ul.LinkList__vQ9yLT.IconList__WlH-sM > li > a.Link__Q0qcrF.Card__w-iBF7 > span.Icon__xpGsPX",
+      "property": "border-top-right-radius",
+      "value": "4px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.HeroSection__R4eqX9 > div.Hero__ZQ19CN > div.HeroPagination__H5tR7v > div.HeroPagination__controls__Eots1d > button.PlayButton__8g3Kj4.HeroPagination__playback__I6F7TB",
+      "property": "border-top-right-radius",
+      "value": "50%",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > span.progress-pjax-loader.Progress",
+      "property": "border-top-right-radius",
+      "value": "6px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.IntroSection__LRa3Yv > div.Intro__2ZItyX > div.Intro__grid_content__RVEK3j > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Intro__content__klpGdB > div.Intro__ctas__baxrPv.Intro__ctas--signUp__1SqWhk > form.SignUpForm__VDbyAG.Intro__ctas_signUpForm__wZeXhA",
+      "property": "border-top-right-radius",
+      "value": "8px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.HeroSection__R4eqX9 > div.Hero__ZQ19CN > div.HeroPagination__H5tR7v > div.HeroPagination__chapters__bLRWC8 > div.HeroPagination__chapters_viewport__vAeGXk > ul.HeroPagination__chapters_list__msp0XY > li.HeroPagination__chapters_item__8uFAeF > button.HeroPagination__chapters_button__tFR1-t",
+      "property": "border-top-right-radius",
+      "value": "9999.01px",
+      "category": "radius"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk > ul.Groups__weN4wF > li.GroupCell__3rf5gs.featured__8zdr8E > div.Group__brYvQ7 > ul.LinkList__vQ9yLT.IconList__WlH-sM > li > a.Link__Q0qcrF.Card__w-iBF7",
+      "property": "column-gap",
+      "value": "10px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.topRow__-dqkhM > div.MobileAuthAction__GzTYIn > a.Primer_Brand__Button-module__Button___scH9Z.Primer_Brand__Button-module__Button--subtle___F7pEE",
+      "property": "column-gap",
+      "value": "12px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.IntroSection__LRa3Yv > div.Intro__2ZItyX > div.Intro__grid_content__RVEK3j > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Intro__content__klpGdB > div.Intro__header__1xAHJ2",
+      "property": "column-gap",
+      "value": "16px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > ul.Groups__weN4wF > li.GroupCell__3rf5gs.featured__8zdr8E > div.Group__brYvQ7 > ul.LinkList__vQ9yLT.IconList__WlH-sM > li > a.Link__Q0qcrF.Card__w-iBF7",
+      "property": "column-gap",
+      "value": "20px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > ul.Groups__weN4wF > li.GroupCell__3rf5gs.featured__8zdr8E > div.Group__brYvQ7",
+      "property": "column-gap",
+      "value": "24px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.TestimonialsSection__07eeeS > div.TestimonialsSection__testimonials__AC8HPy > div.TestimonialsSection__gridContent__-iEXoX > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Testimonials__aI2Mbi > div.Testimonials__quotes__44PLu4 > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup___WSHAX > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__content____OwRq > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slides___bujxD > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slide___BQN5P.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slide--active___Po_Ui > figure.Primer_Brand__Testimonial-module__Testimonial___kxB6R.Primer_Brand__Testimonial-module__Testimonial--variant-minimal___TFtAO > div.Primer_Brand__Testimonial-module__Testimonial__media___rvn7k.Primer_Brand__TestimonialGroup-module__TestimonialGroup__media____4w1m > figcaption.Primer_Brand__Testimonial-module__Testimonial-caption___8c_KF",
+      "property": "column-gap",
+      "value": "2px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > ul.Groups__weN4wF > li.GroupCell__3rf5gs.featured__8zdr8E > div.Group__brYvQ7 > ul.LinkList__vQ9yLT.IconList__WlH-sM",
+      "property": "column-gap",
+      "value": "32px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.TestimonialsSection__07eeeS > div.TestimonialsSection__testimonials__AC8HPy > div.TestimonialsSection__gridContent__-iEXoX > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Testimonials__aI2Mbi > div.Testimonials__quotes__44PLu4 > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup___WSHAX > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__content____OwRq > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slides___bujxD > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slide___BQN5P.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slide--active___Po_Ui > figure.Primer_Brand__Testimonial-module__Testimonial___kxB6R.Primer_Brand__Testimonial-module__Testimonial--variant-minimal___TFtAO > div.Primer_Brand__Testimonial-module__Testimonial__quoteWrapper___vcgUf",
+      "property": "column-gap",
+      "value": "48px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > ul.Groups__weN4wF > li.GroupCell__3rf5gs.featured__8zdr8E > div.Group__brYvQ7 > ul.LinkList__vQ9yLT.IconList__WlH-sM > li > a.Link__Q0qcrF.Card__w-iBF7 > span.Copy__CMyHbK",
+      "property": "column-gap",
+      "value": "4px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > ul.Groups__weN4wF > li.GroupCell__3rf5gs > div.Group__brYvQ7 > ul.LinkList__vQ9yLT.IconList__WlH-sM > li > a.Link__Q0qcrF > span.Copy__CMyHbK",
+      "property": "column-gap",
+      "value": "6px",
+      "category": "spacing"
+    },
+    {
+      "selector": "#FormControl--_R_9j8l_",
+      "property": "column-gap",
+      "value": "8px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.TestimonialsSection__07eeeS > div.TestimonialsSection__logoMarquee__LLa-Zn > div.TestimonialsSection__gridContent__-iEXoX.TestimonialsSection__gridContent--mobileFullWidth__f8LZIq > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Primer_Brand__LogoSuite-module__LogoSuite___bHvbJ.Primer_Brand__LogoSuite-module__LogoSuite--center___j119b > div.Primer_Brand__LogoSuite-module__LogoSuite__logobar--has-marquee___tyW6K.Primer_Brand__LogoSuite-module__LogoSuite__logobar___3IogC > div.Primer_Brand__LogoSuite-module__LogoSuite__logobar-marquee____s6pK",
+      "property": "column-gap",
+      "value": "96px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > ul.Groups__weN4wF > li.GroupCell__3rf5gs.featured__8zdr8E > div.Group__brYvQ7 > ul.LinkList__vQ9yLT.IconList__WlH-sM > li > a.Link__Q0qcrF.Card__w-iBF7",
+      "property": "margin-bottom",
+      "value": "-12px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.ShowcaseSection__udK1eB > div.ShowcaseSection__gridFrame__pxIkBe > div.ShowcaseSection__gridContent__UHFJWr > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO",
+      "property": "margin-bottom",
+      "value": "-1px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW",
+      "property": "margin-bottom",
+      "value": "-20px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.CustomerStoriesSection__D4VG4O > div.CustomerStories__xWvvf5 > div.CustomerStories__gridContent__ilCiSm > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--xsmall-span-12___nUoVM > div.Primer_Brand__Card-module__Card__outer___FFzJY.Primer_Brand__Card-module__Card--fullWidth___nh9Zq > div.Primer_Brand__Card-module__Card___txAQX.Primer_Brand__Card-module__Card--hasLeadingVisual___M8XW4 > h3.Primer_Brand__Heading-module__Heading___fudyh.Primer_Brand__Heading-module__Heading-font--mona-sans___0OM_a",
+      "property": "margin-bottom",
+      "value": "12px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div > react-partial.loaded > div > div > footer.footer__8A4fhA > div.container__kVJA3u > div.topRow__EL-6UQ > section.newsletter__5-VDgZ.newsletter__vt4udc > a.logoLink__uQwv2B",
+      "property": "margin-bottom",
+      "value": "16px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.CustomerStoriesSection__D4VG4O > div.CustomerStories__xWvvf5 > div.CustomerStories__gridContent__ilCiSm > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--xsmall-span-12___nUoVM > div.Primer_Brand__Card-module__Card__outer___FFzJY.Primer_Brand__Card-module__Card--fullWidth___nh9Zq > div.Primer_Brand__Card-module__Card___txAQX.Primer_Brand__Card-module__Card--hasLeadingVisual___M8XW4 > div.Primer_Brand__Card-module__Card__leadingVisual___l_R3_",
+      "property": "margin-bottom",
+      "value": "36px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > ghcc-consent.position-fixed.bottom-0 > div._23tra1HsiiP6cT-Cka-ycB > div._2j0fmugLb1FgYz6KPuB91w > button._1XuCi2WhiqeWRUVp3pnFG3.erL690_8JwUW-R4bJRcfl",
+      "property": "margin-bottom",
+      "value": "4px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.FooterSection__In9sgb > div.FooterSection__gridFrame__5iXxeq > div.FooterSection__gridContent__8snL8f > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > section.CommunityFooter__cRboXI > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--xsmall-span-12___nUoVM > section.Primer_Brand__Hero-module__Hero___It6gj.Primer_Brand__Hero-module__Hero--variant-default___lNgHw > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-default___8j2YD > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--large-span-12___vOyTO > div.Primer_Brand__Stack-module__Stack___kkChc.Primer_Brand__Stack-module__Stack--vertical___bDZvE > span.Primer_Brand__Hero-module__Hero-label___XJftM.CommunityFooter__label__4RXAr-",
+      "property": "margin-bottom",
+      "value": "80px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.DataMarqueeSection__dogvyq > div.DataMarquee__z4aEos > div.DataMarquee__viewport__YNeuHH > ul.DataMarquee__track__zxp-zo > li.DataMarquee__block__3A2TYk > a.DataMarquee__event__kLHQ9M > span.Primer_Brand__Text-module__Text___XeGJJ.Primer_Brand__Text-module__Text-font--mona-sans___a8XJD",
+      "property": "margin-bottom",
+      "value": "8px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > ul.Groups__weN4wF > li.GroupCell__3rf5gs.featured__8zdr8E > div.Group__brYvQ7 > ul.LinkList__vQ9yLT.IconList__WlH-sM > li > a.Link__Q0qcrF.Card__w-iBF7",
+      "property": "margin-left",
+      "value": "-12px",
+      "category": "spacing"
+    },
+    {
+      "selector": "#ajax-error-message",
+      "property": "margin-left",
+      "value": "-487px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > div.ctaContainer__XiXTge > div.searchSlot__PLyIP2 > button.Primer_Brand__Button-module__Button___scH9Z.Primer_Brand__Button-module__Button--subtle___F7pEE > span.Primer_Brand__Button-module__Button__text___ED0bX > span.Primer_Brand__Text-module__Text___XeGJJ.Primer_Brand__Text-module__Text-font--mona-sans___a8XJD > span.content__-QV4lC > kbd.kbd__-xAXYz",
+      "property": "margin-left",
+      "value": "109.359px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.IntroSection__LRa3Yv > div.Intro__2ZItyX > div.Intro__grid_content__RVEK3j",
+      "property": "margin-left",
+      "value": "128px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > div.ctaContainer__XiXTge",
+      "property": "margin-left",
+      "value": "16px",
+      "category": "spacing"
+    },
+    {
+      "selector": "#FirstElement__WuwIpX-_R_3i5_",
+      "property": "margin-left",
+      "value": "267px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > button.Button__wfsCbG > svg",
+      "property": "margin-left",
+      "value": "4px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > ghcc-consent.position-fixed.bottom-0 > div._23tra1HsiiP6cT-Cka-ycB > div._2j0fmugLb1FgYz6KPuB91w",
+      "property": "margin-left",
+      "value": "72px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O",
+      "property": "margin-left",
+      "value": "80px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > div.ctaContainer__XiXTge > div.AuthActions__J52IGi > div.signInWrap___-hg2x > a.Primer_Brand__Button-module__Button___scH9Z.Primer_Brand__Button-module__Button--subtle___F7pEE",
+      "property": "margin-left",
+      "value": "8px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > ul.Groups__weN4wF > li.GroupCell__3rf5gs.featured__8zdr8E > div.Group__brYvQ7 > ul.LinkList__vQ9yLT.IconList__WlH-sM > li > a.Link__Q0qcrF.Card__w-iBF7",
+      "property": "margin-right",
+      "value": "-12px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.CustomerStoriesSection__D4VG4O > div.CustomerStories__xWvvf5 > div.CustomerStories__gridContent__ilCiSm > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.CustomerStories__divider__L-xWwU > div.ColorDivider__5haUfi.ColorDivider--thick__g31wX5 > div.ColorDivider__duckyTrack__t9JWIg > img.Primer_Brand__Image-module__Image___JSzlx.ColorDivider__ducky__r1laJn",
+      "property": "margin-right",
+      "value": "-4px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.IntroSection__LRa3Yv > div.Intro__2ZItyX > div.Intro__grid_content__RVEK3j",
+      "property": "margin-right",
+      "value": "128px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > div.js-stale-session-flash.stale-session-flash > svg",
+      "property": "margin-right",
+      "value": "12px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.topRow__-dqkhM > div.LogoSlot__mHAmXE > a.logo__bX9RKh",
+      "property": "margin-right",
+      "value": "16px",
+      "category": "spacing"
+    },
+    {
+      "selector": "#FirstElement__WuwIpX-_R_3i5_",
+      "property": "margin-right",
+      "value": "267px",
+      "category": "spacing"
+    },
+    {
+      "selector": "#ajax-error-message",
+      "property": "margin-right",
+      "value": "3px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > ghcc-consent.position-fixed.bottom-0 > div._23tra1HsiiP6cT-Cka-ycB > div._2j0fmugLb1FgYz6KPuB91w > button._1XuCi2WhiqeWRUVp3pnFG3.erL690_8JwUW-R4bJRcfl",
+      "property": "margin-right",
+      "value": "4px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > ghcc-consent.position-fixed.bottom-0 > div._23tra1HsiiP6cT-Cka-ycB > div._2j0fmugLb1FgYz6KPuB91w",
+      "property": "margin-right",
+      "value": "72px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O",
+      "property": "margin-right",
+      "value": "80px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > div.ctaContainer__XiXTge > div.AuthActions__J52IGi > div.signInWrap___-hg2x",
+      "property": "margin-right",
+      "value": "8px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > ul.Groups__weN4wF > li.GroupCell__3rf5gs.featured__8zdr8E > div.Group__brYvQ7 > ul.LinkList__vQ9yLT.IconList__WlH-sM > li > a.Link__Q0qcrF.Card__w-iBF7",
+      "property": "margin-top",
+      "value": "-12px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > div.js-stale-session-flash.stale-session-flash",
+      "property": "margin-top",
+      "value": "-1px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW",
+      "property": "margin-top",
+      "value": "-20px",
+      "category": "spacing"
+    },
+    {
+      "selector": "#icon-button-837c03bb-c1fd-4d28-a48b-4ba4850454a7",
+      "property": "margin-top",
+      "value": "-4px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.FeaturesSection__gpcI2- > section.FeatureGrid__CZMOR2.FeatureGrid--platform__dlC_Pp > div.FeatureGrid__gridFrame__W5dvmx > div.FeatureGrid__gridContent__QMAvdR > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > section.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--xsmall-span-12___nUoVM > div.FeatureGrid__item__Gi9nmh > div.FeatureGrid__body__OOL5bH > div.FeatureGrid__ctas__z74o0X",
+      "property": "margin-top",
+      "value": "16px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.CustomerStoriesSection__D4VG4O > div.CustomerStories__xWvvf5 > div.CustomerStories__gridContent__ilCiSm > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--xsmall-span-12___nUoVM > div.Primer_Brand__Card-module__Card__outer___FFzJY.Primer_Brand__Card-module__Card--fullWidth___nh9Zq > div.Primer_Brand__Card-module__Card___txAQX.Primer_Brand__Card-module__Card--hasLeadingVisual___M8XW4 > div.Primer_Brand__Card-module__Card__action___NKFQ0.Primer_Brand__Card-module__Card__action--arrowOnly___19e3M",
+      "property": "margin-top",
+      "value": "20px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.ShowcaseSection__udK1eB > div.ShowcaseSection__gridFrame__pxIkBe > div.ShowcaseSection__gridContent__UHFJWr > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > section.Showcase__NfEUYA > div.Product__njOtv1 > div.Product__JCupxb > div.FirstElement__WuwIpX.Showcase__firstElement__KGopob > div.Showcase__header__pF-JZe > section.Primer_Brand__Hero-module__Hero___It6gj.Primer_Brand__Hero-module__Hero--variant-default___lNgHw > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-default___8j2YD > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--large-span-12___vOyTO > div.Primer_Brand__Stack-module__Stack___kkChc.Primer_Brand__Stack-module__Stack--vertical___bDZvE > p.Primer_Brand__Text-module__Text___XeGJJ.Primer_Brand__Text-module__Text-font--mona-sans___a8XJD",
+      "property": "margin-top",
+      "value": "24px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.FooterSection__In9sgb > div.FooterSection__gridFrame__5iXxeq > div.FooterSection__gridContent__8snL8f > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.MonaFooter__AUd-X5 > div.MonaFooter__X3jCS8 > div.Grid__L5tWpK > div.MonaFooterGrid__XrQDOm > div.Rect__J0r5se > a.RepositoryPanel__aloCEP > div.RepositoryContent___s_0Am > p.RepositoryStars__rtQAbq",
+      "property": "margin-top",
+      "value": "26.4844px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.FooterSection__In9sgb > div.FooterSection__gridFrame__5iXxeq > div.FooterSection__gridContent__8snL8f > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.MonaFooter__AUd-X5 > div.MonaFooter__X3jCS8 > div.Grid__L5tWpK > div.MonaFooterGrid__XrQDOm > div.Rect__J0r5se > a.RepositoryPanel__aloCEP > div.RepositoryContent___s_0Am > p.RepositoryStars__rtQAbq",
+      "property": "margin-top",
+      "value": "27.4844px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.TestimonialsSection__07eeeS > div.TestimonialsSection__testimonials__AC8HPy > div.TestimonialsSection__gridContent__-iEXoX > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Testimonials__aI2Mbi > div.Testimonials__quotes__44PLu4 > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup___WSHAX > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__content____OwRq > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__controls___S4ca5",
+      "property": "margin-top",
+      "value": "32px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > ghcc-consent.position-fixed.bottom-0 > div._23tra1HsiiP6cT-Cka-ycB > div._2j0fmugLb1FgYz6KPuB91w > button._1XuCi2WhiqeWRUVp3pnFG3.erL690_8JwUW-R4bJRcfl",
+      "property": "margin-top",
+      "value": "4px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div > react-partial.loaded > div > div > footer.footer__8A4fhA > div.container__kVJA3u > div.topRow__EL-6UQ > section.newsletter__5-VDgZ.newsletter__vt4udc > a.Primer_Brand__Button-module__Button___scH9Z.Primer_Brand__Button-module__Button--primary___MSbnU",
+      "property": "margin-top",
+      "value": "8px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > ul.Groups__weN4wF > li.GroupCell__3rf5gs.featured__8zdr8E > div.Group__brYvQ7 > ul.LinkList__vQ9yLT.IconList__WlH-sM > li > a.Link__Q0qcrF.Card__w-iBF7",
+      "property": "padding-bottom",
+      "value": "12px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > button.backdrop__rMNFxs",
+      "property": "padding-bottom",
+      "value": "1px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div > react-partial.loaded > div > div > footer.footer__8A4fhA > div.container__kVJA3u > div.topRow__EL-6UQ > div.columns__VahZhC > nav.column__aAtNRm > ul.list__ir_4b_ > li.item__KZSU7Z > a.Primer_Brand__Link-module__Link___lF11y.Primer_Brand__Link-module__Link--default___VRVW0",
+      "property": "padding-bottom",
+      "value": "2.1px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW",
+      "property": "padding-bottom",
+      "value": "20px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.DataMarqueeSection__dogvyq > div.DataMarquee__z4aEos > div.DataMarquee__viewport__YNeuHH > ul.DataMarquee__track__zxp-zo > li.DataMarquee__block__3A2TYk > a.DataMarquee__event__kLHQ9M",
+      "property": "padding-bottom",
+      "value": "24px",
+      "category": "spacing"
+    },
+    {
+      "selector": "#_R_ah_-button",
+      "property": "padding-bottom",
+      "value": "2px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div > react-partial.loaded > div > div > footer.footer__8A4fhA > div.bar__j01UCF > div.container__kvek_L",
+      "property": "padding-bottom",
+      "value": "32px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > ul.Groups__weN4wF > li.GroupCell__3rf5gs.featured__8zdr8E",
+      "property": "padding-bottom",
+      "value": "40px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.TestimonialsSection__07eeeS > div.TestimonialsSection__testimonials__AC8HPy > div.TestimonialsSection__gridContent__-iEXoX > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Testimonials__aI2Mbi > div.Testimonials__stats__dHqq-6 > div.Testimonials__stat__Mnxlqt",
+      "property": "padding-bottom",
+      "value": "48px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.topRow__-dqkhM > div.toggleSlot__-ODxSX > button.toggle__kPg75-",
+      "property": "padding-bottom",
+      "value": "4px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > ghcc-consent.position-fixed.bottom-0 > div._23tra1HsiiP6cT-Cka-ycB > div._2j0fmugLb1FgYz6KPuB91w > button._1XuCi2WhiqeWRUVp3pnFG3.erL690_8JwUW-R4bJRcfl",
+      "property": "padding-bottom",
+      "value": "5px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.FeaturesSection__gpcI2- > section.FeatureGrid__CZMOR2.FeatureGrid--platform__dlC_Pp > div.FeatureGrid__header__id6vx2",
+      "property": "padding-bottom",
+      "value": "60px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.TestimonialsSection__07eeeS > div.TestimonialsSection__logoMarquee__LLa-Zn > div.TestimonialsSection__gridContent__-iEXoX.TestimonialsSection__gridContent--mobileFullWidth__f8LZIq > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Primer_Brand__LogoSuite-module__LogoSuite___bHvbJ.Primer_Brand__LogoSuite-module__LogoSuite--center___j119b",
+      "property": "padding-bottom",
+      "value": "64px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.IntroSection__LRa3Yv > div.Intro__2ZItyX > div.Intro__grid_content__RVEK3j > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Intro__content__klpGdB > div.Intro__ctas__baxrPv.Intro__ctas--signUp__1SqWhk > form.SignUpForm__VDbyAG.Intro__ctas_signUpForm__wZeXhA > button.Primer_Brand__Button-module__Button___scH9Z.Primer_Brand__Button-module__Button--primary___MSbnU",
+      "property": "padding-bottom",
+      "value": "6px",
+      "category": "spacing"
+    },
+    {
+      "selector": "#_r_0_",
+      "property": "padding-bottom",
+      "value": "7px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.TestimonialsSection__07eeeS > div.TestimonialsSection__testimonials__AC8HPy > div.TestimonialsSection__gridContent__-iEXoX > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Testimonials__aI2Mbi > div.Testimonials__quotes__44PLu4",
+      "property": "padding-bottom",
+      "value": "80px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.HeroSection__R4eqX9 > div.Hero__ZQ19CN > div.HeroPagination__H5tR7v > div.HeroPagination__chapters__bLRWC8 > div.HeroPagination__chapters_viewport__vAeGXk > ul.HeroPagination__chapters_list__msp0XY > li.HeroPagination__chapters_item__8uFAeF > button.HeroPagination__chapters_button__tFR1-t",
+      "property": "padding-bottom",
+      "value": "8px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > ul.Groups__weN4wF > li.GroupCell__3rf5gs",
+      "property": "padding-bottom",
+      "value": "96px",
+      "category": "spacing"
+    },
+    {
+      "selector": "#_r_0_",
+      "property": "padding-left",
+      "value": "10.5px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.topRow__-dqkhM > div.MobileAuthAction__GzTYIn > a.Primer_Brand__Button-module__Button___scH9Z.Primer_Brand__Button-module__Button--subtle___F7pEE",
+      "property": "padding-left",
+      "value": "12px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O",
+      "property": "padding-left",
+      "value": "16px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.IntroSection__LRa3Yv > div.Intro__2ZItyX > div.Intro__grid_content__RVEK3j > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Intro__content__klpGdB > div.Intro__ctas__baxrPv.Intro__ctas--signUp__1SqWhk > form.SignUpForm__VDbyAG.Intro__ctas_signUpForm__wZeXhA > button.Primer_Brand__Button-module__Button___scH9Z.Primer_Brand__Button-module__Button--primary___MSbnU",
+      "property": "padding-left",
+      "value": "20px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk > ul.Groups__weN4wF > li.GroupCell__3rf5gs",
+      "property": "padding-left",
+      "value": "24px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div > react-partial.loaded > div > div > footer.footer__8A4fhA > div.container__kVJA3u",
+      "property": "padding-left",
+      "value": "32px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.FeaturesSection__gpcI2- > section.FeatureGrid__CZMOR2 > div.FeatureGrid__gridFrame__W5dvmx > div.FeatureGrid__gridContent__QMAvdR > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > section.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--xsmall-span-12___nUoVM > div.FeatureGrid__item__Gi9nmh",
+      "property": "padding-left",
+      "value": "39.2656px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.FeaturesSection__gpcI2- > section.FeatureGrid__CZMOR2 > div.FeatureGrid__gridFrame__W5dvmx > div.FeatureGrid__gridContent__QMAvdR > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > section.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--xsmall-span-12___nUoVM > div.FeatureGrid__item__Gi9nmh",
+      "property": "padding-left",
+      "value": "39.3594px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > ul.Groups__weN4wF > li.GroupCell__3rf5gs",
+      "property": "padding-left",
+      "value": "40px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.TestimonialsSection__07eeeS > div.TestimonialsSection__testimonials__AC8HPy > div.TestimonialsSection__gridContent__-iEXoX > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Testimonials__aI2Mbi > div.Testimonials__quotes__44PLu4",
+      "property": "padding-left",
+      "value": "48px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.CtaBannerSection__ycajQI > section.CtaBanner__3YsEXo > div.CtaBanner__gridContent__prVN7T > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.CtaBanner__content__1bQtlK",
+      "property": "padding-left",
+      "value": "49px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.topRow__-dqkhM > div.toggleSlot__-ODxSX > button.toggle__kPg75-",
+      "property": "padding-left",
+      "value": "4px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.FeaturesSection__gpcI2- > section.FeatureGrid__CZMOR2.FeatureGrid--platform__dlC_Pp > div.FeatureGrid__gridFrame__W5dvmx > div.FeatureGrid__gridContent__QMAvdR > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > section.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--xsmall-span-12___nUoVM > div.FeatureGrid__item__Gi9nmh",
+      "property": "padding-left",
+      "value": "59.0938px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.FeaturesSection__gpcI2- > section.FeatureGrid__CZMOR2.FeatureGrid--platform__dlC_Pp > div.FeatureGrid__gridFrame__W5dvmx > div.FeatureGrid__gridContent__QMAvdR > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > section.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--xsmall-span-12___nUoVM > div.FeatureGrid__item__Gi9nmh",
+      "property": "padding-left",
+      "value": "59px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > ghcc-consent.position-fixed.bottom-0 > div._23tra1HsiiP6cT-Cka-ycB > div._2j0fmugLb1FgYz6KPuB91w > button._1XuCi2WhiqeWRUVp3pnFG3.erL690_8JwUW-R4bJRcfl",
+      "property": "padding-left",
+      "value": "5px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.IntroSection__LRa3Yv > div.Intro__2ZItyX > div.Intro__grid_content__RVEK3j > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Intro__content__klpGdB",
+      "property": "padding-left",
+      "value": "60px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.HeroSection__R4eqX9 > div.Hero__ZQ19CN > div.HeroSequence__ewvN7g > div.Product__njOtv1 > div.Product__JCupxb > div.Content__TWy-bF",
+      "property": "padding-left",
+      "value": "64px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > button.backdrop__rMNFxs",
+      "property": "padding-left",
+      "value": "6px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > ghcc-consent.position-fixed.bottom-0 > div._23tra1HsiiP6cT-Cka-ycB > div._1Upc2NjY8AlDn177YoVj0y",
+      "property": "padding-left",
+      "value": "72px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > button.Button__wfsCbG",
+      "property": "padding-left",
+      "value": "8px",
+      "category": "spacing"
+    },
+    {
+      "selector": "#_r_0_",
+      "property": "padding-right",
+      "value": "10.5px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.topRow__-dqkhM > div.MobileAuthAction__GzTYIn > a.Primer_Brand__Button-module__Button___scH9Z.Primer_Brand__Button-module__Button--subtle___F7pEE",
+      "property": "padding-right",
+      "value": "12px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O",
+      "property": "padding-right",
+      "value": "16px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.IntroSection__LRa3Yv > div.Intro__2ZItyX > div.Intro__grid_content__RVEK3j > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Intro__content__klpGdB > div.Intro__ctas__baxrPv.Intro__ctas--signUp__1SqWhk > form.SignUpForm__VDbyAG.Intro__ctas_signUpForm__wZeXhA > button.Primer_Brand__Button-module__Button___scH9Z.Primer_Brand__Button-module__Button--primary___MSbnU",
+      "property": "padding-right",
+      "value": "20px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > ul.Groups__weN4wF > li.GroupCell__3rf5gs",
+      "property": "padding-right",
+      "value": "24px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div > react-partial.loaded > div > div > footer.footer__8A4fhA > div.container__kVJA3u",
+      "property": "padding-right",
+      "value": "32px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.FeaturesSection__gpcI2- > section.FeatureGrid__CZMOR2 > div.FeatureGrid__gridFrame__W5dvmx > div.FeatureGrid__gridContent__QMAvdR > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > section.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--xsmall-span-12___nUoVM > div.FeatureGrid__item__Gi9nmh",
+      "property": "padding-right",
+      "value": "39.2656px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.FeaturesSection__gpcI2- > section.FeatureGrid__CZMOR2 > div.FeatureGrid__gridFrame__W5dvmx > div.FeatureGrid__gridContent__QMAvdR > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > section.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--xsmall-span-12___nUoVM > div.FeatureGrid__item__Gi9nmh",
+      "property": "padding-right",
+      "value": "39.3594px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > ul.Groups__weN4wF > li.GroupCell__3rf5gs.featured__8zdr8E",
+      "property": "padding-right",
+      "value": "40px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.TestimonialsSection__07eeeS > div.TestimonialsSection__testimonials__AC8HPy > div.TestimonialsSection__gridContent__-iEXoX > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Testimonials__aI2Mbi > div.Testimonials__quotes__44PLu4",
+      "property": "padding-right",
+      "value": "48px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.CtaBannerSection__ycajQI > section.CtaBanner__3YsEXo > div.CtaBanner__gridContent__prVN7T > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.CtaBanner__content__1bQtlK",
+      "property": "padding-right",
+      "value": "49px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.topRow__-dqkhM > div.toggleSlot__-ODxSX > button.toggle__kPg75-",
+      "property": "padding-right",
+      "value": "4px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.FeaturesSection__gpcI2- > section.FeatureGrid__CZMOR2.FeatureGrid--platform__dlC_Pp > div.FeatureGrid__gridFrame__W5dvmx > div.FeatureGrid__gridContent__QMAvdR > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > section.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--xsmall-span-12___nUoVM > div.FeatureGrid__item__Gi9nmh",
+      "property": "padding-right",
+      "value": "59.0938px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.FeaturesSection__gpcI2- > section.FeatureGrid__CZMOR2.FeatureGrid--platform__dlC_Pp > div.FeatureGrid__gridFrame__W5dvmx > div.FeatureGrid__gridContent__QMAvdR > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > section.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--xsmall-span-12___nUoVM > div.FeatureGrid__item__Gi9nmh",
+      "property": "padding-right",
+      "value": "59px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > ghcc-consent.position-fixed.bottom-0 > div._23tra1HsiiP6cT-Cka-ycB > div._2j0fmugLb1FgYz6KPuB91w > button._1XuCi2WhiqeWRUVp3pnFG3.erL690_8JwUW-R4bJRcfl",
+      "property": "padding-right",
+      "value": "5px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.IntroSection__LRa3Yv > div.Intro__2ZItyX > div.Intro__grid_content__RVEK3j > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Intro__content__klpGdB",
+      "property": "padding-right",
+      "value": "60px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.HeroSection__R4eqX9 > div.Hero__ZQ19CN > div.HeroSequence__ewvN7g > div.Product__njOtv1 > div.Product__JCupxb > div.Content__TWy-bF",
+      "property": "padding-right",
+      "value": "64px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > button.backdrop__rMNFxs",
+      "property": "padding-right",
+      "value": "6px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.DataMarqueeSection__dogvyq > div.DataMarquee__z4aEos > div.DataMarquee__viewport__YNeuHH > ul.DataMarquee__track__zxp-zo",
+      "property": "padding-right",
+      "value": "80px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > button.Button__wfsCbG",
+      "property": "padding-right",
+      "value": "8px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > ul.Groups__weN4wF > li.GroupCell__3rf5gs.featured__8zdr8E > div.Group__brYvQ7 > ul.LinkList__vQ9yLT.IconList__WlH-sM > li > a.Link__Q0qcrF.Card__w-iBF7",
+      "property": "padding-top",
+      "value": "12px",
+      "category": "spacing"
+    },
+    {
+      "selector": "#_R_9j8l_",
+      "property": "padding-top",
+      "value": "16px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > button.backdrop__rMNFxs",
+      "property": "padding-top",
+      "value": "1px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW",
+      "property": "padding-top",
+      "value": "20px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.DataMarqueeSection__dogvyq > div.DataMarquee__z4aEos > div.DataMarquee__viewport__YNeuHH > ul.DataMarquee__track__zxp-zo > li.DataMarquee__block__3A2TYk > a.DataMarquee__event__kLHQ9M",
+      "property": "padding-top",
+      "value": "24px",
+      "category": "spacing"
+    },
+    {
+      "selector": "#_R_ah_-button",
+      "property": "padding-top",
+      "value": "2px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.HeroSection__R4eqX9 > div.Hero__ZQ19CN > div.HeroPagination__H5tR7v",
+      "property": "padding-top",
+      "value": "32px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > ul.Groups__weN4wF > li.GroupCell__3rf5gs.featured__8zdr8E",
+      "property": "padding-top",
+      "value": "40px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.TestimonialsSection__07eeeS > div.TestimonialsSection__testimonials__AC8HPy > div.TestimonialsSection__gridContent__-iEXoX > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Testimonials__aI2Mbi > div.Testimonials__stats__dHqq-6 > div.Testimonials__stat__Mnxlqt",
+      "property": "padding-top",
+      "value": "48px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.topRow__-dqkhM > div.toggleSlot__-ODxSX > button.toggle__kPg75-",
+      "property": "padding-top",
+      "value": "4px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > ghcc-consent.position-fixed.bottom-0 > div._23tra1HsiiP6cT-Cka-ycB > div._2j0fmugLb1FgYz6KPuB91w > button._1XuCi2WhiqeWRUVp3pnFG3.erL690_8JwUW-R4bJRcfl",
+      "property": "padding-top",
+      "value": "5px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.IntroSection__LRa3Yv > div.Intro__2ZItyX > div.Intro__grid_content__RVEK3j > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Intro__content__klpGdB",
+      "property": "padding-top",
+      "value": "60px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.HeroSection__R4eqX9 > div.Hero__ZQ19CN > div.HeroSequence__ewvN7g > div.Product__njOtv1 > div.Product__JCupxb > div.Content__TWy-bF",
+      "property": "padding-top",
+      "value": "64px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.IntroSection__LRa3Yv > div.Intro__2ZItyX > div.Intro__grid_content__RVEK3j > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Intro__content__klpGdB > div.Intro__ctas__baxrPv.Intro__ctas--signUp__1SqWhk > form.SignUpForm__VDbyAG.Intro__ctas_signUpForm__wZeXhA > button.Primer_Brand__Button-module__Button___scH9Z.Primer_Brand__Button-module__Button--primary___MSbnU",
+      "property": "padding-top",
+      "value": "6px",
+      "category": "spacing"
+    },
+    {
+      "selector": "#_r_0_",
+      "property": "padding-top",
+      "value": "7px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.TestimonialsSection__07eeeS > div.TestimonialsSection__testimonials__AC8HPy > div.TestimonialsSection__gridContent__-iEXoX > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Testimonials__aI2Mbi > div.Testimonials__quotes__44PLu4",
+      "property": "padding-top",
+      "value": "80px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.FeaturesSection__gpcI2- > section.FeatureGrid__CZMOR2.FeatureGrid--platform__dlC_Pp > div.FeatureGrid__header__id6vx2",
+      "property": "padding-top",
+      "value": "88px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.HeroSection__R4eqX9 > div.Hero__ZQ19CN > div.HeroPagination__H5tR7v > div.HeroPagination__chapters__bLRWC8 > div.HeroPagination__chapters_viewport__vAeGXk > ul.HeroPagination__chapters_list__msp0XY > li.HeroPagination__chapters_item__8uFAeF > button.HeroPagination__chapters_button__tFR1-t",
+      "property": "padding-top",
+      "value": "8px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk > ul.Groups__weN4wF > li.GroupCell__3rf5gs.featured__8zdr8E > div.Group__brYvQ7 > ul.LinkList__vQ9yLT.IconList__WlH-sM > li > a.Link__Q0qcrF.Card__w-iBF7",
+      "property": "row-gap",
+      "value": "10px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.topRow__-dqkhM > div.MobileAuthAction__GzTYIn > a.Primer_Brand__Button-module__Button___scH9Z.Primer_Brand__Button-module__Button--subtle___F7pEE",
+      "property": "row-gap",
+      "value": "12px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.IntroSection__LRa3Yv > div.Intro__2ZItyX > div.Intro__grid_content__RVEK3j > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Intro__content__klpGdB > div.Intro__header__1xAHJ2",
+      "property": "row-gap",
+      "value": "16px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > ul.Groups__weN4wF > li.GroupCell__3rf5gs.featured__8zdr8E > div.Group__brYvQ7 > ul.LinkList__vQ9yLT.IconList__WlH-sM > li > a.Link__Q0qcrF.Card__w-iBF7",
+      "property": "row-gap",
+      "value": "20px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > ul.Groups__weN4wF > li.GroupCell__3rf5gs.featured__8zdr8E > div.Group__brYvQ7",
+      "property": "row-gap",
+      "value": "24px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.TestimonialsSection__07eeeS > div.TestimonialsSection__testimonials__AC8HPy > div.TestimonialsSection__gridContent__-iEXoX > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Testimonials__aI2Mbi > div.Testimonials__quotes__44PLu4 > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup___WSHAX > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__content____OwRq > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slides___bujxD > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slide___BQN5P.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slide--active___Po_Ui > figure.Primer_Brand__Testimonial-module__Testimonial___kxB6R.Primer_Brand__Testimonial-module__Testimonial--variant-minimal___TFtAO > div.Primer_Brand__Testimonial-module__Testimonial__media___rvn7k.Primer_Brand__TestimonialGroup-module__TestimonialGroup__media____4w1m > figcaption.Primer_Brand__Testimonial-module__Testimonial-caption___8c_KF",
+      "property": "row-gap",
+      "value": "2px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > ul.Groups__weN4wF > li.GroupCell__3rf5gs.featured__8zdr8E > div.Group__brYvQ7 > ul.LinkList__vQ9yLT.IconList__WlH-sM",
+      "property": "row-gap",
+      "value": "32px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.TestimonialsSection__07eeeS > div.TestimonialsSection__testimonials__AC8HPy > div.TestimonialsSection__gridContent__-iEXoX > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Testimonials__aI2Mbi > div.Testimonials__quotes__44PLu4 > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup___WSHAX > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__content____OwRq > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slides___bujxD > div.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slide___BQN5P.Primer_Brand__TestimonialGroup-module__TestimonialGroup__slide--active___Po_Ui > figure.Primer_Brand__Testimonial-module__Testimonial___kxB6R.Primer_Brand__Testimonial-module__Testimonial--variant-minimal___TFtAO > div.Primer_Brand__Testimonial-module__Testimonial__quoteWrapper___vcgUf",
+      "property": "row-gap",
+      "value": "48px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > ul.Groups__weN4wF > li.GroupCell__3rf5gs.featured__8zdr8E > div.Group__brYvQ7 > ul.LinkList__vQ9yLT.IconList__WlH-sM > li > a.Link__Q0qcrF.Card__w-iBF7 > span.Copy__CMyHbK",
+      "property": "row-gap",
+      "value": "4px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.position-relative.header-wrapper > div > react-partial.loaded > div > div > header.root__q6pgdo.HeaderMktg > div.bar__cF4m1O > div.menu__2EHTkB > div.menuWrapper__Vmk5KX > nav.Nav__rJ6HZw > ul.List__Rak7Mk > li > div.Container__emC4mW > div.Dropdown__mIjZVL > div.Panel__x1katk.featuredFirst__wlyFSS > ul.Groups__weN4wF > li.GroupCell__3rf5gs > div.Group__brYvQ7 > ul.LinkList__vQ9yLT.IconList__WlH-sM > li > a.Link__Q0qcrF > span.Copy__CMyHbK",
+      "property": "row-gap",
+      "value": "6px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.ShowcaseSection__udK1eB > div.ShowcaseSection__gridFrame__pxIkBe > div.ShowcaseSection__gridContent__UHFJWr > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > section.Showcase__NfEUYA > div.Product__njOtv1 > div.Product__JCupxb > div.FirstElement__WuwIpX.Showcase__firstElement__KGopob > div.Showcase__header__pF-JZe > section.Primer_Brand__Hero-module__Hero___It6gj.Primer_Brand__Hero-module__Hero--variant-default___lNgHw > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-default___8j2YD",
+      "property": "row-gap",
+      "value": "80px",
+      "category": "spacing"
+    },
+    {
+      "selector": "#FormControl--_R_9j8l_",
+      "property": "row-gap",
+      "value": "8px",
+      "category": "spacing"
+    },
+    {
+      "selector": "html > body.logged-out.env-production > div.logged-out.env-production > div.application-main > main.font-mktg > react-app.loaded > div > div > div > div > div.HomeView__Ja9074.HomeView--palette__PcjAAn > div.TestimonialsSection__07eeeS > div.TestimonialsSection__logoMarquee__LLa-Zn > div.TestimonialsSection__gridContent__-iEXoX.TestimonialsSection__gridContent--mobileFullWidth__f8LZIq > div.Primer_Brand__Grid-module__Grid___H4Yx1.Primer_Brand__Grid-module__Grid--columnGap-none___65Ui8 > div.Primer_Brand__Grid-module__Grid__column___bCs9w.Primer_Brand__Grid-module__Grid__column--span-12___yXgOO > div.Primer_Brand__LogoSuite-module__LogoSuite___bHvbJ.Primer_Brand__LogoSuite-module__LogoSuite--center___j119b > div.Primer_Brand__LogoSuite-module__LogoSuite__logobar--has-marquee___tyW6K.Primer_Brand__LogoSuite-module__LogoSuite__logobar___3IogC > div.Primer_Brand__LogoSuite-module__LogoSuite__logobar-marquee____s6pK",
+      "property": "row-gap",
+      "value": "96px",
+      "category": "spacing"
+    }
+  ]
+}
