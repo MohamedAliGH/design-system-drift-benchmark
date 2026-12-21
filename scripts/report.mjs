@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * report.mjs — deterministic drift report generator
+ * report.mjs, deterministic drift report generator
  * Runs scripts/measure.mjs once per committed dump, aggregates per system / category / page,
  * and writes the JSON + Markdown report. Node builtins only. No randomness. No LLM.
  * Usage: node scripts/report.mjs [--systems carbon,primer]
@@ -27,22 +27,22 @@ const CATEGORY_COLUMNS = [
 
 const METHOD_NOTE = `## Method note
 
-- **Frozen rules** (\`docs/frozen-rules.md\`, committed before any run): colour matches when **CIEDE2000 (ΔE00) ≤ 1.0**; sizes (spacing/radius/border-width) match when the CSS px value is within **± 0.5 px** (after rem→px at 16 px). Matching is **category-first** — by semantic category, never by token name. Output is value + category, exit 0/1.
-- **Why two systems.** P0-02 asks for **≥ 3 design systems**, *or* **2 with a written decision**. This run publishes **two** — Carbon and Primer — under the recorded decision \`D-2026-12-21-TWO-SYSTEM-PUBLISH\`. A third system (Porsche Design System) was captured and extracted but is **deferred**: its published palette is overlay-heavy, and our extractor kept only 8 of its 33 colour tokens, so its drift number would measure a **reference-set coverage gap, not drift**. It is held back rather than published as a false number (see the decision for the evidence).
-- **Reference sets** (the published token file per system, extracted to \`measure/systems/<system>.tokens.json\`): **Carbon 269 tokens** (244 colour · 13 spacing · 7 radius · 5 font-family), **Primer 835 tokens** (797 colour · 25 spacing · 5 radius · 4 border-width · 4 font-family). Each extractor's documented omissions are in the token file's \`metadata.gaps\`.
+- **Frozen rules** (\`docs/frozen-rules.md\`, committed before any run): colour matches when **CIEDE2000 (ΔE00) ≤ 1.0**; sizes (spacing/radius/border-width) match when the CSS px value is within **± 0.5 px** (after rem→px at 16 px). Matching is **category-first**, by semantic category, never by token name. Output is value + category, exit 0/1.
+- **Why two systems.** P0-02 asks for **≥ 3 design systems**, *or* **2 with a written decision**. This run publishes **two**, Carbon and Primer, under the recorded decision \`D-2026-12-21-TWO-SYSTEM-PUBLISH\`. A third system (Porsche Design System) was captured and extracted but is **deferred**: its published palette is overlay-heavy, and our extractor kept only 8 of its 33 colour tokens, so its drift number would measure a **reference-set coverage gap, not drift**. It is held back rather than published as a false number (see the decision for the evidence).
+- **Reference sets** (the published token file per system, extracted to \`measure/systems/<system>.tokens.json\`): **Carbon 269 tokens** (244 colour, 13 spacing, 7 radius, 5 font-family), **Primer 835 tokens** (797 colour, 25 spacing, 5 radius, 4 border-width, 4 font-family). Each extractor's documented omissions are in the token file's \`metadata.gaps\`.
 - **Offline & deterministic.** Pages are captured **once** as committed computed-value dumps (\`measure/systems/<system>/<page>.dump.json\`); measurement runs on those dumps with Node built-ins only. No browser at measure time, no randomness, no LLM in the pipeline.
 - **Sample size.** 5 pages per system = **10 pages**, fixed in advance (within the frozen rules' 5–10 per site). ibm.com → Carbon (\`cds--\`); github.com → Primer.
-- **Claimed categories.** colour and spacing (the two the frozen rules define), plus radius and typography (font-family) — **kept for this run after the #32 alias fix** (the browser canonicalizes \`BlinkMacSystemFont\` → \`system-ui\`; the matcher now folds the alias and de-duplicates). border-width is measured and reported where the token set defines it. elevation is **not claimed** (it is not a CSS property); motion / z-index / opacity are measured and reported, never claimed.
-- **Coverage caveat.** "Drifted" means the computed value matched **no** token in its category — i.e. a **false token / uncovered** value, not necessarily a defect. The reference set is the system's *published* token file as extracted; where that file is a subset of the system's full palette (documented in \`metadata.gaps\`), unmatched-but-legitimate values are reported here as drift. Every such value is named in the appendix.
-- **Every failure is published** — the appendix below names every drifted value (selector · property · value · category · nearest ΔE).`;
+- **Claimed categories.** colour and spacing (the two the frozen rules define), plus radius and typography (font-family), **kept for this run after the #32 alias fix** (the browser canonicalizes \`BlinkMacSystemFont\` → \`system-ui\`; the matcher now folds the alias and de-duplicates). border-width is measured and reported where the token set defines it. elevation is **not claimed** (it is not a CSS property); motion / z-index / opacity are measured and reported, never claimed.
+- **Coverage caveat.** "Drifted" means the computed value matched **no** token in its category, i.e. a **false token / uncovered** value, not necessarily a defect. The reference set is the system's *published* token file as extracted; where that file is a subset of the system's full palette (documented in \`metadata.gaps\`), unmatched-but-legitimate values are reported here as drift. Every such value is named in the appendix.
+- **Every failure is published**, the appendix below names every drifted value (selector, property, value, category, nearest ΔE).`;
 
 const EXTRACTOR_FAILS = `## Where every extractor fails
 
-- **Baselines are parked** (DECISION-2026-12-16 §4): the Dembrandt and naive-frequency-count comparisons are **not** run in this benchmark. This section therefore describes where the **matcher/extractors** fail on these inputs, not a tool-vs-tool comparison. Running the baselines requires the richer report harness, which is parked — do not resurrect it without a new recorded decision (R1).
-- **font-family alias canonicalization (window #32, fixed).** The browser canonicalizes font aliases (\`BlinkMacSystemFont\` → \`system-ui\`) and emits \`system-ui\` twice; the matcher now folds the alias and de-duplicates. Before the fix, font-family was **0 matched / 100 % drift on both systems** — a false positive by construction. After the fix: carbon 5/27, primer 5/19.
+- **Baselines are parked** (DECISION-2026-12-16 §4): the Dembrandt and naive-frequency-count comparisons are **not** run in this benchmark. This section therefore describes where the **matcher/extractors** fail on these inputs, not a tool-vs-tool comparison. Running the baselines requires the richer report harness, which is parked, do not resurrect it without a new recorded decision (R1).
+- **font-family alias canonicalization (window #32, fixed).** The browser canonicalizes font aliases (\`BlinkMacSystemFont\` → \`system-ui\`) and emits \`system-ui\` twice; the matcher now folds the alias and de-duplicates. Before the fix, font-family was **0 matched / 100 % drift on both systems**, a false positive by construction. After the fix: carbon 5/27, primer 5/19.
 - **Colour is the strongest signal; radius is the weakest.** Colour matches well on carbon (13 % drift) but poorly on primer (69 %). Radius drifts 46–56 % across the two systems.
 - **border-width: carbon defines none** in its token file (a documented gap), so the category is absent for carbon and only measured for primer.
-- **False tokens / coverage.** Every row in the appendix is a computed value that matched **no** token in its category — the false-token / uncovered set for that page. Where the reference file is a documented subset of the system's palette (\`metadata.gaps\`), an unmatched value is a **coverage gap**, not necessarily a defect; it is reported here rather than hidden.`;
+- **False tokens / coverage.** Every row in the appendix is a computed value that matched **no** token in its category, the false-token / uncovered set for that page. Where the reference file is a documented subset of the system's palette (\`metadata.gaps\`), an unmatched value is a **coverage gap**, not necessarily a defect; it is reported here rather than hidden.`;
 
 function capitalize(s) {
     return s.charAt(0).toUpperCase() + s.slice(1);
@@ -163,18 +163,18 @@ function renderMarkdown(systems) {
             throw new Error(`page counts differ across systems; cannot state a per-system sample`);
         }
     }
-    const roster = names.map(s => `${capitalize(s)} (\`${SITES[s]}\`)`).join(' · ');
+    const roster = names.map(s => `${capitalize(s)} (\`${SITES[s]}\`)`).join(', ');
 
     const title = [
-        `# Design-System Drift — production measurements (${DATE})`,
+        `# Design-System Drift: production measurements (${DATE})`,
         '',
         '**Instrument:** `scripts/measure.mjs` (offline, deterministic; no browser at measure time; no LLM).',
-        `**Sample:** ${totalPages} committed computed-value dumps — ${perSystem} pages per system, captured ${DATE}.`,
+        `**Sample:** ${totalPages} committed computed-value dumps, ${perSystem} pages per system, captured ${DATE}.`,
         `**Roster:** ${roster}.`,
     ].join('\n');
 
     const headline = [
-        '## Headline — drift by system',
+        '## Headline: drift by system',
         '',
         table(
             ['system', 'site', 'pages', 'matched', 'drifted', 'drift'],
@@ -186,7 +186,7 @@ function renderMarkdown(systems) {
     ].join('\n');
 
     const cell = (s, type) => {
-        if (!systems[s].types.has(type)) return '—';
+        if (!systems[s].types.has(type)) return '-';
         const c = systems[s].data.totals.perCategory[type] || { matched: 0, drifted: 0 };
         return `${c.matched} / ${c.drifted}`;
     };
@@ -202,7 +202,7 @@ function renderMarkdown(systems) {
     const perPage = [
         '## Per page (matched / drifted)',
         ...names.map(s => [
-            `### ${s} — ${SITES[s]}`,
+            `### ${s}: ${SITES[s]}`,
             '',
             table(
                 ['page', 'url', 'matched', 'drifted', 'drift'],
@@ -212,9 +212,9 @@ function renderMarkdown(systems) {
     ].join('\n\n');
 
     const appendix = [
-        '## Appendix — every drifted value',
+        '## Appendix: every drifted value',
         ...names.map(s => [
-            `### ${s} — ${SITES[s]} (${systems[s].data.totals.drifted} drifted)`,
+            `### ${s}: ${SITES[s]} (${systems[s].data.totals.drifted} drifted)`,
             '',
             table(
                 ['page', 'selector', 'property', 'value', 'category', 'nearest ΔE'],
